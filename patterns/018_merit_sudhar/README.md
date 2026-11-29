@@ -268,7 +268,7 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 - Sahi baatein: murda aur haal ek hi asar hai, do saboot nahi (dono); 5 lagatar fail = -10,500, 10,000 ka pocket khali (Sarvam); Dec 28/30 bahut sakht (pass-dar .766 par 1.7%, .85 par 15%); Baar +2 par sawal (dono); dohre vote A/B (dono).
   ➜ **Sujhav:** Dec ka niyam kamzor mat karo; chaho to Dec shuru hone se PEHLE ek doosra paimana jodo (ek-ek hit aur balance banaam Random). Baar +2 aur dohre vote ko pehle test karo, tab faisla.
 
-### W. Teesri rai (research/reviews/2026-11-29_teesra_AZ.md) aur 4-step jaanch (forensic.py, forensic_out.txt)
+### W. Gemini ki rai (PDF bhi wahi; research/reviews/2026-11-29_gemini_AZ.md) aur 4-step jaanch (forensic.py, forensic_out.txt)
 - Nakal/dohrai: koi nahi (poori line dohri 0; 2+ game same sirf 1 baar; gayab sirf mahine ke aakhri din). Shuffle (V) se number-hissa wajah nahi.
 - Kitne din tak: guna 1 din 1.24, 2 din 1.15, 3-5 din ~1.1, 7 din 1.0, 30 din 0.88. Dheere ghatta hai = kuch din ka asli dohrav (data me), ek din ka copy-spike nahi.
 - Barabar daanv ROI: 14 me 12 saal plus (2022 -0.6, 2023 -0.9). 2020-23 ka -4 se -10% **seedhi 10/15/20/25 + hit par ruk** se tha. Parakh barabar daanv (flat) par bhi likhni chahiye.
