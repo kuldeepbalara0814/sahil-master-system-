@@ -14,6 +14,8 @@ Sab kagaz ka puzzle. App ki 30 jodi ka tarika abhi badla nahi. 30 Nov subah 1 De
 9. **Lagatar fail ke baad "ab to aayega"** - saabit nahi (1.03, +/-0.07).
 10. **Mile bug:** Dana chhuti wala box (theek), 90 guna (ab 95). Jaanchne baaki: hu-ba-hu dohre item ke extra vote.
 
+> User (29 Nov): in highlight baaton par push baad me, sudhar karwake; tab tak ye yahan waisi hi rahen (inpar abhi code nahi).
+
 ## FAISLE (user, 29 Nov: "upar apki saari suggestion par haan")
 | # | Baat | Faisla |
 |---|---|---|
@@ -140,6 +142,16 @@ Naksha 0.92 (+/-0.16) 41% 7/10 | 2b 1.02 (+/-0.02) 100% 705/0 | Family 1.02 43% 
 - Niyam script ke upar likhe (6 mahine ka haal; 8 hafte banaam pichla saal, 2.5 SE; haal badle to ishara). 0.8 sec me chalta hai.
 - 28 Nov ki pehli jaanch: haal wali 30 = 1.05 (6 mah) / 1.07 (1 saal); murda 3 din = 1.07 / 1.09; baar = 0.83 / 0.78 (lambi fail 13). Badlav ka ishara: koi nahi. Lock wali tokriyon me data kam (1 Dec se bharega).
 - Ye apne aap nahi chalta; Claude se "hafta jaanch" kehne par chalta hai. Tarika badalna ho to user ki haan; 30 jodi badli to Dec-Jan parakh dobara shuru.
+
+### P. Ek game chhodna (3 game, stake 10/15/20; chhodo.py)
+"kamzor chhod ke" = pichle 182 din me sabse kam hit wala game aaj chhoda (aage ka data nahi).
+| | chaaron | FD chhod ke | kamzor chhod ke |
+|---|---|---|---|
+| App, Jun25-Nov26 (523 din): ROI / pass / 2+ fail | -4.6% / 76% / 22 | +2.4% / 69% / 36 | +2.0% / 69% / 36 |
+| Haal wali, 13 saal: ROI / pass / 2+ fail | +2.3% / 79% / 150 | +4.1% / 70% / 279 | +4.7% / 70% / 289 |
+| Haal wali, 1 saal | -0.9% / 78% / 9 | +4.9% / 70% / 17 | +1.6% / 69% / 21 |
+- Ek game chhodne se ek fail din -2100 ke badle -1350; par pass din ~10 point kam aur lagatar fail lagbhag dugna.
+- App me FD sabse kamzor raha (isliye chhodne se behtar); haal wali me 13 saal me GB chhodna sabse achha (+4.9%). Kaunsa game kamzor hai, ye tareeke aur daur ke saath badalta hai. Faisla nahi.
 
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
