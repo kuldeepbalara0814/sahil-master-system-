@@ -104,9 +104,8 @@
 - `tests/test_paper.py`: 7 test
 - `tests/test_server.py`: 8 test
 
-## HANDOFF ke aakhri faisle (kul 90)
+## HANDOFF ke aakhri faisle (kul 91)
 
-- 79. Roz ka card (user, 28 Nov 2026: "same card same design roj app banaye, DS ka result aane ke baad, kal ke old par nahi"):
 - 80. Roz ke card ka pocket + duet ka request box (user, 28 Nov 2026):
 - 81. Bada laal box (user, 28 Nov 2026):
 - 82. "Koi bhi AI bina bataye samajh sake" + 3-2-1 backup (user, 28 Nov 2026: "itni mehnat se app bani, kal kuch ho to sab suru se batana possible nahi"):
@@ -118,3 +117,4 @@
 - 88. Dana-Farak chhuti bug theek (29 Nov, Sonnet agent ne pakda, verify kiya):
 - 89. Dost sheet (user, 29 Nov: "dost wale me roz har number ki alag sheet, 4; month ke beech border; baaki dost ka niyam same"):
 - 90. Current 3 Month Pattern (user, 30 Nov: "lock kar do, is naam se push"):
+- 91. User ke faisle A5 aur E5 (30 Nov raat):

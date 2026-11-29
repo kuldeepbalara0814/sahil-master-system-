@@ -244,7 +244,7 @@ def tools(reader, Tool, likho):
         Tool("card_007", "Card 007 aaj", "Puzzle-Steps (007) ke aaj aur aage ke box ki jodi.", mohar(fd_naam(reader.card_007))),
         Tool("din_ka_natija", "Din ka natija", "Kisi din ka result aur us din ki lock list me kisne hit kiya.",
              mohar(fd_naam(reader.din_ka_natija)), {"tarikh": {"type": "string", "description": "YYYY-MM-DD; khali = aakhri din"}}),
-        Tool("pocket_report", "Kagaz ke pocket", "Har list ke Rs 10,000 kagaz pocket ka hisaab; list doge to din-wise statement.",
+        Tool("pocket_report", "Kagaz ke pocket", "Har list ke Rs 15,000 kagaz pocket ka hisaab; list doge to din-wise statement.",
              mohar(fd_naam(reader.pocket_report)), {"list": lst}),
         Tool("error_jaanch", "Site ki sehat aur bug", "Data, scan, auto-fetch, atke result, khabar; github='haan' do to GitHub ki pichli run bhi.",
              mohar(fd_naam(reader.error_jaanch)), {"github": {"type": "string", "description": "'haan' = GitHub run bhi"}}),

@@ -2112,7 +2112,7 @@ class AutoPocketTests(unittest.TestCase):
         self.assertEqual([x["date"] for x in s["lines"]], ["2026-12-01", "2026-12-02", "2027-01-02"])     # START se pehle aur late nahi
         self.assertEqual(s["balance"], pockets.CAPITAL + a + b + c)
         m = s["months"]
-        self.assertEqual((m[0]["opening"], m[0]["closing"]), (10000, 10000 + a + b))
+        self.assertEqual((m[0]["opening"], m[0]["closing"]), (pockets.CAPITAL, pockets.CAPITAL + a + b))
         self.assertEqual(m[1]["opening"], m[0]["closing"])      # closing agle mahine ka opening
         self.assertEqual((s["totals"]["hit_days"], s["totals"]["by_game"]["FB"], s["totals"]["by_game"]["GB"]), (2, 1, 1))
         self.assertEqual(s["totals"]["won"] - s["totals"]["spent"], s["totals"]["net"])

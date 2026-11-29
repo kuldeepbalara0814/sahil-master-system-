@@ -1,6 +1,6 @@
 """Auto paper pockets (patterns/015_auto_pockets/README.md). Sirf KAGAZ ka hisaab, asli paisa nahi.
 
-Har tarah ki list ka apna Rs 10,000 ka pocket, ek hi niyam (Meri Window wala): har jodi par FB Rs 10, na aaye to GB Rs 15, GL Rs 20, DS Rs 25;
+Har tarah ki list ka apna Rs 15,000 ka pocket, ek hi niyam (Meri Window wala): har jodi par FB Rs 10, na aaye to GB Rs 15, GL Rs 20, DS Rs 25;
 jis game me aaye wahin us din ruk. Milta hai stake ka 95 guna (list kitni bhi badi ho).
 Tokri us din ke subah ke scan (DS ke baad) par ek baar LOCK; result aane ke baad bani tokri (late) ginti me nahi.
 Ginti START se; balance chalta rehta hai (mahine ka closing = agle mahine ka opening). data/pockets.json kabhi kaata nahi jata."""
@@ -11,7 +11,7 @@ import random
 from . import baar, card, data, rank, window, yaad
 
 START = dt.date(2026, 12, 1)
-CAPITAL = 10000
+CAPITAL = 15000                                 # user, 30 Nov 2026: 10,000 ki jagah 15,000 (pehli tokri 01 Dec se pehle)
 TOP = 30
 LISTS = (("top30", "30 jodi (sab pattern)"), ("dost", "Dost 30"), ("baar", "Baar (din) ki jodi"), ("rashi", "Rashi (Naksha-Rashi) 30"),
          ("naksha", "Naksha (naye)"), ("naksha_sab", "Naksha sab (naye + pehle bane)"), ("card007", "Card 007"), ("family", "Family"),

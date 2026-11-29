@@ -1,5 +1,5 @@
 "use strict";
-/* AUTO PAPER POCKETS: Monitor tab ke upar. Har list ka apna Rs 10,000 ka kagaz ka pocket (/api/pockets). */
+/* AUTO PAPER POCKETS: Monitor tab ke upar. Har list ka apna Rs 15,000 ka kagaz ka pocket (/api/pockets). */
 (function(){
 const rs=n=>(n<0?"-":"")+"Rs "+Math.abs(Math.round(n)).toLocaleString("en-IN");
 const d2=s=>{const [,m,d]=String(s).split("-").map(Number);return d+" "+["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][m-1]};

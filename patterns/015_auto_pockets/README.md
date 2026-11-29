@@ -3,7 +3,7 @@
 User: "30 jori ka auto jaisa har tarah ki list ka alag 10000 pocket, roz apne aap, same niyam; hit kab, kaunsi, kis location par; fayda nuksan, report card, Excel statement; mahina badle to closing opening me aaye."
 
 - **Kahan:** Monitor tab ke upar (index), "Kholo" se din-wise hisaab, "Excel statement download".
-- **Pocket:** 30 jodi, Dost 30, Baar, Rashi (Naksha-Rashi) 30, Naksha naye, Naksha sab (naye + pehle bane), Card 007, Family, Dana-Farak, Jodi-Copy, Haal wali 30, aur **Random 30 (tulna)**. Har ek Rs 10,000.
+- **Pocket:** 30 jodi, Dost 30, Baar, Rashi (Naksha-Rashi) 30, Naksha naye, Naksha sab (naye + pehle bane), Card 007, Family, Dana-Farak, Jodi-Copy, Haal wali 30, aur **Random 30 (tulna)**. Har ek Rs 15,000 (user, 30 Nov: pehle 10,000 tha; pehli tokri se pehle badla).
 - **Niyam (Meri Window wala):** har jodi par FB 10, GB 15, GL 20, DS 25; hit par us din ruk; milta hai 95 guna (hamesha).
 - **Tokri:** subah DS ke scan par ek baar lock; result ke baad bani tokri nahi ginti.
 - **Shuru:** 01 Dec 2026. Balance chalta rehta hai, isliye mahine ka closing = agle mahine ka opening. Paisa kam pade to wo din "paisa kam" likha jata hai (apne aap naya paisa nahi judta).
@@ -37,4 +37,10 @@ Ek bhi na ho to nateeja: **random se alag saabit nahi.** Chaaron ho jayen to bhi
 - **Faisla 12 mahine par (Dec 2026 - Nov 2027, ~1440 result):** ek-ek hit **32.4% ya zyada** AUR balance Random 30 pocket se zyada. Warna: saabit nahi.
 - Dec-Jan ke 2 mahine (~240 result) se ye saabit ya radd **nahi** ho sakta; beech me sirf dekhna.
 - Is pocket ka "30 jodi" (`top30`) ki parakh par koi asar nahi.
+
+## 30 jodi: DOOSRA PAIMANA (user "A5", 30 Nov 2026; 01 Dec ke pehle result se pehle likha)
+Upar wala niyam (Dec 28/30, Jan 26/30, Random se aage) waisa hi hai. Saath me ye alag likha jayega:
+- **Hit %:** har lock hui "30 jodi" tokri me ek-ek result gino: (tokri me aaye result) / (gine gaye result). Har khel din ginta hai, pocket me paisa ho ya na ho; late tokri wala din nahi.
+- **Tulna:** ganit ka 30% (pehle se tay 30 jodi ka random hit). 95 guna par barabar rehne ke liye 31.58%.
+- Dec-Jan (~240 result) me jhool lagbhag +/-6 point (2 SE) hai; ye ginti sirf likhne ke liye, isse akele saabit ya radd nahi hota.
 

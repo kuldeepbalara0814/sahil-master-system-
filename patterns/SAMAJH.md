@@ -48,7 +48,7 @@ Sikhaai abhi adhuri hai (step 1/2/3 khelna): `002_mapping_pattern/README.md`.
 - **Number Rank** (`rank.py`): score = kitne alag pattern ne jodi di + dost ke point + 2 agar Baar me.
 - **30 jodi** = Rank ke upar ke 30 (Meri Window tokri).
 - **Roz ka card** (`card.py`, user ka tarika): (30 jodi) aur (Naksha naye + pehle bane) aur (Dost 30), **teeno me** jo jodi. Unme se jo us din ki Baar me bhi = **SOLID** (upar hara), baaki **SPOT**. Neeche FD GB GL DS. DS aur lock ke bina nahi banta.
-- **Pocket** (`pockets.py`): har list ka Rs 10,000 kagaz: har jodi par FD 10, GB 15, GL 20, DS 25; hit par us din ruk; 95 guna (hamesha). Random 30 pocket tulna ke liye. 01 Dec 2026 se.
+- **Pocket** (`pockets.py`): har list ka Rs 15,000 kagaz: har jodi par FD 10, GB 15, GL 20, DS 25; hit par us din ruk; 95 guna (hamesha). Random 30 pocket tulna ke liye. 01 Dec 2026 se.
 - Parakh ke pehle se tay niyam: `015_auto_pockets/README.md`.
 - Ganit: is seedhi me har chaal ausat ghate ki hai (95/100). Koi list random se saaf aage ho tabhi baat.
 

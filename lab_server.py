@@ -1017,7 +1017,7 @@ def _pocket_data():
 
 @app.get("/api/pockets")
 def api_pockets():
-    """Auto paper pockets: har list ka apna Rs 10,000 ka kagaz ka hisaab (patterns/015_auto_pockets/README.md)."""
+    """Auto paper pockets: har list ka apna Rs 15,000 ka kagaz ka hisaab (patterns/015_auto_pockets/README.md)."""
     scan_today(state()[0])                                       # aaj ki tokri lock ho jaye (agar scan purana ho)
     return jsonify(pockets.view(*_pocket_data()))
 

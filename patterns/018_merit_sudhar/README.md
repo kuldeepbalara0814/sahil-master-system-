@@ -508,6 +508,8 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 > Kal (user): ek-ek cheez ki agent se jaanch.
   ➜ **Sujhav:** Agent ko do kaam: (1) live app ke har tab/list ko data se milana, (2) har Excel banane wale code me khud-jaanch.
 
+> User ke jawab (30 Nov ~00:45): A5 (doosra paimana jodo), B5 (Baar rehne do), C5 (dohre vote rehne do), D5 (pocket chalein, faisla sirf 30 jodi aur haal wali), E5 (rukne ka niyam likho, pocket 15,000). F ka jawab aur "kitne fail par rukna" baaki.
+
 ## Badlav jo 30 Nov raat push hue (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).

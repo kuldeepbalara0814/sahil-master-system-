@@ -54,7 +54,7 @@ Roz 8 baar apne aap fetch + scan (IST): FB result ke baad 6:45 pm (retry 7:15), 
 - Asli bazaar me katauti/limit lagti hai, isliye kagaz ka +% asli me kam ho sakta hai.
 
 ## Meri Window ki pocket
-Roz subah ke pehle scan me us din ki tokri lock hoti hai (baad me nahi badalti): (1) naye Naksha pattern ki jodi, (2) Top 30 jodi. Ladder: FB par har jodi Rs 10; na aaye to GB par Rs 15; na aaye to GL par Rs 20; na aaye to DS par Rs 25. Jis game me hit aaya wahin ruk jao. Do alag pocket, har ek Rs 10,000. Hit par har jodi ka 95 guna (40 ya zyada jodi par 90). Pocket ki ginti 25 Nov 2026 se.
+Roz subah ke pehle scan me us din ki tokri lock hoti hai (baad me nahi badalti): (1) naye Naksha pattern ki jodi, (2) Top 30 jodi. Ladder: FB par har jodi Rs 10; na aaye to GB par Rs 15; na aaye to GL par Rs 20; na aaye to DS par Rs 25. Jis game me hit aaya wahin ruk jao. Do alag pocket, har ek Rs 10,000. Hit par har jodi ka 95 guna (list kitni bhi badi ho). Pocket ki ginti 25 Nov 2026 se.
 
 ## PIN wale kaam
 Hath se result dalna/badalna/hatana, fetch, paper bet lagana, pattern board save/delete, Lab ka idea save/delete: ye ADMIN PIN se hi hote hain. Bot PIN nahi batata. Manual scan ("Abhi scan karo") par 30 second ka cooldown hai.
