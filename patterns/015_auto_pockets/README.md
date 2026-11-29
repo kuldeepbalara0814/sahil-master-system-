@@ -3,7 +3,7 @@
 User: "30 jori ka auto jaisa har tarah ki list ka alag 10000 pocket, roz apne aap, same niyam; hit kab, kaunsi, kis location par; fayda nuksan, report card, Excel statement; mahina badle to closing opening me aaye."
 
 - **Kahan:** Monitor tab ke upar (index), "Kholo" se din-wise hisaab, "Excel statement download".
-- **Pocket:** 30 jodi, Dost 30, Baar, Rashi (Naksha-Rashi) 30, Naksha naye, Naksha sab (naye + pehle bane), Card 007, Family, Dana-Farak, Jodi-Copy, aur **Random 30 (tulna)**. Har ek Rs 10,000.
+- **Pocket:** 30 jodi, Dost 30, Baar, Rashi (Naksha-Rashi) 30, Naksha naye, Naksha sab (naye + pehle bane), Card 007, Family, Dana-Farak, Jodi-Copy, Haal wali 30, aur **Random 30 (tulna)**. Har ek Rs 10,000.
 - **Niyam (Meri Window wala):** har jodi par FB 10, GB 15, GL 20, DS 25; hit par us din ruk; milta hai 95 guna (hamesha).
 - **Tokri:** subah DS ke scan par ek baar lock; result ke baad bani tokri nahi ginti.
 - **Shuru:** 01 Dec 2026. Balance chalta rehta hai, isliye mahine ka closing = agle mahine ka opening. Paisa kam pade to wo din "paisa kam" likha jata hai (apne aap naya paisa nahi judta).
@@ -30,4 +30,11 @@ Ek bhi na ho to nateeja: **random se alag saabit nahi.** Chaaron ho jayen to bhi
 
 **Parakh ke dauran niyam jama:** December-January me 30 jodi banane ka tarika (`lab/rank.py`, aur usme vote dene wale pattern) nahi badlega. Badalna pada to parakh usi din se dobara shuru, aur yahan likha jayega.
 - **Roz ka card pocket (28 Nov, user: "us card ko 10000 pocket se jod do, jahan pass wahin stop"):** card ke saare number (solid + spot) usi lock tokri se; wahi seedhi aur niyam; 01 Dec se. Isse 30 jodi ki parakh par koi asar nahi.
+
+## Haal wali 30 pocket: PEHLE SE TAY NIYAM (user ki haan, 29 Nov 2026; pehle result se pehle likha)
+- **Tokri:** lock ke samay sabse naye 30 alag number (aakhri results se ulta, seedhe; palat nahi). Koi pattern, rank ya haath nahi.
+- **Kyun:** patterns/018: 2013-Nov 2024 me ek-ek hit 33.2% (random 30). Wahi vichar purane data se aaya hai, isliye saboot sirf aage ke din.
+- **Faisla 12 mahine par (Dec 2026 - Nov 2027, ~1440 result):** ek-ek hit **32.4% ya zyada** AUR balance Random 30 pocket se zyada. Warna: saabit nahi.
+- Dec-Jan ke 2 mahine (~240 result) se ye saabit ya radd **nahi** ho sakta; beech me sirf dekhna.
+- Is pocket ka "30 jodi" (`top30`) ki parakh par koi asar nahi.
 

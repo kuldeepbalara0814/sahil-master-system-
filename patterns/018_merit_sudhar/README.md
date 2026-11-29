@@ -2,6 +2,28 @@
 
 Sab kagaz ka puzzle. App ki 30 jodi ka tarika abhi badla nahi. 30 Nov subah 1 Dec ki pehli tokri lock hogi; tarika badalna ho to usse pehle (aaj raat) tay karna hai.
 
+## KAAM KI BAATEIN (chahe 1% ki ho) - user: "highlight karke likhna"
+1. **Haal wali 30 jodi** (sabse naye number): ek-ek hit **33.2%** banaam random 30; 12/12 saal 30 se upar. Paisa kinara patla (+2.6%), 2020-2023 minus.
+2. **Murda number murda nahi:** pichle 3 din wali jodi (palat samet) random se **1.15 guna** aati hai (1 saal me 1.09). Inhe tokri se NIKALNA nahi.
+3. **Dana-farak 1.13** (mazboot) banaam **Dana-gap 0.81** (kamzor) - dono ko barabar vote dena shayad theek nahi.
+4. **Baar ki jodi** random se kam (0.87; haal me 0.83, lambi fail 13) - Baar ke +2 point par dobara sochna.
+5. **Jodi-Copy 1.19** aur **Steps 007 1.23** - thoda upar, par abhi saabit nahi (kam data).
+6. **Merit ka wazan badalne se** (4 tareeke) koi saaf fayda nahi; **Rashi 2b hatane se** hit gira (30.8 -> 28.7).
+7. **Haal ke 6 mahine kamzor** hone par bhi agla mahina saamaan raha - jaldi band/badlav nahi.
+8. **GB+GL / GB+GL+DS:** ek fail din ka nuksan kam (-750 / -1350), par lagatar fail zyada. ROI ka farak pakka nahi.
+9. **Lagatar fail ke baad "ab to aayega"** - saabit nahi (1.03, +/-0.07).
+10. **Mile bug:** Dana chhuti wala box (theek), 90 guna (ab 95). Jaanchne baaki: hu-ba-hu dohre item ke extra vote.
+
+## FAISLE (user, 29 Nov: "upar apki saari suggestion par haan")
+| # | Baat | Faisla |
+|---|---|---|
+| 1 | 95 guna live | haan |
+| 2 | Haal wali 30 ka alag pocket (01 Dec se) | haan - bana |
+| 3 | 30 jodi se Rashi 2b hatana | nahi |
+| 4 | Dana chhuti bug theek | haan - hua |
+| 5 | Lagatar-fail wala niyam | nahi |
+Live (push) sirf user ke "push karo" par. **Samay seema: 29 Nov ka DS aane se pehle (30 Nov subah ~5 baje); usi scan par 1 Dec ki tokri lock hoti hai.**
+
 ## User ne aaj kya kaha (kram se)
 1. 30 jodi roz pass ho rahi hai; backtest aur din-ba-din alag hote hai; apne 7 saal ki R&D par bharosa.
 2. Fail dino me number pattern me hota hai par merit me 30 ke andar nahi aata - merit ka wazan theek nahi.
@@ -119,12 +141,8 @@ Naksha 0.92 (+/-0.16) 41% 7/10 | 2b 1.02 (+/-0.02) 100% 705/0 | Family 1.02 43% 
 - 28 Nov ki pehli jaanch: haal wali 30 = 1.05 (6 mah) / 1.07 (1 saal); murda 3 din = 1.07 / 1.09; baar = 0.83 / 0.78 (lambi fail 13). Badlav ka ishara: koi nahi. Lock wali tokriyon me data kam (1 Dec se bharega).
 - Ye apne aap nahi chalta; Claude se "hafta jaanch" kehne par chalta hai. Tarika badalna ho to user ki haan; 30 jodi badli to Dec-Jan parakh dobara shuru.
 
-## Badlav jo taiyar hai par PUSH NAHI
-- `payout-95` branch: har jagah 95 guna (40+ jodi par 90 wala hataya, "90x ROI" hataya). HANDOFF 85.
+## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
+- 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
 
-## Faisle baaki (aakhir me)
-- [ ] 95 guna push?
-- [ ] 30 jodi se Rashi 2b hatana / alag pocket / waisa hi?
-- [ ] Dana chhuti wala bug (1 Dec se pehle?)
-- [ ] 24/40 jodi ke pocket?
-- [ ] "Haal wali 30" ka alag pocket 1 Dec se? (30 Nov subah se pehle push chahiye)
+## Baaki (faisla nahi hua)
+- 24/40 jodi ke pocket; GB-GL khel; Dana farak/gap ka alag wazan; Baar ke point; dohre item ke vote.

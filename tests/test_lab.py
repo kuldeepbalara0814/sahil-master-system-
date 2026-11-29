@@ -1321,6 +1321,16 @@ if __name__ == "__main__":
 
 
 class DanaFarakTests(unittest.TestCase):
+    def test_box_ending_on_month_holiday_is_not_running_next_day(self):
+        from lab import dana_farak as df
+        base = dt.date(2026, 11, 27)                             # box 27 -> 30 Nov (chhuti), play date 1 Dec
+        rows = [(base + dt.timedelta(days=i), [10 + 20 * i, 3, 47, 69], "t") for i in range(3)]
+        self.assertEqual(data.play_date(rows), dt.date(2026, 12, 1))
+        ev = df.events(rows, base, base)
+        self.assertTrue(ev)
+        self.assertNotIn("chalu", {e["status"] for e in ev})
+        self.assertIn("chalu", {e["status"] for e in df.events(rows[:2], base, base)})     # 29 Nov abhi baaki: box chalu
+
     def test_numbers(self):
         from lab import dana_farak as df
         self.assertEqual(df.play_numbers(df.relation(10, 20), 10)[0], [1, 2, 10, 20])
@@ -2117,6 +2127,8 @@ class AutoPocketTests(unittest.TestCase):
         day = st["days"][data.play_date(rows).isoformat()]["lists"]
         self.assertEqual(sorted(day), sorted(k for k, _ in pockets.LISTS))
         self.assertTrue(all(len(v) == len(set(v)) and all(0 <= n <= 99 for n in v) for v in day.values()))
+        self.assertEqual(len(day["haal30"]), 30)
+        self.assertIn(rows[-1][1][3], day["haal30"])             # sabse naya result andar
         for k in ("top30", "dost", "rashi", "random"):
             self.assertLessEqual(len(day[k]), 30)
         x, r = self._state()

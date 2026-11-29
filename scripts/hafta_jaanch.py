@@ -17,24 +17,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
-from lab import baar, data  # noqa: E402
+from lab import baar, data, pockets  # noqa: E402
 
 HAAL_DIN, NAYE_DIN, PURANE_DIN, MIN_HAAL, ALARM_Z = 182, 56, 365, 60, 2.5
 
 
 def pal(n):
     return (n % 10) * 10 + n // 10
-
-
-def haal30(past):
-    out = []
-    for _, vals, _ in reversed(past):
-        for n in reversed(vals):
-            if n not in out:
-                out.append(n)
-            if len(out) == 30:
-                return set(out)
-    return set(out)
 
 
 def murda3(past):
@@ -48,13 +37,13 @@ def computed(rows, since):
         if d < since or i < 30:
             continue
         past = rows[:i]
-        out["haal wali 30"].append((d, haal30(past), vals))
+        out["haal wali 30"].append((d, pockets.haal30(past), vals))
         out["murda (3 din, palat)"].append((d, murda3(past), vals))
         out["baar ki jodi"].append((d, set(baar.tokri(past, d.weekday(), asof=d)["numbers"]), vals))
     return out
 
 
-def locked(rows, window_log, pockets):
+def locked(rows, window_log, state):
     """App ki us din lock hui tokri (jo sach me pehle bani thi)."""
     res = {d: vals for d, vals, _ in rows}
     out = {}
@@ -66,7 +55,7 @@ def locked(rows, window_log, pockets):
 
     for day, v in sorted(window_log.get("days", {}).items()):
         add("lock: 30 jodi", day, [x["n"] for x in v.get("top30", [])])
-    for day, v in sorted(pockets.get("days", {}).items()):
+    for day, v in sorted(state.get("days", {}).items()):
         if v.get("late"):
             continue
         for key, nums in v.get("lists", {}).items():

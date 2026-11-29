@@ -15,12 +15,25 @@ CAPITAL = 10000
 TOP = 30
 LISTS = (("top30", "30 jodi (sab pattern)"), ("dost", "Dost 30"), ("baar", "Baar (din) ki jodi"), ("rashi", "Rashi (Naksha-Rashi) 30"),
          ("naksha", "Naksha (naye)"), ("naksha_sab", "Naksha sab (naye + pehle bane)"), ("card007", "Card 007"), ("family", "Family"),
-         ("dana", "Dana-Farak"), ("copy", "Jodi-Copy"), ("card", "Roz ka card (30 + Naksha + Dost)"), ("random", "Random 30 (sirf tulna)"))
+         ("dana", "Dana-Farak"), ("copy", "Jodi-Copy"), ("card", "Roz ka card (30 + Naksha + Dost)"), ("haal30", "Haal wali 30 (sabse naye number)"),
+         ("random", "Random 30 (sirf tulna)"))
 GAMES = ("FB", "GB", "GL", "DS")
 
 
 def new_state():
     return {"days": {}}
+
+
+def haal30(rows):
+    """Aakhri results se ulta chalte hue pehle 30 alag number (seedhe, palat nahi). Pattern se koi lena nahi."""
+    out = []
+    for _, vals, _ in reversed(rows):
+        for n in reversed(vals):
+            if n not in out:
+                out.append(n)
+            if len(out) == TOP:
+                return set(out)
+    return set(out)
 
 
 def baskets(rep, rows):
@@ -34,6 +47,7 @@ def baskets(rep, rows):
             "naksha": sorted({n for it in window.baskets(rep, rows)[1] for n in it["numbers"]}),
             "naksha_sab": sorted(yaad.view(rows)["aaj"]["all"]),
             "card007": sorted(window.steps007(rep)["all"]),
+            "haal30": sorted(haal30(rows)),
             "random": sorted(random.Random(f"sahil-{play.isoformat()}").sample(range(100), TOP))}
     out["card"] = card.numbers(out)["teeno"]                 # roz ke card ke saare number (solid + spot), isi lock se
     return out

@@ -85,6 +85,7 @@ def events(rows, d_from, d_to):
     """Har pair (ya beech-khali) ka event. c1 ki tarikh d_from..d_to me."""
     cells = _cells(rows)
     last = rows[-1][0]
+    play = data.play_date(rows)                             # mahine ki chhuti par khatam box agle din "chalu" na rahe
     ev = []
     for i, c1 in enumerate(cells):
         if not (d_from <= c1[0] <= d_to):
@@ -113,7 +114,7 @@ def events(rows, d_from, d_to):
             after = span[j + 1:]
             hit = next((c for c in after if c[2] in core), None)
             shit = next((c for c in after if c[2] in series), None)
-            status = "pass" if hit else "pass2" if shit else "fail" if last >= end else "chalu"
+            status = "pass" if hit else "pass2" if shit else "fail" if end < play else "chalu"
             ev.append({"kind": rel[0], "c1": c1, "c2": c2, "end": end, "core": core, "series": series, "amb": other > 0, "other": other,
                        "hit": hit, "shit": shit, "status": status, "rem": rem, "t": 1 - (1 - len(core) / 100) ** rem})
     return ev

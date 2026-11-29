@@ -98,15 +98,13 @@
 - `tests/test_core.py`: 6 test
 - `tests/test_fetcher.py`: 5 test
 - `tests/test_hafta.py`: 6 test
-- `tests/test_lab.py`: 169 test
+- `tests/test_lab.py`: 170 test
 - `tests/test_mcp.py`: 13 test
 - `tests/test_paper.py`: 7 test
 - `tests/test_server.py`: 8 test
 
-## HANDOFF ke aakhri faisle (kul 86)
+## HANDOFF ke aakhri faisle (kul 88)
 
-- 75. 28 Nov 2026:
-- 76. 30 jodi ki parakh ka niyam tay (user ki haan, 28 Nov 2026):
 - 77. Claude connector (MCP), 28 Nov 2026 (user ka patch, jaanch kar lagaya, user ki haan se push):
 - 78. Connector ke 9 aur sirf-padhne wale tool (user, 28 Nov 2026):
 - 79. Roz ka card (user, 28 Nov 2026: "same card same design roj app banaye, DS ka result aane ke baad, kal ke old par nahi"):
@@ -117,3 +115,5 @@
 - 84. first_seen backfill (bahari AI jaanch, 28 Nov 2026; maine verify ki):
 - 85. Payout hamesha 95 guna (user, 29 Nov 2026: "95 guna milta hai, 90 nahi; sab jagah 95"):
 - 86. Hafta jaanch (user, 29 Nov 2026: "tracker har week dekhe kuch badal to nahi raha"):
+- 87. Haal wali 30 pocket (user haan, 29 Nov):
+- 88. Dana-Farak chhuti bug theek (29 Nov, Sonnet agent ne pakda, verify kiya):
