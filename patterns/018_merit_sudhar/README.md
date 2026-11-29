@@ -30,6 +30,19 @@ Sab kagaz ka puzzle. App ki 30 jodi ka tarika abhi badla nahi. 30 Nov subah 1 De
 
 > User (29 Nov): in highlight baaton par push baad me, sudhar karwake; tab tak ye yahan waisi hi rahen (inpar abhi code nahi).
 
+## DOOSRE AI KE KAAM KE IDEA (highlight) - user: "faisla aap nahi loge"
+Sab sawal-jawab ek jagah: research/reviews/2026-11-29_sawal_jawab.txt. Koi bhi idea user ke faisle ke bina nahi lagega.
+1. Dec niyam ke saath doosra paimana (hit % + barabar-daanv ROI vs Random) - chaaron AI ne niyam ko sakht kaha.
+2. Parakh barabar daanv par bhi likho (Gemini).
+3. Rukne ka niyam: pocket, daanv, kitne fail par band (Sarvam, Gemini, Claude).
+4. Naksha ko app me "random jaisa" likhkar dikhao (Claude); Naksha ka shuffle test baaki (Sarvam).
+5. Guide: har tab "ye kya NAHI batata" + fail din ka udaharan + random jaisa number.
+6. Budget: thanda samay, samay ki hadd, kul nafa-nuksan reset na ho.
+7. Economics unit: expected value, doobne ka khatra, Kelly; chhota simulator.
+8. Khud naye pattern: data ke 3 hisse, shuffle se tulna, aakhri hissa ek baar.
+9. Tracker sirf sehat-nigrani (Gemini).
+  ➜ **Sujhav:** 1 sirf 1 Dec se pehle ho sakta hai; baaki par aaram se faisla.
+
 ## FAISLE (user, 29 Nov: "upar apki saari suggestion par haan")
 | # | Baat | Faisla |
 |---|---|---|

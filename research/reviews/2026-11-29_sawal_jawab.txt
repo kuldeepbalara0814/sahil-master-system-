@@ -1,0 +1,206 @@
+SAHIL LAB - SAWAL JAWAB (29 Nov 2026)
+Chaar AI ki rai ek jagah. Ek-ek sawal padho, neeche apna faisla likho.
+
+- "Meri rai" sirf SUJHAV hai. Faisla aapka.
+- Meri jaanch = jo maine khud data par chalaya.
+- Guna 1.00 = random jaisa. Kagaz ka khel; asli paisa nahi.
+- Opus agent ki jaanch abhi chal rahi hai, wo baad me judegi.
+
+SAWAL KI SUCHI
+1 Naksha          2 Naksha khud naye banaye   3 Dost pattern
+4 30 jodi ki merit  5 Baar ke point          6 Dohre vote
+7 Haal wali / Murda  8 24-30-40 ya top 15    9 Lagatar fail
+10 Game chhodna     11 Paise ki seedhi       12 Tracker
+13 Dec-Jan niyam    14 13 pocket             15 Guide
+16 Psychology       17 Budget                18 Economics
+19 Aapki soch       20 Sabse bada dhokha, agla test
+
+=====================================================
+SAWAL 1: NAKSHA KITNE KAAM KA HAI?
+Humari baat: 705 din me 169 pass, random umeed 179 (0.94). 86% din koi pass nahi. Ek naksha tikta nahi.
+- Sarvam: Hisaab imaandar. Par naksha ki paribhasha aur roz kitne dhanche try hue, ye nahi likha. Shuffle kiye data par naksha chala kar tulna karo.
+- Gemini: Naksha ko band (archive) karo, shor hai; ispar samay mat lagao.
+- Muse: Sahi natija. Ek naksha tikta nahi, kul random se halka neeche.
+- Duet Claude: App rang aur photo se dikhata hai to lagta hai kuch khaas hai. "Signal" nahi, "dekhne ki cheez" likho.
+- Meri rai: Abhi random jaisa. Hatao mat; app me saaf likho "random jaisa". Sarvam wala Naksha-shuffle test maine abhi NAHI kiya.
+AAPKA FAISLA: ______________________
+
+=====================================================
+SAWAL 2: KYA NAKSHA KHUD NAYE PATTERN BANA SAKTA HAI?
+- Sarvam: Niyam pehle code me likho. 2013-2022 par banao, 2023-2026 par jaancho. Yahi khoj shuffle data par bhi chalao; asli unke 99% se upar ho tab maano.
+- Gemini: Galat disha (jhoothe pattern ki factory). Karna hi ho to data ke 3 hisse, bahut sakht pass-niyam, shuffle se tulna.
+- Muse: Banane ka tarika pehle likho, baad ke data par jaancho, utne hi random niyam banao, kitne try kiye ginkar rakho.
+- Duet Claude: Kitne niyam banenge pehle likho; aakhri hissa sirf ek baar kholo; random niyam usi raaste se guzaro.
+- Meri rai: Ho sakta hai, par khatra bada. Upar ki sharton ke bina mat karo. Dec se pehle nahi.
+AAPKA FAISLA: ______________________
+
+=====================================================
+SAWAL 3: HAATH SE BANAYA DOST JODI PATTERN
+- Sarvam: Aam galti: yaad wale udaharan se banana, dhundhli shart, paimana baad me, kai roop try karna. Code me likhkar saare dinon par bina chune chalao.
+- Gemini: 2024-26 dekhkar socha hoga, to purane an-dekhe saal (2013-18) aur aage ke din par jaancho. Niyam sakht code ho.
+- Muse: Result dekhkar banana, usi data par jaanchna, 30 jodi ka random 30% bhoolna.
+- Duet Claude: Dheeli paribhasha, "bas chook gaya" ko aadha pass ginna, achha dikhte hi ginti rok dena.
+- Meri rai: Aap tasveer dikhao; main niyam likhkar aapse haan lunga, phir test.
+AAPKA FAISLA: ______________________
+
+=====================================================
+SAWAL 4: 30 JODI KI MERIT (VOTE) SAHI HAI?
+Meri jaanch: app 30 = 30.8%, random 30 = 30.7%. Wazan ke 4 tareeke se bhi sudhar nahi.
+- Sarvam: Vote aapas me jude hain; 80% akele Rashi 2b se. Wazan badalna chhod do.
+- Gemini: Jis pattern ka asar random ya kam, uska wazan zero karo. Ek hi signal 3 baar gina ja raha.
+- Muse: Pattern aazaad nahi; zyada vote = zyada pakka nahi.
+- Duet Claude: Ranking kuch nahi jod rahi. Barabar score ka niyam bhi likho (abhi: chhota number pehle).
+- Meri rai: Sahmat ki ranking random jaisi hai. Par Dec-Jan test ke beech mat badlo.
+AAPKA FAISLA: ______________________
+
+=====================================================
+SAWAL 5: BAAR KO 2 POINT - HATAYEIN?
+- Sarvam: Galat hai, hatao.
+- Gemini: Turant hatao, ya code me bug jaancho.
+- Muse: Galat; hatao ya pehle se tay karke jaancho.
+- Duet Claude: Seedha galat, 1 Dec se pehle hatao.
+- Meri jaanch: hatane par 30.78% se 30.99% (farak +0.20, galti ki had 0.42). Roz aadhi-ek jodi hi badalti hai.
+- Meri rai: Mat badlo; farak saabit nahi. (Baar akela kamzor hai, ye sach hai.)
+AAPKA FAISLA: ______________________
+
+=====================================================
+SAWAL 6: HU-BA-HU DOHRE VOTE - BUG HAI?
+- Sarvam: Ek baar ginkar tulna karo.
+- Gemini: Dohre vote hatao.
+- Muse: Jaldi suljhao, score bigad sakta hai.
+- Duet Claude: Dec test se pehle jaancho.
+- Meri jaanch: ek baar ginne par hit 30.78% se GIRKAR 29.81%.
+- Meri rai: Jaisa hai rehne do.
+AAPKA FAISLA: ______________________
+
+=====================================================
+SAWAL 7: HAAL WALI 30 (33.2%) AUR MURDA (1.15) ASLI HAI?
+- Sarvam: Dono ek hi asar hai, do saboot nahi. Wajah ankon ka jhukav ho sakta hai. (Ye wajah GALAT nikli.)
+- Gemini: Data bug ya number ka jhukav ho sakta hai. Shuffle test, kitne din tak asar, saal-game table banao.
+- Muse: Idea usi data se bana. "Hamesha zyada aane wale 30" se tulna karo.
+- Duet Claude: Shayad asli. DS tarikh aur data nakal jaancho. Murda ka faayda ghat raha lagta hai.
+- Meri jaanch: shuffle me sabse zyada 31.14% (asli 33.16%). Nakal nahi. Asar 1 din 1.24, 7 din par khatam. Hamesha-wali 30 = 30.35% (random). FD, GB, GL me bhi dikha.
+- Meri rai: Data me kuch din ka dohrav sach lagta hai. Paise ka kinara patla; 2020-23 me seedhi se ghata. Aage ke din hi faisla karenge.
+AAPKA FAISLA: ______________________
+
+=====================================================
+SAWAL 8: 24, 30, 40 JODI - YA HAAL WALI TOP 15?
+- Sarvam: Size badalna chhod do, sab me ghata 4-5%.
+- Gemini: Haal wali me rank ke hisaab se dekho; asar upar ke number me ho to 30 lena edge patla karta hai.
+- Muse: Size se paisa nahi banta.
+- Duet Claude: Size se sirf pass din badalte hain.
+- Meri jaanch: haal wali me rank 1-15 sabse tez, 16-20 thoda, 21-30 barabar-paise se neeche.
+- Meri rai: App me 30 hi. "Haal wali 15" dekhkar mila hai, abhi sirf note.
+AAPKA FAISLA: ______________________
+
+=====================================================
+SAWAL 9: LAGATAR FAIL - AUR "AB TO AAYEGA"
+Humari baat: ek fail din chalega, lagatar nahi.
+- Sarvam: 5 lagatar fail = -10,500, 10,000 ka pocket khali (2 saal me lagbhag 30% mauka). Pocket, daanv aur rukne ka niyam likho.
+- Gemini: Lagatar fail aana normal hai; chhota daanv hi bachav.
+- Muse: Ye paisa bachane ki baat hai, chance badalne ki nahi.
+- Duet Claude: Koi list nahi rok sakti, sirf budget.
+- "Ab to aayega" par: chaaron sahmat ki niyam na jodna sahi tha.
+- Meri rai: Sahmat. Rukne ka niyam aap tay karo.
+AAPKA FAISLA: ______________________
+
+=====================================================
+SAWAL 10: FD YA KOI GAME CHHODEIN?
+- Sarvam: Behtar mat maano; kitna nuksan jhel sakte ho us hisaab se.
+- Gemini: Bahut jod try karke chuna, ye dhokha hai; wajah mile bina mat chhodo.
+- Muse: Abhi mat karo.
+- Duet Claude: Chhod do, ya aage ke data par pehle se tay karke jaancho.
+- Meri rai: Chaaron sahi savdhani bata rahe. Chaho to alag kagaz hisaab, warna chhodo.
+AAPKA FAISLA: ______________________
+
+=====================================================
+SAWAL 11: PAISE KI SEEDHI 10/15/20/25, HIT PAR RUKNA
+- Sarvam: Hisaab sahi. Rukne se ghata % nahi badalta.
+- Gemini: Jaanch barabar daanv par karo. Seedhi daanv badhana hai.
+- Muse: Ganit sahi, imaandar.
+- Duet Claude: Sirf utaar-chadhav ka aakar badalta hai.
+- Meri jaanch: 2020-23 me barabar daanv lagbhag barabar (0), seedhi -4 se -10%.
+- Meri rai: Parakh barabar daanv par bhi likho.
+AAPKA FAISLA: ______________________
+
+=====================================================
+SAWAL 12: HAFTE KA TRACKER
+- Sarvam: Design theek. Dekho ki purane se chunkar aage par jaancha (maine aise hi kiya tha).
+- Gemini: Sirf sehat-nigrani ho; usse tareeka mat badlo.
+- Muse: Hafte me ek baar sahi.
+- Duet Claude: Theek; 182-365 din bhi kai me se chuna gaya hai.
+- Meri rai: Lamba tracker (1.145) hamesha-murda (1.147) se behtar nahi. Sirf nigrani maano. Pehle maine badha kar kaha tha.
+AAPKA FAISLA: ______________________
+
+=====================================================
+SAWAL 13: DEC-JAN TEST (28/30 PASS) THEEK HAI?
+- Sarvam: Bahut sakht (abhi ki pass-dar par 1.7%). Hit % aur balance Random se zyada - ye rakho.
+- Gemini: Ise exam mat banao; sirf system jaanch. Faisla 12 mahine par.
+- Muse: 60 din chhota; asli faisla 12 mahine.
+- Duet Claude: 1 Dec se PEHLE badlo; har result ka hit % lambe samay.
+- Meri jaanch: 33.2% asli ho to bhi Dec pass ka mauka 4.5%.
+- Meri rai: Purana niyam rehne do, saath me doosra paimana (ek-ek hit % aur barabar-daanv ROI, Random 30 ke muqable). Sirf 1 Dec se pehle jud sakta hai.
+AAPKA FAISLA: ______________________
+
+=====================================================
+SAWAL 14: 13 POCKET EK SAATH
+- Gemini: Itni list me koi ek sirf kismat se aage dikhegi.
+- Muse: Ek "hamesha zyada aane wale 30" pocket aur jodo.
+- Duet Claude: Haal+murda ka ek naya model, alag pocket, 12 mahine.
+- Sarvam: Is par alag se kuch nahi kaha.
+- Meri rai: Pocket chalne do, par faisla sirf pehle se tay list par (30 jodi, haal wali 30). Naye pocket abhi nahi.
+AAPKA FAISLA: ______________________
+
+=====================================================
+SAWAL 15: NAYI GUIDE KAISI HO?
+- Sarvam: 3 line zarur: kagaz ka khel; har 100 par 5 ka ghata; aage ka record.
+- Gemini: Har tab par "ye kya NAHI batata", aur ek fail din ka udaharan.
+- Muse: Chhoti, aasaan - sahi.
+- Duet Claude: Har tab par uska "random jaisa" number chhota sa.
+- Meri rai: Chaaron ke point achhe, jod sakte hain. Aapne jaisi sochi hai wo batao.
+AAPKA FAISLA: ______________________
+
+=====================================================
+SAWAL 16: PSYCHOLOGY - KAUNSE JAAL, KAUNSI KITAB?
+- Sarvam: Hot-hand, near-miss, sunk cost, baad me tareeka badalna. Kitab: How We Know What Isn't So (Gilovich).
+- Gemini: Baad me ghera banana, ek jeet se tarika sahi maanna. Taleb (Fooled by Randomness), Annie Duke (Thinking in Bets).
+- Muse: Confirmation bias, sunk cost, sirf bache hue ko dekhna.
+- Duet Claude: Jeeta paisa halka lagna, guchhe dikhna. Kitab: Addiction by Design.
+- Meri rai: Ye hissa sabse kaam ka. Har jaal: matlab, apna udaharan, bachne ka tarika. Kitab aur saal chhapne se pehle main dobara jaanchunga.
+AAPKA FAISLA: ______________________
+
+=====================================================
+SAWAL 17: BUDGET KE NIYAM
+- Sarvam: Kagaz par 6 mahine plus bhi chale to asli paisa kabhi nahi.
+- Gemini: Barabar daanv; 3 fail din par 48 ghante rukna; kul nafa-nuksan kabhi reset na ho.
+- Muse: "Budget ghate ko faayde me nahi badalta" sabse upar likho.
+- Duet Claude: Samay ki bhi hadd; hadd khatam to 24 ghante rukna.
+- Meri rai: Sab achhe. Rukne ke ghante aap tay karo.
+AAPKA FAISLA: ______________________
+
+=====================================================
+SAWAL 18: ECONOMICS KE MODEL (UNIT)
+- Sarvam: Expected value, sab doobne ka khatra, Kelly. 50-30-20 ghar wale hisse me.
+- Gemini: Kelly, khud chalane wala simulator, compounding + mehngai, bade aankde ka niyam.
+- Muse: Pehle sirf expected value aur doobne ka khatra.
+- Duet Claude: Compounding + mehngai, karz/EMI ka asli byaaj, Kelly.
+- Meri rai: Pehle 3 unit: expected value, doobne ka khatra, Kelly (ghate wale khel me sahi daanv = zero). Baaki baad me.
+AAPKA FAISLA: ______________________
+
+=====================================================
+SAWAL 19: AAPKI SOCH (7 saal R&D, app badalti rahe)
+- Sarvam: Mehnat saboot nahi; har badlav par purana record dobara shuru.
+- Gemini: Bharosa data par; achha model sthir hota hai.
+- Muse: Baar-baar badalna khatra; freeze karke test behtar.
+- Duet Claude: Bharosa test ke tareeke par rakho, wahi aapki taakat.
+- Meri rai: Aapki "pehle test" wali aadat sabse achhi. Badlav kam aur tay samay par.
+AAPKA FAISLA: ______________________
+
+=====================================================
+SAWAL 20: SABSE BADA KHUD-DHOKHA AUR AGLA TEST
+- Sarvam: Ek asar ko do saboot ginna. Agla: shuffle test (ho chuka).
+- Gemini: Itni cheezein jaanchna ki koi kismat se achhi dikhe. Agla: 4-step jaanch (ho chuki).
+- Muse: Usi data se idea aur usi par jaanch. Agla: aage ke din par pocket.
+- Duet Claude: Bahut pattern aur rang, jabki asli baat ek seedhi hai. Agla: "lag curve" (kitne din tak - ho chuka), phir ek chhota model.
+- Meri rai: Agla asli saboot sirf aage ke din (1 Dec se). Tab tak naye pattern kam jodo.
+AAPKA FAISLA: ______________________
