@@ -464,6 +464,11 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 - User ka sawal "Claude/Ruflo khud kaise seekhte hai": Claude baat-cheet se khud nahi badalta (naya model banane par badalta hai); yaad file/notes se rehti hai; Ruflo bhi saved note/pattern dhoondh kar deta hai.
   ➜ **Sujhav:** Pehle chunne ki shart sikhao, tab lock; phir "anubhav diary" jisme har andaza aur natija likha jaye.
 
+#### AF-11: "Aaj 29 tarikh ko 3 mahine ke kaunse pattern khelne hai" (aaj_ki_suchi.py)
+- Data 28 Nov tak (28: 60 84 87 47): 178 pattern par khelna banta hai, 98/100 number. Sirf 2 step wale 49; aakhri 2 step same game-jodi 6; same game + sab ek disha 0. (29 Nov FD 69 us samay aa chuka tha; 98 number me kuch bhi aana mayne nahi rakhta.)
+- Download/Sahil_Aaj_29Nov_Tarika2.xlsx (filter wala).
+  ➜ **Sujhav:** User is list me se jo 2-3 pattern khud chunega, wahi chunne ki shart sikhayega.
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
