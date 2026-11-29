@@ -437,6 +437,13 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 > ⭐ User (29 Nov ~22:30): "aapki sabse badi kami - ek baar me sab par chala dete ho aur kah dete ho random jaisa; pehle seekhna kam, fatafat dekhna zyada." Ab se: sikhate waqt sirf seekhna; test tab jab user kahe aur niyam poora ho. Upar ke AF-4 aur AF-6 ke "paimana" wale aankde adhoore niyam par the - unhe tarike ka faisla na maana jaye.
   ➜ **Sujhav:** Pehle teeno tarike poore, har ek ka niyam user ki haan se, phir ek hi baar test.
 
+#### AF-7: Tarika 2 - user ka poora niyam (29 Nov ~22:35, user ke shabdon se)
+- Step: 14 rashi (14 ki family) ka number kisi bhi game (FD-DS) me, aur agli line me 59/95. Aise 2 step milein - same mahine, 2 mahine ya 3 mahine me.
+- Seedha khelna: 14 family ka number aaye -> SIRF agle din 59/95, FD se DS. Uske baad nahi, jab tak 14 family ka koi number dobara na khule.
+- Ulta (reverse): 59/95 pehle aaye -> agle din 14 ki poori family, FD se DS.
+- Ulta sirf step 3 me ho, zaroori nahi: step 1 seedha, step 2 ulta bhi ban sakta hai. Dono disha dekhni hai; jo baaki bacha aur apne samay me valid hai wahi khelna.
+  ➜ **Sujhav:** Code me har step ke saath disha (seedha/ulta) aur "valid kab tak" likha jaye. Test user ke kehne par.
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
