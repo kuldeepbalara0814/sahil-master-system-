@@ -380,6 +380,11 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 - Download/Sahil_Naksha_4_tarike_29Nov.xlsx (naksha4.py): sheet Mar-May 2025, 15 May tak ka data; tarike: sikhaya hua, rashi, game khisak kar (naya), aaina (naya).
   ➜ **Sujhav:** User dekhkar bataye kaunsa tarika aankh ko sahi lagta hai; tab use niyam banakar sab dino par random ke muqable parkho. Ek sheet par pass/fail saboot nahi.
 
+### AE. User: "maine pattern alag-alag tarah banaye, mera tarika 1/2/3, sab me step 1-4; pehle apne banaya wahi usi sheet par"
+- Samjha: Puzzle-Steps (007) usi Mar-May 2025 sheet par (15 May tak). Download/Sahil_Steps_MarMay2025.xlsx (steps_mid.py, app wala code). "Tarika 1/2/3" ka matlab user se poochhna baaki.
+- Mili kami: scripts/puzzle_pattern.py (akeli script) purani hai - 25 Nov ka "usi box par hi gino" niyam usme nahi; app (lab/steps.py) sahi hai. Abhi badla nahi.
+  ➜ **Sujhav:** Akeli script ko app jaisa karna ya "purani" likhna - baad ka chhota kaam.
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
