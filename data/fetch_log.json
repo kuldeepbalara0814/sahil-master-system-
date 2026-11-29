@@ -290,5 +290,13 @@
   "settled": 0,
   "new_bets": 0,
   "last_date": "2026-11-28"
+ },
+ {
+  "time": "2026-11-29T18:41:36+05:30",
+  "added": [],
+  "errors": [],
+  "settled": 0,
+  "new_bets": 0,
+  "last_date": "2026-11-28"
  }
 ]
