@@ -253,6 +253,9 @@ Naksha 0.92 (+/-0.16) 41% 7/10 | 2b 1.02 (+/-0.02) 100% 705/0 | Family 1.02 43% 
 7. User: "unhe unit me samjhayenge" (point 6 ke model; "unit" = paise ki ikai ya path/lesson - poochha hai).
   ➜ **Sujhav:** Dono jod sakte hai: har model ek chhota "Unit" (path), aur uske andar hisaab rupee ki jagah "unit" me (1 unit = apni tay ki rakam), taki dhyan paise se hatkar niyam par rahe.
 
+8. User: "sab baatein A se Z Download me do; Sarvam, Muse, Gemini se sahi/galat aur rai lenge; report aane par aap aur main point 1 se kaam shuru karenge; saath me test report README aur ek agent". File: Download/Sahil_Lab_A-Z_29Nov.txt (29 Nov shaam).
+  ➜ **Sujhav:** Teeno ko ek hi file aur ek hi sawal do; jawab aane par main har dawa data se jaanchunga, tab maanunga. Test shuru karte waqt ek agent saath rakhunga.
+
 > User: "apne sujhav aap banate jao; jab main final laagu karunga to har ek par aapke sujhav poochunga". (Hissa U ka kuch bhi bina unki haan ke nahi banega.)
 
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
