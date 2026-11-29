@@ -499,7 +499,9 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 - Step 3 banna shuru ho (hint: indicator aaye, ya reverse bane) to uska doosra pahlu us din ke game me dikhao. Bas.
   ➜ **Sujhav:** Code ka dhancha: compare(S1, S2) -> niyam (box lambai, laal, narangi ginti/family); watch(S3) -> hint -> bacha hua hissa = aaj ka khel, box ke andar. Pehle ek udaharan user ke format me, haan ke baad code.
 
-## Badlav jo 30 Nov raat push hue (branch payout-95)
+> User (30 Nov ~00:20): push se pehle 1 saal par dekho ki aise pattern bante bhi hai ya nahi; ek baat aur batani hai (isi niyam me likhni). Push taiyar, roka hua (224 tests OK).
+
+## Badlav jo 30 Nov raat push hone hai (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
 
