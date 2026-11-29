@@ -387,5 +387,40 @@
     "new": 52
    }
   ]
+ },
+ {
+  "asof": "2026-11-28",
+  "changes": [
+   {
+    "number": 19,
+    "period": "last3m",
+    "old": 24,
+    "new": 87
+   },
+   {
+    "number": 19,
+    "period": "month",
+    "old": 66,
+    "new": 60
+   },
+   {
+    "number": 54,
+    "period": "month",
+    "old": 93,
+    "new": 98
+   },
+   {
+    "number": 87,
+    "period": "last3m",
+    "old": 30,
+    "new": 19
+   },
+   {
+    "number": 98,
+    "period": "month",
+    "old": 52,
+    "new": 54
+   }
+  ]
  }
 ]
