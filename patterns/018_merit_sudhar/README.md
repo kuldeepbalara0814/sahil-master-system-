@@ -280,6 +280,22 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 - A = app jaisi; P = Baar ke +2 hata ke; Q = ek hi type ke hu-ba-hu dohre item (wahi game + wahi jodi) ek baar; R = dono. 705 din, 30 jodi, ek-ek hit.
 - Badlav ki salah tabhi: Dec24-Aug26 me A se farak (ek hi dino par) 2 SE se zyada ho AUR Sep-Nov26 me bhi ulta na ho. Warna ranking waisi hi.
 
+**Natija** (baar_dedupe.py; A ki 30 asli app se 705/705 din same):
+
+| Tareeka | Dec24-Aug26 hit (A se farak, +/-2SE) | Sep-Nov26 |
+|---|---|---|
+| A app | 30.78% | 28.45% |
+| P Baar point hata | 30.99% (+0.20 +/-0.42) | 28.74% (+0.29 +/-1.53) |
+| Q dohre item ek baar | 29.81% (-0.97 +/-0.80) | 27.59% (-0.86 +/-2.77) |
+| R dono | 30.50% (-0.28 +/-0.81) | 27.30% (-1.15 +/-3.05) |
+
+- Niyam ke hisaab se: **ranking me koi badlav nahi.** Baar point hatane ka farak nagany (0.6 jodi/din). Dohre vote hatane se hit gira, isliye use bug maan kar hatana theek nahi.
+  ➜ **Sujhav:** 30 jodi ka tarika Dec-Jan ke liye jaisa hai waisa rehne do; ye sawal band.
+
+### Y. Doosre Claude ki rai (research/reviews/2026-11-29_claude_AZ.txt)
+- Baaki teeno se milti; nayi baat: ranking ke saare badlav 1 Dec se PEHLE (X me jaancha); "lag curve" se haal+murda ek model, alag pocket 12 mahine; app me Naksha ko "signal" ki tarah na dikhana; budget me samay ki hadd bhi.
+  ➜ **Sujhav:** Lag-curve model aur Naksha par saaf likhi chetavni - dono baad ke kaam; Dec se pehle nahi.
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
