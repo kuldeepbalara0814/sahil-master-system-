@@ -346,6 +346,12 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 - Haal wali ki soch inhi saalon se nikli, aur upar ke 15 wala bantwara rank dekhne ke baad - isliye ye natija ummeed se achha dikhta hai.
   ➜ **Sujhav:** App 30 par naya daanv fayda nahi deta. A aur C ko sirf haal wali par kagaz me parakhne layak; B nahi.
 
+### AC. Dost pattern (point U-2 ki tasveer; user ke 2 screenshot 29 Nov: Sheets Sep-Nov 2026 + app ki dost table)
+- User: Dost ka number jab aata hai (seedha ya PALAT), apne saath 1, 2 se 3 dost number laata hai. Rang kam the (hara = poora samay, peela = 3 mahine, narangi = is mahina, neela = khud number). Har number ke dost ki alag sheet banti to dikhta ki kaunsa dost abhi NAHI aaya - wo aa sakta hai.
+- Udaharan: FB 60 (28 Nov); dost 99 77 79 / 61 33 54 / 19 54 98; palat samet 13 alag number.
+- Poochhna baaki: "saath" = kitne din/kis jagah; shuruaat kis number se; pass/fail kya.
+  ➜ **Sujhav:** Test me 4 baatein pehle tay hon: (1) dost sirf us din se PEHLE ke data se (warna aage ka data ghus jayega), (2) kitne din ki khidki, (3) tulna utne hi random number se - 13 number 3 din (12 result) me random bhi ausat ~1.6 baar aate hai aur 81% baar kam se kam ek, (4) "jo nahi aaya wo ab aayega" alag se jaancho.
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
