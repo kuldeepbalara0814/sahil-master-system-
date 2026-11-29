@@ -494,6 +494,11 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 
 - AF-16 (user): S1 me 95/95 isliye: har step me EK HI NUMBER ka dohrav hai (95-59; 24-42; 24-42), to S1 valid. Teeno me jodi ek jaisi nahi, isliye aage khelne me FAMILY zyada valid. Meri samajh (pushti baaki): step = indicator 73/37 + ek number ka same/palat dohrav; andaza = haal ke step ki family (24).
 
+#### AF-17: ⭐ POORI KAHANI (user, 29 Nov ~23:55)
+- Step 1 aur step 2 ki boundary ka COMPARE karo: jo cheez dono me same dikhe, wahi step 3 me hogi.
+- Step 3 banna shuru ho (hint: indicator aaye, ya reverse bane) to uska doosra pahlu us din ke game me dikhao. Bas.
+  ➜ **Sujhav:** Code ka dhancha: compare(S1, S2) -> niyam (box lambai, laal, narangi ginti/family); watch(S3) -> hint -> bacha hua hissa = aaj ka khel, box ke andar. Pehle ek udaharan user ke format me, haan ke baad code.
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
