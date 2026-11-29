@@ -235,6 +235,9 @@ Naksha 0.92 (+/-0.16) 41% 7/10 | 2b 1.02 (+/-0.02) 100% 705/0 | Family 1.02 43% 
 1. User: "jo pattern naksha me sikhaya, wo apne aap aage apne dimaag se (naye) banane ki kshamta rakhta hai ya nahi - test karenge, main bataunga".
   ➜ **Sujhav:** Test se pehle teen baatein tay karein: (a) naya naksha kis niyam se bane, (b) purane data par chunkar sirf BAAD ke an-dekhe data par jaancho, (c) utne hi random niyam se tulna. Warna hazaaron me kuch kismat se achhe dikhenge.
 
+2. User: "ek Dost par kuch test karna hai; Dost jodi par ek pattern main haath se banakar dikhaunga".
+  ➜ **Sujhav:** Aapki tasveer aane par pehle main niyam apne shabdon me likhkar aapse "haan" lunga, 2-3 udaharan data se milaunga, tabhi test. Test se pehle pass/fail ka paimana bhi tay ho.
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
