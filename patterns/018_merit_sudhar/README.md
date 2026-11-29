@@ -457,6 +457,13 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 - Maksad: har date par haath me "recipe" ho - roz number mile, warna fayda nahi.
   ➜ **Sujhav:** Roz ka output aisa ho: kaunsa pattern zinda, uske step kis tarikh ko, seedha/ulta, aaj kya khelna, kyun. Kis din koi valid pattern na ho to saaf "aaj kuch nahi" likhe, zabardasti number na bhare.
 
+#### AF-10: Tarika 2 ka code aur 2 saal (user ke kehne par; research/step_tarika/)
+- tarika2_step.py (akela chalne wala; niyam file ke upar). Copy 1 (07 May 2014, family 14 -> 59) user ki sheet se mila: step 26-27 Apr, 02-03 May, agli line 59/95. Copy 2: aaj ki khidki ka ek zinda pattern. Download me dono + script + data.
+- 2 saal (705 din, 15 family x 55 number sab): roz ~466 pattern "zinda", ~94/100 number khelne wale, "kuch nahi" wala din 0; aaye 2648, itne number se ummeed 2651.
+- Matlab: abhi ke niyam se CHUNAAV nahi hota; user ki wo shart baaki hai jisse wo sainkdon me se ek pattern chunte hai. Ye tarike ka aakhri faisla nahi (niyam lock nahi).
+- User ka sawal "Claude/Ruflo khud kaise seekhte hai": Claude baat-cheet se khud nahi badalta (naya model banane par badalta hai); yaad file/notes se rehti hai; Ruflo bhi saved note/pattern dhoondh kar deta hai.
+  ➜ **Sujhav:** Pehle chunne ki shart sikhao, tab lock; phir "anubhav diary" jisme har andaza aur natija likha jaye.
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
