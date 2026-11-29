@@ -20,7 +20,19 @@ App me abhi iska tab/scan NAHI bana (sirf niyam aur research/step_tarika/ ke Exc
 6. Dikhana: "ye khelo" (S1/S2 ke number, family ya dost), pattern, aur neeche English me details.
 7. PAKKA (user, 30 Nov): boundary HAMESHA pehle hint se (baad wale hint se box dobara nahi); banane wala nakli ishara de to bhi pehle se lagane par number box me aata hai. Oct: S3 17-20 Oct, S4 28 Oct-01 Nov.
 
+8. HALF VALID (user, 30 Nov): family ke cross number (GLOSSARY; 24 family ke liye 27/72, 49/94) kabhi kabhi kaam dete hai - box me aaye to "aadha" gino, alag halke rang me.
+
 ## Abhi khula (lock me nahi; user se seekhna)
 - Saikdon "same" jodo me se kaunsa pakadna (chunne ki shart).
 - Family wala number (ulta hint) akela box shuru kare ya sirf indicator.
 - Tarika 3 me step ki ginti.
+
+## 1 saal ki jaanch (30 Nov raat; research/step_tarika/saal_bhar.py; 29 Nov 2025 - 28 Nov 2026)
+Cross (half) ginti me nahi. S1+S2 ke baad hint par box.
+| Pattern | Bana | Box me kam se kam 1 (random) | Poori ginti (random) |
+|---|---|---|---|
+| 78/87 + 24F, box 4 | 15 | 12 (10.2) | 3 (1.4) |
+| 37/73 + 24F, box 3 | 10 | 4 (5.4) | 3 (1.7) |
+| sab indicator x family, box 4 | 3371 (~9.5 roz) | 63.0% (67.5%) | 9.4% (8.9%) |
+| sab indicator x family, box 3 | 6879 (~19.5 roz) | 50.6% (54.6%) | 16.7% (17.4%) |
+- Pattern bante hai. Do apne design par ginti bahut kam (15, 10): faisla nahi ho sakta. Sab jode milakar random jaisa; roz bahut bante hai, isliye chunne ki shart zaroori.
