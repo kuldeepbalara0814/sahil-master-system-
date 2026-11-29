@@ -375,6 +375,11 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 - User: "sheet sahi hai, dekhne me use hogi; border banao (mahine mix dikhte hai); push me jaye; dost me roz har number ki alag sheet, 4; dost ka niyam aur baaki kuch na badle." -> app me Dost jodi par download button (HANDOFF 89).
   ➜ **Sujhav:** Sheet par "sirf dekhne ke liye" likha rehne do.
 
+### AD. Naksha khud bana sakta hai? (user: "beech ki 3 mahine ki sheet do, 3-4 tarike se banao, main dekhunga")
+- Jawab: app ka Naksha FIX code hai (aakhri 10/12/15/18 line, same jagah, same duri, number/palat; 002b rashi). Apne se naya tarika nahi banata, seekhta nahi.
+- Download/Sahil_Naksha_4_tarike_29Nov.xlsx (naksha4.py): sheet Mar-May 2025, 15 May tak ka data; tarike: sikhaya hua, rashi, game khisak kar (naya), aaina (naya).
+  ➜ **Sujhav:** User dekhkar bataye kaunsa tarika aankh ko sahi lagta hai; tab use niyam banakar sab dino par random ke muqable parkho. Ek sheet par pass/fail saboot nahi.
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
