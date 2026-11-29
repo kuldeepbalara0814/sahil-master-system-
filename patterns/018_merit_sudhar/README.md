@@ -250,6 +250,9 @@ Naksha 0.92 (+/-0.16) 41% 7/10 | 2b 1.02 (+/-0.02) 100% 705/0 | Family 1.02 43% 
 6. User: "budget me economics kya hoti hai - us model par aasan bhasha me batayenge, app me model rakhenge".
   ➜ **Sujhav:** App me chhota "Paisa samajh" hissa, 5 model: (1) Umeed ka hisaab (expected value): 95 guna par har Rs 100 me ausat Rs 5 ghata; roz Rs 2100 x 30 din = Rs 63,000 lagane par ausat ghata lagbhag Rs 3,150. (2) 50-30-20 ghar budget (zarurat/shauk/bachat). (3) Mauka keemat (opportunity cost): yahi paisa/samay kahin aur kya deta. (4) Sab doobne ka khatra (risk of ruin): hadd na ho to lagatar fail sab le jata hai. (5) Emergency fund: 3-6 mahine ka kharch pehle. Har model: ek line matlab, rupee udaharan, chhota calculator. Rank code nahi chhuta, Dec test par asar nahi.
 
+7. User: "unhe unit me samjhayenge" (point 6 ke model; "unit" = paise ki ikai ya path/lesson - poochha hai).
+  ➜ **Sujhav:** Dono jod sakte hai: har model ek chhota "Unit" (path), aur uske andar hisaab rupee ki jagah "unit" me (1 unit = apni tay ki rakam), taki dhyan paise se hatkar niyam par rahe.
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
