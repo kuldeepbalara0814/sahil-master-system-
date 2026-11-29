@@ -492,6 +492,8 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 - "Yahan same/palat nahi: 24 ki family hai, uska koi bhi number aa sakta hai; 73/37 laal indicator."
 - Dekha: S2 (24, 42) aur S3 (24, 42) 24 family; S1 box (3-5 Sep) ke rangeen 95, 59 04 family ke hai aur box me 24 family ka koi number nahi - user se poochha.
 
+- AF-16 (user): S1 me 95/95 isliye: har step me EK HI NUMBER ka dohrav hai (95-59; 24-42; 24-42), to S1 valid. Teeno me jodi ek jaisi nahi, isliye aage khelne me FAMILY zyada valid. Meri samajh (pushti baaki): step = indicator 73/37 + ek number ka same/palat dohrav; andaza = haal ke step ki family (24).
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
