@@ -329,6 +329,12 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 3. Sawal: "Rs 10 lakh ek baar ya Rs 500 roz, aap kya chunoge?" (economics/account + lalach).
   ➜ **Sujhav:** Jawab samay par tika: Rs 500 roz = 15,000 mahina; 7% byaaj par uski aaj ki keemat 5 saal me 7.58 lakh, 7 saal me 9.94 lakh, 10 saal me 12.92 lakh, zindagi bhar ~26 lakh. Yaani ~7 saal se kam to 10 lakh, zyada to Rs 500 roz. User ki baat (ek saath paisa lalach me sab ud sakta hai, roz wala nahi) = behavioural economics (khud par rok / commitment). Guide/Unit ka bahut achha pehla udaharan.
 
+4. User: "bina compounding: 30 jodi 15/10/5 (solid upar); 5 wali jodi aaye tab bhi ghata na ho, kam se kam Rs 1 fayda".
+  - FD par theek (low jeet +140). Seedhi 1/1.5/2/2.5 me GB se low jeet ghate me (-125, -558, -1157).
+  - 30 jodi me shart poori karne ke liye daanv (upar/mid/low): FD 15/10/5, GB 36/24/12, GL 123/82/41, DS 417/278/139; poora fail din -13,199 (Rs 15,000 ka 88%).
+  - 20 jodi (10/5/5) me: FD 15/10/5, GB 15/10/5, GL 30/20/10, DS 57/38/19; poora fail din -1,755; par haal wali par din-fail 35.6% (30 jodi me 19.9%).
+  ➜ **Sujhav:** 30 jodi wali sakht shart mat lagao (ek fail din sab le jata hai). Chaho to dono tarike (A seedhi, C 20 jodi) kagaz par. Daanv ka koi bantwara ausat 5% ghata nahi hatata.
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
