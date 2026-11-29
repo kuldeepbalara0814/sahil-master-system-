@@ -253,6 +253,8 @@ Naksha 0.92 (+/-0.16) 41% 7/10 | 2b 1.02 (+/-0.02) 100% 705/0 | Family 1.02 43% 
 7. User: "unhe unit me samjhayenge" (point 6 ke model; "unit" = paise ki ikai ya path/lesson - poochha hai).
   ➜ **Sujhav:** Dono jod sakte hai: har model ek chhota "Unit" (path), aur uske andar hisaab rupee ki jagah "unit" me (1 unit = apni tay ki rakam), taki dhyan paise se hatkar niyam par rahe.
 
+> User: "apne sujhav aap banate jao; jab main final laagu karunga to har ek par aapke sujhav poochunga". (Hissa U ka kuch bhi bina unki haan ke nahi banega.)
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
