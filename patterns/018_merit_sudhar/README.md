@@ -241,6 +241,9 @@ Naksha 0.92 (+/-0.16) 41% 7/10 | 2b 1.02 (+/-0.02) 100% 705/0 | Family 1.02 43% 
 3. User: "ek guide ko update karna hai, maine socha hai guide kaisi ho" (kaisi ho - abhi batayenge).
   ➜ **Sujhav:** Guide chhoti, aasaan Hinglish me, phone par padhne layak ho; har tab/card ka "ye kya hai, kab dekhna hai" aur ek udaharan; saaf likha ho ki ye kagaz ka khel hai. Guide badalne se Dec test par asar nahi (rank code nahi chhuta).
 
+4. User: "ek psychology (dimaag kaise kaam karta hai) - jaise greed/lalach, dimaag ke kuch pehlu jo seekhne zaruri hai; kuch Google se achhe psychology authors ke point, kuch mere point jodkar banayenge".
+  ➜ **Sujhav:** Ye bahut kaam ki cheez hai; guide me "Dimaag ke jaal" hissa banayein: lalach, nuksan ka darr (loss aversion), nuksan wapas paane ko paisa badhana, "ab to aana hi chahiye" (gambler's fallacy), "bas thoda se chook gaya" (near miss), apna control samajhna, sirf pass yaad rakhna. Authors: Daniel Kahneman (Thinking, Fast and Slow), Morgan Housel (The Psychology of Money), Ellen Langer (illusion of control). Har point: matlab, apne khel ka udaharan, bachne ka tarika. Author ki baat apne shabdon me, source ke saath; aapke point alag nishaan se.
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
