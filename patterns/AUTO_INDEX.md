@@ -63,6 +63,7 @@
 | lab/scan_view.py | Pattern Scan: ek pattern ka saaf rang wala chart (app me dikhane ke liye) aur wahi Excel me. |
 | lab/scanner.py | Pattern Scan: sikhaye hue har pattern ko roz apne aap chalata hai aur batata hai ki aaj kya ban raha hai. |
 | lab/steps.py | 007 Puzzle-Steps: 3 mahine ek lambi sheet par step 1 / step 2 / step 3 ka design (patterns/007_puzzle_steps/README.md). |
+| lab/testing.py | Testing window (user, 30 Nov 2026): AI-sujhav wale vichar ALAG kagaz pocket me parakh me. Purane pocket, 30 jodi, rank kuch nahi chhedta. |
 | lab/tick.py | App ki apni ghadi: kaun sa result ab tak aa jana chahiye tha par nahi aaya (patterns/013_auto_fetch_alerts/README.md). |
 | lab/update.py | Roz ka kaam (ek command):  python -m lab.update |
 | lab/window.py | Meri Window (24 Nov 2026): app ke andar ek alag, 'apni chuni hui' screen. |
@@ -79,11 +80,11 @@
 | scripts/puzzle_pattern.py | Puzzle-Steps: EK FILE ki script (copy-paste karke kisi bhi jagah chala sakte ho, Termux me bhi). |
 | scripts/safeguard.py | PEHREDAAR: galat cheez GitHub tak na pahuche (patterns/014_safeguard/README.md). Sirf padhta hai, kuch badalta nahi. |
 | scripts/selfcheck.py | Sahil Lab khud-jaanch. JSON report banata hai; padho, theek karo, --clean se report mita do. Kuch badalta nahi, sirf padhta hai. |
-| lab_static/ | alerts.js, app.js, help.js, tabs_active.js, tabs_baar.js, tabs_core.js, tabs_guide.js, tabs_lab.js, tabs_pattern.js, tabs_pockets.js, tabs_rank.js, tabs_scan.js, tabs_window.js |
+| lab_static/ | alerts.js, app.js, help.js, tabs_active.js, tabs_baar.js, tabs_core.js, tabs_guide.js, tabs_lab.js, tabs_pattern.js, tabs_pockets.js, tabs_rank.js, tabs_samajh.js, tabs_scan.js, tabs_testing.js, tabs_window.js |
 
 ## API raaste
 
-`/`, `/api/active`, `/api/active/scan`, `/api/alerts`, `/api/ank`, `/api/baar`, `/api/baar/all`, `/api/band`, `/api/card`, `/api/card/<date>.jpg`, `/api/diag/site`, `/api/dost_sheet.xlsx`, `/api/download/results.csv`, `/api/drift`, `/api/dsrule`, `/api/export/record.xlsx`, `/api/fetch`, `/api/friends/<int:x>`, `/api/gaps`, `/api/health`, `/api/healthz`, `/api/help`, `/api/help/request`, `/api/help/requests`, `/api/help/status`, `/api/help/unlock`, `/api/hits`, `/api/lab/delete`, `/api/lab/ideas`, `/api/lab/parse`, `/api/lab/save`, `/api/lab/test`, `/api/monitor`, `/api/overview/<period>`, `/api/paper`, `/api/paper/place`, `/api/pattern/boards`, `/api/pattern/delete`, `/api/pattern/save`, `/api/pattern/sheet`, `/api/pattern/xlsx`, `/api/patterns/index`, `/api/pockets`, `/api/pockets.xlsx`, `/api/rank`, `/api/record`, `/api/record/game`, `/api/record/game.csv`, `/api/record/game.xlsx`, `/api/result/manual`, `/api/result/manual/delete`, `/api/review`, `/api/scanner`, `/api/scanner/bulk`, `/api/scanner/month_view`, `/api/scanner/months`, `/api/scanner/play`, `/api/scanner/plays`, `/api/scanner/run`, `/api/scanner/to_board`, `/api/scanner/view`, `/api/scanner/xlsx`, `/api/status`, `/api/tick`, `/api/today`, `/api/window`, `/api/window/pdf`, `/api/yaad`, `/mcp/<key>`
+`/`, `/api/active`, `/api/active/scan`, `/api/alerts`, `/api/ank`, `/api/baar`, `/api/baar/all`, `/api/band`, `/api/card`, `/api/card/<date>.jpg`, `/api/diag/site`, `/api/dost_sheet.xlsx`, `/api/download/results.csv`, `/api/drift`, `/api/dsrule`, `/api/export/record.xlsx`, `/api/fetch`, `/api/friends/<int:x>`, `/api/gaps`, `/api/health`, `/api/healthz`, `/api/help`, `/api/help/request`, `/api/help/requests`, `/api/help/status`, `/api/help/unlock`, `/api/hits`, `/api/lab/delete`, `/api/lab/ideas`, `/api/lab/parse`, `/api/lab/save`, `/api/lab/test`, `/api/monitor`, `/api/overview/<period>`, `/api/paper`, `/api/paper/place`, `/api/pattern/boards`, `/api/pattern/delete`, `/api/pattern/save`, `/api/pattern/sheet`, `/api/pattern/xlsx`, `/api/patterns/index`, `/api/pockets`, `/api/pockets.xlsx`, `/api/rank`, `/api/record`, `/api/record/game`, `/api/record/game.csv`, `/api/record/game.xlsx`, `/api/result/manual`, `/api/result/manual/delete`, `/api/review`, `/api/scanner`, `/api/scanner/bulk`, `/api/scanner/month_view`, `/api/scanner/months`, `/api/scanner/play`, `/api/scanner/plays`, `/api/scanner/run`, `/api/scanner/to_board`, `/api/scanner/view`, `/api/scanner/xlsx`, `/api/status`, `/api/testing`, `/api/tick`, `/api/today`, `/api/window`, `/api/window/pdf`, `/api/yaad`, `/mcp/<key>`
 
 ## Data files (app GitHub se sync karti hai)
 
@@ -99,15 +100,13 @@
 - `tests/test_core.py`: 6 test
 - `tests/test_fetcher.py`: 5 test
 - `tests/test_hafta.py`: 6 test
-- `tests/test_lab.py`: 171 test
+- `tests/test_lab.py`: 173 test
 - `tests/test_mcp.py`: 13 test
 - `tests/test_paper.py`: 7 test
 - `tests/test_server.py`: 8 test
 
-## HANDOFF ke aakhri faisle (kul 91)
+## HANDOFF ke aakhri faisle (kul 93)
 
-- 80. Roz ke card ka pocket + duet ka request box (user, 28 Nov 2026):
-- 81. Bada laal box (user, 28 Nov 2026):
 - 82. "Koi bhi AI bina bataye samajh sake" + 3-2-1 backup (user, 28 Nov 2026: "itni mehnat se app bani, kal kuch ho to sab suru se batana possible nahi"):
 - 83. GitHub panna + branch ka tareeka (user, 28 Nov 2026: "open source, jaise git par diya hota hai, naksha ke photo; engineer ki tarah branch"):
 - 84. first_seen backfill (bahari AI jaanch, 28 Nov 2026; maine verify ki):
@@ -118,3 +117,5 @@
 - 89. Dost sheet (user, 29 Nov: "dost wale me roz har number ki alag sheet, 4; month ke beech border; baaki dost ka niyam same"):
 - 90. Current 3 Month Pattern (user, 30 Nov: "lock kar do, is naam se push"):
 - 91. User ke faisle A5 aur E5 (30 Nov raat):
+- 92. User (30 Nov ~01:05):
+- 93. Samajh aur Testing tab (user, 30 Nov):
