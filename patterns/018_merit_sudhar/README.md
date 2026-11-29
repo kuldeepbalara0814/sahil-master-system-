@@ -434,6 +434,9 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 - Paimana: 13 saal me 14-rashi wali line ke baad agli line me 59/95 = 7.8% (random bhi 7.8%).
   ➜ **Sujhav:** User bataye ki game/jagah bhi milni zaroori hai kya; usse purane step ki ginti badlegi.
 
+> ⭐ User (29 Nov ~22:30): "aapki sabse badi kami - ek baar me sab par chala dete ho aur kah dete ho random jaisa; pehle seekhna kam, fatafat dekhna zyada." Ab se: sikhate waqt sirf seekhna; test tab jab user kahe aur niyam poora ho. Upar ke AF-4 aur AF-6 ke "paimana" wale aankde adhoore niyam par the - unhe tarike ka faisla na maana jaye.
+  ➜ **Sujhav:** Pehle teeno tarike poore, har ek ka niyam user ki haan se, phir ek hi baar test.
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
