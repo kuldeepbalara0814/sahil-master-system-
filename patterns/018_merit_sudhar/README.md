@@ -469,6 +469,10 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 - Download/Sahil_Aaj_29Nov_Tarika2.xlsx (filter wala).
   ➜ **Sujhav:** User is list me se jo 2-3 pattern khud chunega, wahi chunne ki shart sikhayega.
 
+#### AF-12: User rang se samajhte hai (rang_sheet.py)
+- Download/Sahil_Rang_29Nov_6pattern.pdf + .xlsx: 6 pattern, Sep-Oct-Nov side-by-side, mote border; laal = family, narangi = number, neela = aaj ka ishara, hara = aaj ki line, Step column S1, S2...
+  ➜ **Sujhav:** User ko aage har cheez rang wali sheet me dikhao, shabdon ki lambi list nahi.
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
