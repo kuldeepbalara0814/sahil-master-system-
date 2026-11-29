@@ -540,6 +540,11 @@ User: AI review ke in sawalon (research/reviews/2026-11-29_sawal_jawab.txt: 1-20
 
   ➜ **Sujhav:** Baaki ka kram: (1) O4, kyunki ye 1 Dec ke pehle result se pehle hi ho sakta hai; (2) O5, December ki ginti padhne se pehle; (3) rukne ka niyam, kitne fail aur kitne ghante (9, 17); (4) app me Naksha par "random jaisa" (1); (5) guide (15); (6) economics aur psychology unit (18, 16).
 
+### AH. User ki nayi maang (30 Nov ~01:00) - plan, haan baaki
+- Window 1 (mind set): books wali psychology + economics, lalach par kabu, budget pata, tay 30 jodi hi follow, pass par stop; 15k pocket ka aaj ka haal; aaj ke update ki aasaan guide; zaruri sawal-jawab.
+- Window 2 "Testing": AI ke sudhar wale vichar alag (purana kuch disturb na ho), 15k ke auto pocket, hafte ka tracker.
+  ➜ **Sujhav:** Testing pocket: Murda (3 din), Haal wali top 15, Haal wali 30 FD chhod ke, Haal wali 30 daanv 15/10/5. Purane 13 pocket aur 30 jodi na chhuye. Rukne ka niyam 3 lagatar fail.
+
 ## Badlav jo 30 Nov raat push hue (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
