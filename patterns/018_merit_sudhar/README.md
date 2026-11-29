@@ -1,4 +1,4 @@
-# 018 Merit (30 jodi) sudhar: 29 Nov 2026 ka din-bhar ka note  [KUCH BHI PUSH NAHI - aakhir me user tay karega]
+# 018 Merit (30 jodi) sudhar: 29 Nov 2026 ka din-bhar ka note  [30 Nov raat user ke kehne par push]
 
 Sab kagaz ka puzzle. App ki 30 jodi ka tarika abhi badla nahi. 30 Nov subah 1 Dec ki pehli tokri lock hogi; tarika badalna ho to usse pehle (aaj raat) tay karna hai.
 
@@ -483,7 +483,7 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 #### AF-14: User ke design ko boundary ke saath dobara banaya (boundary_sheet.py; Download/Sahil_Boundary_Step_29Nov.xlsx)
 - Box4 (78/87 + 24F x3): S1-S3 poore; S4 (29 Oct-02 Nov) me 74, 79 aaye (2 of 3). S4 ke baad poora box sirf 25-28 Nov (software).
 - Box3 (37/73 + jodi): S1-S3 aapke; aage software ko 24-26 Sep, 16-18 Oct, 10-12 Nov, 20-22 Nov me poore box mile (user jaanche).
-- Saajhe niyam: patterns/019_step_tarika.md. Naksha ka code nahi chheda.
+- Saajhe niyam: patterns/019_current_3_month_pattern.md. Naksha ka code nahi chheda.
   ➜ **Sujhav:** "Box poora mila" = baad me dikhna. Pass/fail ke liye pehle andaza likha jaye (indicator aate hi kya khelna), tab ginti.
 
 > ⭐ User (29 Nov ~23:50): "Excel matlab Excel, boundary matlab boundary, S1-S4 jaise maine banaye waise + jo sikhaya; seekhne ke baad apne man ki na chalao." (PDF/list dene se user ko 15 min Sarvam se Excel banana pada.) Ab: meri_tarah.py -> Download/Sahil_Meri_Tarah_29Nov.xlsx, sirf unka design.
@@ -499,7 +499,7 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 - Step 3 banna shuru ho (hint: indicator aaye, ya reverse bane) to uska doosra pahlu us din ke game me dikhao. Bas.
   ➜ **Sujhav:** Code ka dhancha: compare(S1, S2) -> niyam (box lambai, laal, narangi ginti/family); watch(S3) -> hint -> bacha hua hissa = aaj ka khel, box ke andar. Pehle ek udaharan user ke format me, haan ke baad code.
 
-## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
+## Badlav jo 30 Nov raat push hue (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
 

@@ -1,4 +1,8 @@
-# Step pattern (tarika 1/2/3): saajhe niyam - user, 29 Nov 2026. Sirf kagaz ka puzzle. NAKSHA (002) se alag; uska code nahi chhedna.
+# Current 3 Month Pattern  [LOCK: user, 30 Nov 2026 raat]
+Step pattern (tarika 1/2) ka niyam. Sirf kagaz ka puzzle; salah ya bhavishyavani nahi. NAKSHA (002) se alag; uska code nahi chheda.
+App me abhi iska tab/scan NAHI bana (sirf niyam aur research/step_tarika/ ke Excel script).
+
+## Lock niyam
 
 1. Khidki: chal raha mahina + pichhle 2.
 2. Step = ek BOUNDARY (box): har step me barabar line; andar wahi link, wahi ginti; rang sirf box ke andar; step ek dusre par nahi chadhte.
@@ -15,3 +19,8 @@
 5. Aage S4: koi ek number aaye, wahi pattern boundary ke saath dobara dikhao. Kya khelna hai, dekhne wala tay kare.
 6. Dikhana: "ye khelo" (S1/S2 ke number, family ya dost), pattern, aur neeche English me details.
 7. PAKKA (user, 30 Nov): boundary HAMESHA pehle hint se (baad wale hint se box dobara nahi); banane wala nakli ishara de to bhi pehle se lagane par number box me aata hai. Oct: S3 17-20 Oct, S4 28 Oct-01 Nov.
+
+## Abhi khula (lock me nahi; user se seekhna)
+- Saikdon "same" jodo me se kaunsa pakadna (chunne ki shart).
+- Family wala number (ulta hint) akela box shuru kare ya sirf indicator.
+- Tarika 3 me step ki ginti.
