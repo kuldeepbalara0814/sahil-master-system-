@@ -488,6 +488,10 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 
 > ⭐ User (29 Nov ~23:50): "Excel matlab Excel, boundary matlab boundary, S1-S4 jaise maine banaye waise + jo sikhaya; seekhne ke baad apne man ki na chalao." (PDF/list dene se user ko 15 min Sarvam se Excel banana pada.) Ab: meri_tarah.py -> Download/Sahil_Meri_Tarah_29Nov.xlsx, sirf unka design.
 
+#### AF-15: User ka sudhar (Sep box)
+- "Yahan same/palat nahi: 24 ki family hai, uska koi bhi number aa sakta hai; 73/37 laal indicator."
+- Dekha: S2 (24, 42) aur S3 (24, 42) 24 family; S1 box (3-5 Sep) ke rangeen 95, 59 04 family ke hai aur box me 24 family ka koi number nahi - user se poochha.
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
