@@ -141,7 +141,7 @@ Naksha 0.92 (+/-0.16) 41% 7/10 | 2b 1.02 (+/-0.02) 100% 705/0 | Family 1.02 43% 
 ### O. Hafta jaanch ka tracker: scripts/hafta_jaanch.py
 - Niyam script ke upar likhe (6 mahine ka haal; 8 hafte banaam pichla saal, 2.5 SE; haal badle to ishara). 0.8 sec me chalta hai.
 - 28 Nov ki pehli jaanch: haal wali 30 = 1.05 (6 mah) / 1.07 (1 saal); murda 3 din = 1.07 / 1.09; baar = 0.83 / 0.78 (lambi fail 13). Badlav ka ishara: koi nahi. Lock wali tokriyon me data kam (1 Dec se bharega).
-- Ye apne aap nahi chalta; Claude se "hafta jaanch" kehne par chalta hai. Tarika badalna ho to user ki haan; 30 jodi badli to Dec-Jan parakh dobara shuru.
+- Apne aap: daily.yml har data update par report `data/hafta_report.txt` me likhta hai; padhna/faisla hafte me ek baar. Tarika badalna ho to user ki haan; 30 jodi badli to Dec-Jan parakh dobara shuru.
 
 ### P. Ek game chhodna (3 game, stake 10/15/20; chhodo.py)
 "kamzor chhod ke" = pichle 182 din me sabse kam hit wala game aaj chhoda (aage ka data nahi).
@@ -152,6 +152,18 @@ Naksha 0.92 (+/-0.16) 41% 7/10 | 2b 1.02 (+/-0.02) 100% 705/0 | Family 1.02 43% 
 | Haal wali, 1 saal | -0.9% / 78% / 9 | +4.9% / 70% / 17 | +1.6% / 69% / 21 |
 - Ek game chhodne se ek fail din -2100 ke badle -1350; par pass din ~10 point kam aur lagatar fail lagbhag dugna.
 - App me FD sabse kamzor raha (isliye chhodne se behtar); haal wali me 13 saal me GB chhodna sabse achha (+4.9%). Kaunsa game kamzor hai, ye tareeke aur daur ke saath badalta hai. Faisla nahi.
+
+### Q. Tracker kitni baar aur kitna peeche dekhe (tracker_kaunsa.py, 2014-2026)
+| Peeche dekha | roz badlo | har hafta | har mahina |
+|---|---|---|---|
+| 30 din | 1.069 | 1.082 | 1.098 |
+| 90 din | 1.104 | 1.106 | 1.109 |
+| 182 din | 1.132 | 1.136 | 1.133 |
+| 365 din | 1.139 | 1.140 | 1.145 |
+(guna; 4 tokri me se jo pichle daur me aage rahi wahi khelna. Hamesha haal wali 1.099.)
+- ⭐ Lamba peeche dekhna (6-12 mahine) zaruri; roz dekhna bekaar (zyada badlav, jhoothe alarm 0.8/saal banaam hafte me 0.16).
+- Faisla-sujhav: EK tracker, hafte me ek baar padho, 6 mahine aur 1 saal ke number par; 8 hafte wala sirf chetavni. Alarm sirf bade badlav par bajta hai.
+- ⭐ Murda (3 din, palat; ausat 20 jodi): 13 saal guna 1.147, ROI +8.0% (haal wali 1.103, +2.5%); 1 saal +3.4%; 6 mahine +0.4%; pass din 64%, lagatar fail zyada (lamba 8). Iska pocket abhi NAHI bana (user se poochna).
 
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).

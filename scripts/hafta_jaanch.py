@@ -2,6 +2,7 @@
 
   python scripts/hafta_jaanch.py                 # aaj tak
   python scripts/hafta_jaanch.py --tak 2026-11-28
+  python scripts/hafta_jaanch.py --likho         # report data/hafta_report.txt me bhi (daily.yml har update par)
 
 Guna = asli hit / random umeed (utni hi jodi). 1.00 = random.
 Niyam (pehle se tay; badlo to HANDOFF me likho):
@@ -125,16 +126,16 @@ def load_json(name):
     return json.loads(path.read_text()) if path.exists() else {}
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--tak", help="is tarikh tak (YYYY-MM-DD)")
-    args = ap.parse_args()
+def report(end):
+    """-> report ka text (end tarikh tak)."""
+    out = []
+    say = out.append
     rows = data.load()
-    end = dt.date.fromisoformat(args.tak) if args.tak else rows[-1][0]
+    end = end or rows[-1][0]
     rows = [r for r in rows if r[0] <= end]
     things = computed(rows, end - dt.timedelta(days=HAAL_DIN + PURANE_DIN + 14))
     things.update(locked(rows, load_json("window_log.json"), load_json("pockets.json")))
-    print(f"HAFTA JAANCH - {end:%d %b %Y} tak (guna 1.00 = random; ladi pichle 6 mahine ki; sirf kagaz ka puzzle)\n")
+    say(f"HAFTA JAANCH - {end:%d %b %Y} tak (guna 1.00 = random; ladi pichle 6 mahine ki; sirf kagaz ka puzzle)\n")
     alarms = []
     fmt = lambda v: "  - " if v is None else f"{v:.2f}"  # noqa: E731
     for name, items in things.items():
@@ -142,12 +143,25 @@ def main():
         if not r:
             continue
         cur = f"{abs(r['abhi'])} {'pass' if r['abhi'] > 0 else 'fail'}"
-        print(f"{name}\n  din {r['din']} | 8 hafte {fmt(r['naye'])} | 6 mahine {fmt(r['haal_guna'])} | 1 saal {fmt(r['saal'])} | {r['haal']}"
+        say(f"{name}\n  din {r['din']} | 8 hafte {fmt(r['naye'])} | 6 mahine {fmt(r['haal_guna'])} | 1 saal {fmt(r['saal'])} | {r['haal']}"
               f"\n  lambi pass {r['lambi_pass']} | lambi fail {r['lambi_fail']} | abhi lagatar {cur}")
         alarms += [f"{name}: {w}" for w in r["alarm"]]
-    print("\nBADLAV KE ISHARE:" if alarms else "\nBADLAV KA ISHARA: koi nahi")
+    say("\nBADLAV KE ISHARE:" if alarms else "\nBADLAV KA ISHARA: koi nahi")
     for a in alarms:
-        print("  ! " + a)
+        say("  ! " + a)
+
+    return "\n".join(out) + "\n"
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--tak", help="is tarikh tak (YYYY-MM-DD)")
+    ap.add_argument("--likho", action="store_true", help="data/hafta_report.txt me bhi likho")
+    args = ap.parse_args()
+    text = report(dt.date.fromisoformat(args.tak) if args.tak else None)
+    print(text, end="")
+    if args.likho:
+        (ROOT / "data" / "hafta_report.txt").write_text(text)
 
 
 if __name__ == "__main__":

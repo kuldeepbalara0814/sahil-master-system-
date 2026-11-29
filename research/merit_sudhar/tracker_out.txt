@@ -1,0 +1,30 @@
+din 4884 2013-02-01 -> 2026-11-28
+
+HAMESHA EK HI TOKRI (guna 1.00 = random):
+  haal wali 30               1.103
+  murda (3 din, palat)       1.147
+  baar ki jodi               0.895
+  random (jaanch ke liye)    1.002
+
+TRACKER JO KAHE WAHI KHELO (4 me se sabse achhi: haal wali 30, murda (3 din, palat), baar ki jodi, random (jaanch ke liye))
+  pichle  30 din dekho, roz        badlo: guna 1.069 | saal me 56.4 baar badla
+  pichle  30 din dekho, har hafta  badlo: guna 1.082 | saal me 18.7 baar badla
+  pichle  30 din dekho, har mahina badlo: guna 1.098 | saal me  7.5 baar badla
+  pichle  90 din dekho, roz        badlo: guna 1.104 | saal me 23.0 baar badla
+  pichle  90 din dekho, har hafta  badlo: guna 1.106 | saal me  8.3 baar badla
+  pichle  90 din dekho, har mahina badlo: guna 1.109 | saal me  3.7 baar badla
+  pichle 182 din dekho, roz        badlo: guna 1.132 | saal me 12.9 baar badla
+  pichle 182 din dekho, har hafta  badlo: guna 1.136 | saal me  4.0 baar badla
+  pichle 182 din dekho, har mahina badlo: guna 1.133 | saal me  1.8 baar badla
+  pichle 365 din dekho, roz        badlo: guna 1.139 | saal me  4.4 baar badla
+  pichle 365 din dekho, har hafta  badlo: guna 1.140 | saal me  1.2 baar badla
+  pichle 365 din dekho, har mahina badlo: guna 1.145 | saal me  0.5 baar badla
+  tulna: hamesha haal wali (usi daur me)           : guna 1.099
+
+GIRAWAT ALARM (8 hafte banaam pichla saal, 2.5 SE): saal me kitni baar NAYA alarm
+  haal wali (asli)                   roz       : 0.40
+  haal wali (asli)                   har hafta : 0.00
+  haal wali (asli)                   har mahina: 0.00
+  bilkul random (yaani sab jhootha)  roz       : 0.81
+  bilkul random (yaani sab jhootha)  har hafta : 0.16
+  bilkul random (yaani sab jhootha)  har mahina: 0.00

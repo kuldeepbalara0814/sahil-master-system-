@@ -37,6 +37,8 @@ jobs:
         env:
           HEALTHCHECK_URL: ${{ secrets.HEALTHCHECK_URL }}
         run: python -m lab.update
+      - name: Hafta jaanch report (sirf padhta hai; fail ho to bhi update chale)
+        run: python scripts/hafta_jaanch.py --likho || echo "hafta jaanch nahi chali"
       - name: Data jaanch (kharab data commit na ho, purana record na badle)
         run: |
           python scripts/selfcheck.py --data --no-file
@@ -57,6 +59,7 @@ jobs:
             git fetch origin "${GITHUB_REF_NAME}"
             git reset --hard "origin/${GITHUB_REF_NAME}"
             python -m lab.update
+            python scripts/hafta_jaanch.py --likho || true
             python scripts/selfcheck.py --data --no-file
             python scripts/safeguard.py --base HEAD --head WORKTREE --records-only
             git add data
