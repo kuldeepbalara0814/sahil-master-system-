@@ -359,6 +359,19 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 - "Jo dost abhi nahi aaye": usi khidki me unka per-number hit (random 1.00).
 - Tulna: utne hi random number, wahi tarika. "Kaam ka" tabhi jab pass% random se 2 SE upar 6 mahine AUR 2 saal dono me.
 
+**Natija** (dost_chain.py; Excel: Download/Sahil_Dost_Sheet_29Nov.xlsx):
+
+| Daur / set | Active | PASS | Random PASS | Jo nahi aaye (guna; random) |
+|---|---|---|---|---|
+| 6 mahine, mukhiya bina | 484 | 57.0% | 58.5% (+/-4.5) | 1.03 ; 1.00 |
+| 6 mahine, mukhiya samet | 525 | 60.0% | 63.0% (+/-4.2) | 1.03 ; 0.99 |
+| 2 saal, mukhiya bina | 1903 | 57.4% | 57.5% (+/-2.3) | 1.03 ; 0.99 |
+| 2 saal, mukhiya samet | 2070 | 62.3% | 62.6% (+/-2.1) | 1.03 ; 0.99 |
+
+- "Ek aaya to 1-3 aur laata hai" random number set me bhi utna hi hota hai (0/1/2/3/4+ ka bantwara lagbhag same). Saabit nahi.
+- Sheet me 28 Nov ke dost purane mahino par rang dete hai, isliye aankh ko guchhe zyada lagte hai (wo data dost banane me shamil tha).
+  ➜ **Sujhav:** Dost chain ko jeetne ka niyam mat maano. Sheet dekhne ke liye rakho; chaho to alag niyam (kam dost, ek hi din, sirf kisi game) batao, pehle likhkar parkhunga.
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
