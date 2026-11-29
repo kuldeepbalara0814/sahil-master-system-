@@ -444,6 +444,14 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 - Ulta sirf step 3 me ho, zaroori nahi: step 1 seedha, step 2 ulta bhi ban sakta hai. Dono disha dekhni hai; jo baaki bacha aur apne samay me valid hai wahi khelna.
   ➜ **Sujhav:** Code me har step ke saath disha (seedha/ulta) aur "valid kab tak" likha jaye. Test user ke kehne par.
 
+#### AF-8: User ne meri galti samjhayi (29 Nov ~22:40)
+- Maine ek hi jodi ko 13 saal par chala diya; pattern sirf CURRENT ke 1-3 mahine me jeeta hai, uske baad nahi.
+- Udaharan 1 (2026): Jan me 89, uske upar 17 family; Feb me waisa hi = step 1, step 2. March me 26 (17 family) aaya -> 89/98 ab aayega.
+- Udaharan 2: April 1-4 me pehle 90/59 phir 11; April 26 ko 04/59 phir 11; 4 June ko 11 aaya -> ULTA: 11 nishani -> 04 40 90 09 59 95 54 45 khelna.
+- Har mahine alag number par banta hai, tarika wahi: step 1 -> step 2 pehchano, phir pichhle mahine / aas-paas waisa hi step hai ya nahi. 1 mahine me 3 copy bhi ho sakti hai (1, 10, 23 Oct).
+- Backtest ka dhancha (meri samajh, chala nahi): har din sirf pichhle 3 mahine (chal raha + 2) ki sheet; usme apne aap (family -> agli line number) jodi khojo; 2+ copy = zinda pattern; seedha/ulta agle din; 3 mahine se bahar gaya to khatam.
+  ➜ **Sujhav:** Pehle ek mahine par user ke saath chala kar milaan (kya software wahi step pakadta hai jo user ko dikhte hai), tab 13 saal. Kitne zinda pattern roz bante hai, ye bhi ginna.
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
