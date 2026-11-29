@@ -244,6 +244,9 @@ Naksha 0.92 (+/-0.16) 41% 7/10 | 2b 1.02 (+/-0.02) 100% 705/0 | Family 1.02 43% 
 4. User: "ek psychology (dimaag kaise kaam karta hai) - jaise greed/lalach, dimaag ke kuch pehlu jo seekhne zaruri hai; kuch Google se achhe psychology authors ke point, kuch mere point jodkar banayenge".
   ➜ **Sujhav:** Ye bahut kaam ki cheez hai; guide me "Dimaag ke jaal" hissa banayein: lalach, nuksan ka darr (loss aversion), nuksan wapas paane ko paisa badhana, "ab to aana hi chahiye" (gambler's fallacy), "bas thoda se chook gaya" (near miss), apna control samajhna, sirf pass yaad rakhna. Authors: Daniel Kahneman (Thinking, Fast and Slow), Morgan Housel (The Psychology of Money), Ellen Langer (illusion of control). Har point: matlab, apne khel ka udaharan, bachne ka tarika. Author ki baat apne shabdon me, source ke saath; aapke point alag nishaan se.
 
+5. User: "doosra: budget - kaise, kya khele, kya na kare".
+  ➜ **Sujhav:** Guide me "Budget ke niyam" hissa, kagaz ke khel ke liye: mahine ki hadd pehle se tay; roz ki rakam pakki (ladder 10/15/20/25), haar ke baad na badhao; hadd khatam to band; udhaar/ghar-kharch ka paisa kabhi nahi; har din hisaab likho. Sach saaf likho: 95 guna par 100 jodi me wapsi 95, yani random khel me har ₹100 par ausat ₹5 ghata; koi budget tarika is ghate ko faayde me nahi badalta. Asli paise ka satta ghair-kanooni hai - guide use khelne ka tarika nahi batayegi.
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
