@@ -558,6 +558,7 @@ User: AI review ke in sawalon (research/reviews/2026-11-29_sawal_jawab.txt: 1-20
 5. Current 3 Month Pattern: chunne ki shart; family-hint se box?; tarika 3; khud naya roop khojna.
 6. Naksha par "random jaisa" likhna; Naksha shuffle test.
 7. Samajh me rupee ke udaharan aur kitab ke naam user ke saath dobara padhna.
+8. (user "haan, kal jod dena") Samajh tab me jodo: 50-30-20; mauka keemat; emergency fund; Rs 10 lakh banaam Rs 500 roz wala udaharan; samay aur mahine ki hadd; har niyam kis kitab ka vichar hai - jaanch kar likhna.
   ➜ **Sujhav:** Pehle 1, phir 2; naya kaam tab tak nahi.
 
 ## Badlav jo 30 Nov raat push hue (branch payout-95)
