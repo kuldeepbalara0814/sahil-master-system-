@@ -480,6 +480,12 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 - User ka Sep 2026 (box 3 line): 37/73 (laal) + do same/palat number. S1 3-5 Sep (95, 59, 37), S2 15-17 (24, 42, 73), S3 20-22 (24, 73, 42). (Box ke andar kram badal sakta hai.)
   ➜ **Sujhav:** Code ka dhancha: step = ek box (L line); box ke andar indicator + tay sankhya me jodidar; sab step me L aur ginti same; step overlap nahi; rang sirf box ke andar. User ki haan ke baad.
 
+#### AF-14: User ke design ko boundary ke saath dobara banaya (boundary_sheet.py; Download/Sahil_Boundary_Step_29Nov.xlsx)
+- Box4 (78/87 + 24F x3): S1-S3 poore; S4 (29 Oct-02 Nov) me 74, 79 aaye (2 of 3). S4 ke baad poora box sirf 25-28 Nov (software).
+- Box3 (37/73 + jodi): S1-S3 aapke; aage software ko 24-26 Sep, 16-18 Oct, 10-12 Nov, 20-22 Nov me poore box mile (user jaanche).
+- Saajhe niyam: patterns/019_step_tarika.md. Naksha ka code nahi chheda.
+  ➜ **Sujhav:** "Box poora mila" = baad me dikhna. Pass/fail ke liye pehle andaza likha jaye (indicator aate hi kya khelna), tab ginti.
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
