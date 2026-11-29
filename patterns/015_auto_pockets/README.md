@@ -34,7 +34,7 @@ Ek bhi na ho to nateeja: **random se alag saabit nahi.** Chaaron ho jayen to bhi
 ## Haal wali 30 pocket: PEHLE SE TAY NIYAM (user ki haan, 29 Nov 2026; pehle result se pehle likha)
 - **Tokri:** lock ke samay sabse naye 30 alag number (aakhri results se ulta, seedhe; palat nahi). Koi pattern, rank ya haath nahi.
 - **Kyun:** patterns/018: 2013-Nov 2024 me ek-ek hit 33.2% (random 30). Wahi vichar purane data se aaya hai, isliye saboot sirf aage ke din.
-- **Faisla 12 mahine par (Dec 2026 - Nov 2027, ~1440 result):** ek-ek hit **32.4% ya zyada** AUR balance Random 30 pocket se zyada. Warna: saabit nahi.
+- **Faisla 12 mahine par (Dec 2026 - Nov 2027, ~1440 result):** ek-ek hit **32.4% ya zyada**. Warna: saabit nahi. (30 Nov raat, pehle result se pehle badla - user: assistant ke sujhav se sahmat: "balance Random 30 se zyada" wali shart hataayi; balance ab sirf jaankari.)
 - Dec-Jan ke 2 mahine (~240 result) se ye saabit ya radd **nahi** ho sakta; beech me sirf dekhna.
 - Is pocket ka "30 jodi" (`top30`) ki parakh par koi asar nahi.
 
@@ -43,4 +43,7 @@ Upar wala niyam (Dec 28/30, Jan 26/30, Random se aage) waisa hi hai. Saath me ye
 - **Hit %:** har lock hui "30 jodi" tokri me ek-ek result gino: (tokri me aaye result) / (gine gaye result). Har khel din ginta hai, pocket me paisa ho ya na ho; late tokri wala din nahi.
 - **Tulna:** ganit ka 30% (pehle se tay 30 jodi ka random hit). 95 guna par barabar rehne ke liye 31.58%.
 - Dec-Jan (~240 result) me jhool lagbhag +/-6 point (2 SE) hai; ye ginti sirf likhne ke liye, isse akele saabit ya radd nahi hota.
+
+## Rukne ka niyam (user, 30 Nov 2026)
+**2 din lagatar fail ho to ruko.** Ye khelne/dekhne wale ke liye likha niyam aur app me chetavni hai. Kagaz ke pocket ginti ke liye chalte rehte hai (beech me rok dene se December ki parakh adhuri ho jati).
 

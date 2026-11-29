@@ -545,6 +545,8 @@ User: AI review ke in sawalon (research/reviews/2026-11-29_sawal_jawab.txt: 1-20
 - Window 2 "Testing": AI ke sudhar wale vichar alag (purana kuch disturb na ho), 15k ke auto pocket, hafte ka tracker.
   ➜ **Sujhav:** Testing pocket: Murda (3 din), Haal wali top 15, Haal wali 30 FD chhod ke, Haal wali 30 daanv 15/10/5. Purane 13 pocket aur 30 jodi na chhuye. Rukne ka niyam 3 lagatar fail.
 
+> User (30 Nov ~01:05): "2 fail lagatar ho to ruko"; guide me jodi/paisa/unit aur percent profit ka asli hisaab aasaan bhasha me; sab ijazat di, 5 baje tak push, zaruri pehle, baaki pending (na ho paye to ok). KAL: README me note karwayi har baat ek-ek karke jaanchenge - kya hua, kya nahi, bug bhi; kuch na chhute.
+
 ## Badlav jo 30 Nov raat push hue (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
