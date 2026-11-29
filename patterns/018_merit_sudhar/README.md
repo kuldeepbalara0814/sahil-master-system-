@@ -238,6 +238,9 @@ Naksha 0.92 (+/-0.16) 41% 7/10 | 2b 1.02 (+/-0.02) 100% 705/0 | Family 1.02 43% 
 2. User: "ek Dost par kuch test karna hai; Dost jodi par ek pattern main haath se banakar dikhaunga".
   ➜ **Sujhav:** Aapki tasveer aane par pehle main niyam apne shabdon me likhkar aapse "haan" lunga, 2-3 udaharan data se milaunga, tabhi test. Test se pehle pass/fail ka paimana bhi tay ho.
 
+3. User: "ek guide ko update karna hai, maine socha hai guide kaisi ho" (kaisi ho - abhi batayenge).
+  ➜ **Sujhav:** Guide chhoti, aasaan Hinglish me, phone par padhne layak ho; har tab/card ka "ye kya hai, kab dekhna hai" aur ek udaharan; saaf likha ho ki ye kagaz ka khel hai. Guide badalne se Dec test par asar nahi (rank code nahi chhuta).
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
