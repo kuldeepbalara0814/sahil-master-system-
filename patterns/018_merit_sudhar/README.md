@@ -510,6 +510,36 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 
 > User ke jawab (30 Nov ~00:45): A5 (doosra paimana jodo), B5 (Baar rehne do), C5 (dohre vote rehne do), D5 (pocket chalein, faisla sirf 30 jodi aur haal wali), E5 (rukne ka niyam likho, pocket 15,000). F ka jawab aur "kitne fail par rukna" baaki.
 
+### AG. AI ke sawal: user ki sahmati (30 Nov)
+User: AI review ke in sawalon (research/reviews/2026-11-29_sawal_jawab.txt: 1-20, O4, O5) par assistant ke sujhav ("Meri rai") se sahmat. Sahmati ka matlab code ya pehle se tay niyam apne aap badalna nahi.
+
+| # | Sawal | Sujhav jispar sahmati | Haal |
+|---|---|---|---|
+| 1 | Naksha kitne kaam ka | Hatao mat; app me saaf "random jaisa" likho (Naksha-shuffle test nahi hua) | baaki |
+| 2 | Naksha khud naye pattern banaye | Khatra bada; sakht sharton ke bina nahi, Dec se pehle nahi | sirf note |
+| 3 | Haath se bana Dost pattern | User tasveer dikhaye, niyam likhkar haan, phir test | ho gaya (AC-test, dost_chain.py: random jaisa) |
+| 4 | 30 jodi ki merit (vote) | Ranking random jaisi; Dec-Jan test ke beech mat badlo | kuch badalna nahi |
+| 5 | Baar ke 2 point | Mat badlo; farak saabit nahi (test X) | kuch badalna nahi |
+| 6 | Hu-ba-hu dohre vote | Jaisa hai rehne do; hatane se hit gira (test X) | kuch badalna nahi |
+| 7 | Haal wali 30 aur murda asli? | Kuch din ka dohrav sach lagta hai; paise ka kinara patla; aage ke din faisla karenge | sirf note (haal30 pocket bana; natija baaki) |
+| 8 | 24/30/40 ya haal wali 15 | App me 30 hi; haal wali 15 sirf note | kuch badalna nahi |
+| 9 | Lagatar fail | "Ab to aayega" niyam nahi; rukne ka niyam user tay kare | baaki (kitne fail par rukna; pocket Rs 15,000 ho gaya) |
+| 10 | FD ya koi game chhodna | Chaho to alag kagaz hisaab, warna chhodo | kuch badalna nahi |
+| 11 | Paise ki seedhi | Parakh barabar daanv par bhi likho | ho gaya (015: doosra paimana, ek-ek hit %) |
+| 12 | Hafte ka tracker | Sirf nigrani maano | ho gaya (HANDOFF 86: sirf padhta hai) |
+| 13 | Dec-Jan niyam | Purana niyam rahe; saath me ek-ek hit % banaam ganit ka 30% | ho gaya (015, HANDOFF 91) |
+| 14 | Itne pocket ek saath | Chalne do; faisla sirf 30 jodi aur haal wali 30 par; naye pocket abhi nahi | ho gaya (HANDOFF 91; pocket Rs 15,000) |
+| 15 | Nayi guide | 3 saaf line, "ye kya NAHI batata", random jaisa number; user apni soch bataye | baaki |
+| 16 | Psychology ke jaal | Har jaal: matlab, udaharan, bachav; kitab-saal dobara jaanchkar | baaki |
+| 17 | Budget ke niyam | Sab achhe; rukne ke ghante user tay kare | baaki |
+| 18 | Economics unit | Pehle 3: expected value, doobne ka khatra, Kelly | baaki |
+| 19 | 7 saal R&D, badalti app | "Pehle test" aadat achhi; badlav kam aur tay samay par | sirf note |
+| 20 | Sabse bada dhokha, agla test | Asli saboot aage ke din (1 Dec se); tab tak naye pattern kam | sirf note |
+| O4 | Haal wali 30: "balance Random 30 se zyada" shart | Shart hatao, 1 Dec se pehle (015 me shart abhi likhi hai) | baaki - user ke agle nirdesh par |
+| O5 | "Paisa kam" din hit din me nahi ginta | Dec ki ginti lock tokri se; Dec ke dauran theek ho sakta hai (30 jodi ka tarika nahi badalta) | baaki - user ke agle nirdesh par |
+
+  ➜ **Sujhav:** Baaki ka kram: (1) O4, kyunki ye 1 Dec ke pehle result se pehle hi ho sakta hai; (2) O5, December ki ginti padhne se pehle; (3) rukne ka niyam, kitne fail aur kitne ghante (9, 17); (4) app me Naksha par "random jaisa" (1); (5) guide (15); (6) economics aur psychology unit (18, 16).
+
 ## Badlav jo 30 Nov raat push hue (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
