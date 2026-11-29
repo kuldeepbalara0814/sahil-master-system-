@@ -1,6 +1,37 @@
 {
  "items": [
   {
+   "id": "2026-11-29T23:58:45+05:30",
+   "time": "2026-11-29T23:58:45+05:30",
+   "label": "Result aaya: GB 55 (maps DS ke baad badlenge)",
+   "total": 3,
+   "groups": [
+    {
+     "key": "dana",
+     "naam": "Dana-Farak me laga",
+     "count": 1,
+     "items": [
+      {
+       "id": "dana:gap:2026-11-26-0:2026-11-27-3",
+       "name": "Dana-gap-26Nov",
+       "numbers": [
+        55
+       ],
+       "games": [
+        "GB"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "naksha2",
+     "naam": "Naksha-Rashi me laga",
+     "count": 2,
+     "items": []
+    }
+   ]
+  },
+  {
    "id": "2026-11-29T18:41:39+05:30",
    "time": "2026-11-29T18:41:39+05:30",
    "label": "Result aaya: FB 69 (maps DS ke baad badlenge) - kisi map me nahi laga",

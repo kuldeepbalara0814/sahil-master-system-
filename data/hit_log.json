@@ -23868,6 +23868,78 @@
     }
    ],
    "last_hit": "2026-11-28"
+  },
+  "naksha2:15:2025-08-21": {
+   "id": "naksha2:15:2025-08-21",
+   "name": "Naksha-Rashi-Chanda-22",
+   "title": "#2 Aug 2025 jaisa (15 line)",
+   "lines": [
+    "Naya 14 Nov se 28 Nov (15 line) ka naksha purane 21 Aug 2025 se 05 Sep 2025 me mila. 9 jode milte hain (step), z=4.7.",
+    "Random jagah par bhi best z ~4.9 aata hai (max 6.2). Isliye: kamzor.",
+    "Aaj 29 Nov ka andaza: DS me 24 / 29 / 42 / 47 / 74 / 79 / 92 / 97; GB me 04 / 09 / 40 / 45 / 54 / 59 / 90 / 95; GB me 00 / 05 / 50 / 55; DS me 23 / 28 / 32 / 37 / 73 / 78 / 82 / 87"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-11-29",
+     "game": "GB",
+     "n": 55,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-11-29"
+  },
+  "naksha2:18:2025-08-18": {
+   "id": "naksha2:18:2025-08-18",
+   "name": "Naksha-Rashi-Ghoda-88",
+   "title": "#2 Aug 2025 jaisa (18 line)",
+   "lines": [
+    "Naya 11 Nov se 28 Nov (18 line) ka naksha purane 18 Aug 2025 se 05 Sep 2025 me mila. 13 jode milte hain (step), z=5.0.",
+    "Random jagah par bhi best z ~4.5 aata hai (max 6.5). Isliye: kamzor.",
+    "Aaj 29 Nov ka andaza: FB me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98; GL me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98; DS me 24 / 29 / 42 / 47 / 74 / 79 / 92 / 97; GB me 04 / 09 / 40 / 45 / 54 / 59 / 90 / 95; GB me 00 / 05 / 50 / 55; DS me 23 / 28 / 32 / 37 / 73 / 78 / 82 / 87"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-11-29",
+     "game": "GB",
+     "n": 55,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-11-29"
+  },
+  "dana:gap:2026-11-26-0:2026-11-27-3": {
+   "id": "dana:gap:2026-11-26-0:2026-11-27-3",
+   "name": "Dana-gap-26Nov",
+   "title": "55 dana-farak | 26 Nov se | confusion",
+   "lines": [
+    "Pair: 26 Nov FB 56 + 27 Nov DS 54 (beech ka number gayab).",
+    "Khelo: 55 (29 Nov ke DS tak, 8 game baaki).",
+    "Is box me ek se zyada pair ban gaye, game saaf nahi bana, confusion hai. Khelne se pehle apne anubhav se soch-vichar karo. Skip karna uchit ho sakta hai."
+   ],
+   "pattern": {
+    "id": "005",
+    "key": "dana",
+    "naam": "Dana-Farak"
+   },
+   "hits": [
+    {
+     "date": "2026-11-29",
+     "game": "GB",
+     "n": 55,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-11-29"
   }
  },
  "done": {
@@ -23969,6 +24041,10 @@
   },
   "2026-11-29:FB": {
    "n": 69,
+   "src": "manual"
+  },
+  "2026-11-29:GB": {
+   "n": 55,
    "src": "manual"
   }
  }
