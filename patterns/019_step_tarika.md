@@ -14,3 +14,4 @@
 4. Boundary ke andar aa gaye to sahi; nahi aaye to boundary expired, pattern chhupao.
 5. Aage S4: koi ek number aaye, wahi pattern boundary ke saath dobara dikhao. Kya khelna hai, dekhne wala tay kare.
 6. Dikhana: "ye khelo" (S1/S2 ke number, family ya dost), pattern, aur neeche English me details.
+7. PAKKA (user, 30 Nov): boundary HAMESHA pehle hint se (baad wale hint se box dobara nahi); banane wala nakli ishara de to bhi pehle se lagane par number box me aata hai. Oct: S3 17-20 Oct, S4 28 Oct-01 Nov.

@@ -22,6 +22,9 @@ TABS = [
         ("2962FF", (18, 19, 20, 21), [(18, "FD")], [(19, "GL"), (20, "FD"), (21, "DS")]),
         ("00E5FF", (29, 30, 101, 102), [(29, "DS")], [(30, "FD"), (102, "GB")])]),   # 101/102 = 1, 2 Nov
 ]
+if "--pehla-hint" in sys.argv:          # user 30 Nov: box HAMESHA pehle hint (indicator) se
+    TABS[1][3][2] = ("2962FF", (17, 18, 19, 20), [(17, "FD")], [(19, "GL"), (20, "FD")])
+    TABS[1][3][3] = ("00E5FF", (28, 29, 30, 101), [(28, "GB")], [(30, "FD")])
 thin = Side(style="thin", color="9E9E9E")
 mid = Alignment(horizontal="center")
 wb = Workbook()
