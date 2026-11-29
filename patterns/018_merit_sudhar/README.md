@@ -258,6 +258,16 @@ Naksha 0.92 (+/-0.16) 41% 7/10 | 2b 1.02 (+/-0.02) 100% 705/0 | Family 1.02 43% 
 
 > User: "apne sujhav aap banate jao; jab main final laagu karunga to har ek par aapke sujhav poochunga". (Hissa U ka kuch bhi bina unki haan ke nahi banega.)
 
+### V. Doosre AI ki rai (29 Nov shaam) aur meri jaanch
+Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini baaki.
+- **Shuffle test (review_jaanch.py, 4914 din):** haal30 asli 33.16%; har game ka number-hissa wahi rakh kar kram mitane (3 tarah x 200 baar) par ausat 29.6-30.4, sabse zyada 31.14. Murda guna asli 1.149; shuffle max 1.055. Yaani asar **kram (kuch dino ke andar dohrana)** me hai, number ke hisse me nahi. FD 31.7, GB 31.9, GL 33.3, DS 35.8 - sirf DS ka shift-bug nahi.
+  ➜ **Sujhav:** Ab tak ki sabse mazboot jaanch; par paisa kinara patla hi hai aur ye 'data me asar' batata hai, aage ki guarantee nahi. 1 Dec se pocket par parakho.
+- Sarvam ka "digit ka jhukav 12.2/12.7%" GALAT: wo ank_chal ki hit-dar (picks_rate) hai. Asli ank hissa 8.5-11.3%, 100 number barabar jaise (chi2 73-102, umeed ~99).
+- Muse ka "hamesha zyada aane wale 30" pocket: 30.35% (random jaisa) - number ka jhukav wajah nahi.
+- Sarvam ka "2b 86 jodi ka ROI -18%" galat (ye -5% hai).
+- Sahi baatein: murda aur haal ek hi asar hai, do saboot nahi (dono); 5 lagatar fail = -10,500, 10,000 ka pocket khali (Sarvam); Dec 28/30 bahut sakht (pass-dar .766 par 1.7%, .85 par 15%); Baar +2 par sawal (dono); dohre vote A/B (dono).
+  ➜ **Sujhav:** Dec ka niyam kamzor mat karo; chaho to Dec shuru hone se PEHLE ek doosra paimana jodo (ek-ek hit aur balance banaam Random). Baar +2 aur dohre vote ko pehle test karo, tab faisla.
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).

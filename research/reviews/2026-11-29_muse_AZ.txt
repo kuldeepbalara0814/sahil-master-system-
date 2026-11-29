@@ -1,0 +1,126 @@
+SAHIL LAB A-Z — DOST KI NIJI RAI (29 Nov 2026)
+File: Sahil_Lab_A-Z_29Nov.txt par meri imaandar rai. Taarif nahi, sach hai.
+
+=====================================================
+PEHLE 6 ASAHMATI (jo mujhe galat ya kamzor lagi)
+=====================================================
+
+1. BAAR KO +2 POINT — GALAT.
+Baar ki jodi 0.87 (random se KAM) hai, phir bhi score me +2 point milte hain.
+Jo cheez random se neeche hai, use wazan dena ranking ko bigadta hai.
+Ya to Baar hatao, ya uska wazan ulta karke jaancho (par pehle se tay karke).
+
+2. VOTE GINNA = DHOKHA DE SAKTA HAI.
+Score "kitne pattern ne jodi di" ginata hai, par Naksha, Rashi 2b aur Family
+ek dusre se bahut milte-julte hain — ek hi signal 3 baar gin liya jata hai.
+Isliye "zyada vote" ka matlab "zyada pakka" nahi hai.
+
+3. "HAAL WALI 30" KA 33.2% ABHI SAABIT NAHI.
+Ye idea murda wali jaanch se aaya jisme yahi saal the — yani idea bhi
+isi data se bana, jaanch bhi isi data par. Ise "in-sample" kehte hain.
+33.2% asli bhi ho sakta hai, par is data se pakka nahi kaha ja sakta.
+2020-2023 ke 4 saal lagatar ghata bhi yahi dikhata hai — signal sthir nahi.
+
+4. GAME CHHODNA (L) — ABHI MAT KARO.
+GB+GL achha dikha kyunki 15 jod x 3 tokri me se achhe BAAD ME chune gaye.
+Ye cherry-picking hai. File me savdhani likhi hai, sahi hai — par is par
+amla karna (FD chhodna) galat hoga jab tak taza data par na jaancha jaye.
+
+5. "APP HAMESHA UPGRADE HOTI RAHE" (Y) — AADHA SAHI, AADHA KHATRA.
+Baar-baar model badalna overfitting hai: har badlav purane data ko khush
+karta hai, naye data ko nahi. Freeze karke test karna (R wala tareeka)
+upgrade se zyada bharosemand hai.
+
+6. DEC-JAN TEST (R) CHHOTA HAI.
+60 din me 33% banam 30% ka farak saabit nahi hota — itne kam data me
+kismat hi jeet-haar tay karegi. Test chalao, par uske pass/fail ko
+"signal pakka" mat samajhna. Asli faisla 12 mahine wala hi hoga.
+
+=====================================================
+POINT-BY-POINT (A se Y)
+=====================================================
+
+A: SAHI (varnan ke roop me). Ek kami: saare pattern milkar roz ~95/100 jodi
+   dete hain — jo cheez lagbhag sab kuch cover kare, usme jaankari kam hoti hai.
+B: ADHURA. Vote ginna theek hai, par pattern aazaad nahi hain (upar point 2).
+C: SAHI. Ganit sahi aur imaandari se likha hai: 95 guna = har 100 par ~5 ghata.
+D: SAHI, aur natija aur sakht hona chahiye: ranking lagbhag jaankari-heen hai.
+   80% vote 2b se aata hai jo 86/100 number deta hai — yani ranking ~ shor hai.
+E: ADHURA. Murda 1.147 guna zyada aana do wajah se ho sakta hai:
+   (a) kuch number hamesha se zyada aate hain (draw ka apna jhukav),
+   (b) haal ke number sach me dohrate hain. Dono ko alag karna baaki hai.
+F: ADHURA. 4200 din me 33.2% bada data hai, par idea isi data se bana.
+   31.6% breakeven ke upar sirf 1.6% ka kinara hai — chhota sa badlav use kha jayega.
+G: SAHI. Koi wazan saaf behtar nahi — imaandar natija.
+H: SAHI. Size badalne se paisa nahi banta.
+I: SAHI savdhani ke saath. ~30 group jaanche to 1-2 kismat se upar dikhenge hi.
+   Jodi-Copy 1.19-1.25 aur Puzzle-Steps 1.08-1.23 abhi "shayad" hain, "pakka" nahi.
+J: SAHI (bankroll ki baat ke roop me). Ladi paisa bachane ki baat hai,
+   probability badalne ki nahi — dono ko alag rakho.
+K: SAHI. "Ab aayega" wala jaal (gambler's fallacy) sahi pakda aur niyam nahi joda.
+L: ADHURA. Upar point 4 dekho. Kam game = chhota nuksan par lamba fail —
+   ye sirf risk ka aakar hai, fayde ka saboot nahi.
+M: SAHI. Mahine-se-mahine rishta +0.06 = lagbhag kuch nahi. Ye "jo chal raha
+   hai wo chalega" wali soch ko kamzor karta hai — imaandari se maanna chahiye.
+N: SAHI. Lamba peeche dekhna (182-365 din) behtar hai kyunki zyada data = kam shor.
+   Hafte me ek baar padhna sahi hai.
+O: SAHI. Ek naksha tikta nahi; kul 0.94 = random se halka neeche.
+P: SAHI. Bug pakde aur theek kiye — achhi baat. Dohre item wala sawal
+   (wahi game + wahi jodi do baar vote) jald suljhao, ye score bigad sakta hai.
+Q: SAHI.
+R: SAHI tareeka, par test chhota hai (upar point 6). "Random 30 se aage"
+   wali tulna hi asli paimana hai, 28/30 pass wali hadd sakht hai.
+S: Jawab neeche Z me. Short me: niyam banane ka tareeka PEHLE likho,
+   purane data par banao, sirf baad ke an-dekhe data par jaancho,
+   aur utne hi RANDOM niyam bana kar tulna karo. Kitne niyam try kiye,
+   ye ginna bhi zaruri hai (zyada try = kismat se jeetne ka chance zyada).
+T: Aam galtiyan: (1) result dekhkar pattern banana, (2) jis data se banaya
+   usi par jaanchna, (3) pass ka paimana baad me tay karna,
+   (4) base rate bhoolna (30 jodi ka random hit 30% hai — usse upar hi matlab hai).
+U: SAHI.
+V: SAHI list. Aur jodo: confirmation bias (sirf sahi wale yaad rakhna),
+   sunk cost ("itna laga diya, ab rukna nahi"), survivorship bias.
+   Kahneman, Housel, Langer sahi chunaav hain.
+W: SAHI aur imaandar. "Koi budget tarika ghate ko fayde me nahi badalta" —
+   ye line sabse zaruri hai, guide me sabse upar rakho.
+X: SAHI. Aam aadmi ke liye sabse kaam ke 2 model: expected value (umeed ka
+   hisaab) aur risk of ruin (sab doobne ka khatra). Baaki baad me.
+Y: ADHURA. Bharosa aur imaandari sahi hai. "Hamesha upgrade" par upar point 5.
+   "Ek fail din chalega, lagatar nahi" — ye paisa-bachav hai, signal nahi.
+
+=====================================================
+Z KE JAWAB
+=====================================================
+
+Z1. Sabse bada khud-dhokha: idea bhi purane data se banana aur jaanch bhi
+    usi data par karna (F, L, I me yahi khatra hai). Dusra: pattern 95/100
+    cover karte hain, isliye "pattern me tha" sunne me bada lagta hai,
+    matlab me chhota hai.
+
+Z2. 33.2% asli signal hai ya kuch aur? Teen sambhavna:
+    (a) Draw ka jhukav — kuch number 13 saal se zyada aate hain.
+    (b) Haal ke number sach me dohrate hain (momentum).
+    (c) Kismat + in-sample chunaav.
+    Todkar jaanchne ka tareeka:
+    - Har number ki 13 saal ki kul frequency nikalo. Agar "haal wali 30"
+      ki jeet zyadatar hamesha-zyada-aane-wale number se hai, to ye (a) hai.
+    - Ek "all-time top 30" pocket banao (13 saal ke sabse zyada aane wale 30).
+      Taza data par haal wali 30 use hara nahi payi, to recency ki kahani khatm.
+    - Split-half: idea 2013-2019 se banao, 2020-2026 par bina chhede jaancho.
+
+Z3. Agla EK sabse kaam ka test: R wala pre-registered test, par teen pocket
+    saath-saath taza data par — Haal wali 30, Random 30, All-time top 30.
+    Kuch badlo mat. Yahi ek test F aur E dono ka jawab dega.
+
+Z4. Turant: R test shuru karo (1 Dec se), Baar ka +2 point hatao ya ulta
+    jaancho (pehle se tay karke), P wala dohra-vote sawal suljhao.
+    Baad me: S (auto-pattern) sirf pre-registration ke saath; U guide.
+    Chhod dein: L (game chhodna), K jaise "ab aayega" niyam.
+
+Z5. Mera sabse achha naya idea: "All-time top 30" control pocket (Z2/Z3 me).
+    Ye kagaz par jaancha ja sakta hai aur ye ek hi test batayega ki
+    33.2% draw ke jhukav se hai ya haal ke number se. Agar draw me hi
+    jhukav hai, to wahi ekmatra asli signal hai jo ho sakta hai —
+    baaki sab pattern uske saamne shor hain.
+
+— Dost, 29 Nov 2026. Ye rai kagaz ke research khel ke liye hai; asli paisa kabhi nahi.

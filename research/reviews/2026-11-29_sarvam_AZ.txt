@@ -1,0 +1,446 @@
+SAHIL LAB - A SE Z TAK: DOOSRI RAI (29 Nov 2026)
+Ek alag AI ki apni rai. Aapki baat dohrai nahi gayi; jahan GALAT laga, saaf likha hai.
+Sab ganit maine khud dobara nikala hai. Jo pata nahi, wahan "pata nahi" likha hai.
+
+
+=====================================================
+SABSE PEHLE: 5 BAATEIN JAHAN MAIN AAPSE ASAHMAT HOON
+=====================================================
+
+1. "Murda 1.147x" aur "haal wali 30 ka 33.2%" do alag khoj nahi hain.
+   Dono ka matlab ek hi hai: jo number haal me aaya, wo dobara thoda zyada aata hai
+   (positive short-lag repeat). Ye ek hi bimari ke do lakshan hain. Aap inhe do
+   alag sabut ki tarah gin rahe ho - yeh double counting hai. Aapke apne /api/ank ka
+   digit-level data (DS dahai ank ~12.2%, ikai ~12.7%, random 10%) batata hai ki
+   source ke number barabar (uniform) hi nahi hain. Repeat ka asar usi non-uniform
+   digit se seedha nikalta hai. Isliye dono me se kisi ko "alag se confirm hua" mat gino.
+
+2. Aapka December test galat tay hua hai - wo ~98% baar FAIL hoga, chahe system
+   bilkul theek ho. "30 me se 28 din pass" ka matlab hai p = 0.766 par
+   P(28 ya zyada) = 1.7%. January ka 26/30 = 13.6%. Aap apne hi baseline se
+   2 sigma door target rakh rahe ho. Test ko aise tay karna ki wo pehle se hi
+   haarne wala ho, test nahi - apne aap ko dhokha hai.
+
+3. Aapke apne live numbers aapke khilaf bol rahe hain, aur file me wo jagah nahi hai.
+   009 ka forward record: 15 bet, 1 hit = 6.67% (break-even 10.53%), ROI -36.7%.
+   Pichhle 90 din: 270 bet, 25 hit = 9.26%, ROI -12% - ye bhi break-even se NEECHE.
+   Jo line "11.94% picks_rate" dikha rahi hai, wo history hai. Aage ka record ab tak
+   break-even se neeche hai. 15 bet par kuch saabit nahi hota, par file me sirf
+   achhe 13-saal wale number likhna - adhura tasveer hai.
+
+4. "Baar" ki jodi ko 2 point dena aapke apne data ke khilaf hai.
+   Aap likhte ho: Baar 0.87 (haal me 0.83), yaani random se KAM. Phir bhi tokri me
+   uske liye +2 point hai. Jo cheez random se kamzor hai use bonus dena nuksan hai.
+   Ise hatakar ek baar test karo (B ka point).
+
+5. "Ek fail din chalega, lagatar fail nahi" - ye plan nahi, umeed hai.
+   Aapke hi 705 din me fail din = 23.4%. 705 din me 4+ lagatar fail ki umeed 1.6 baar
+   hai (aapne 2 dekhe - theek hai), aur 5 lagatar fail ki umeed 0.38 hai, yaani
+   ~32% chance ki wo ek baar aayega. 5 fail din x 2100 = -10,500. Aapka kagaz ka
+   capital 10,000 hai. Ek 5-din ki ladi = poora safaya. Ye risk file me kahin nahi likha.
+
+(Iske alawa: aapka hisaab saaf hai. -2100 fail din, +275 se +675 jeet wala din,
+break-even 31.6% (30/95), 100 par 5 ka ghata - sab maine dobara nikala, sahi hai.
+Yahi sabse achhi baat hai is file ki: arithmetic imaandar hai.)
+
+
+=====================================================
+PART 1 - BUNIYAD
+=====================================================
+
+A. DATA AUR PATTERN
+SAHI: 4 game, 4 do-ankon ke number, 2013 se, roz scan, agle din list lock - dhancha
+saaf hai. Rashi family ka niyam (5 jodo/palto) bhi saaf hai.
+
+ADHURA: "Naksha" ki paribhasha nahi likhi. "Purane saal me wahi dhancha" ka matlab:
+kitne candidate dhanche roz parakhe jaate hain? Agar roz 50 dhanche dekhe jaate hain
+aur sabse milta-julta chun liya jaata hai, to 50 me se 1 kismat se mil jayega.
+Har roz kitne dhanche try hue - yeh ginti likho, warna "pattern mila" ka koi matlab nahi.
+
+MERI RAI: Sabse pehle ek "null" banao: data ko shuffle karo aise ki digit ka hissa
+(dahai/ikai ka 12.2% wala jhukav) waisa hi rahe, par kram (sequence) mit jaye. Phir
+wahi Naksha wala tareeka us shuffled data par chalao. Jo pass % nikle, wahi aapka
+asli muqabla hai. Ye test aaj tak nahi hua - aur baaki sab isi par tika hai.
+
+TRAP JO AAPNE NAHI PAKDA: DS ki tarikh shift hai (line(d) me DS agle din ka). Agar
+kisi jaanch me "haalat" pool date-column ke hisaab se banti hai, to DS ek din aage ka
+data pehle hi istemal kar leta hai - lookahead. Har test me DS ko us waqt ke hisaab se
+rakho jab wo asli me pata chala (d+1 subah). Isi ek galti se 1.1x-1.2x jaise sabut
+paida ho sakte hain. Sabse pehle FD/GB/GL (bina shift) alag aur DS alag jaancho.
+Agar asar sirf DS me hai - bug hai, khoj nahi.
+
+B. 30 JODI KAISE BANTI HAI
+SAHI: Score = kitne pattern ne di + Dost point + Baar bonus. Ginti hai, AI/ML nahi -
+ye imaandari hai.
+
+GALAT: (i) Baar ka +2 (upar point 4). (ii) Alag-alag pattern ke vote seedhe jode ja
+rahe hain, jabki wo aapas me jude hue hain - aap khud likhte ho "80% vote akele 2b se".
+Matlab "30 jodi" asal me "2b ki 86 jodi ka kata hua hissa" hai. Isliye basket ka hit %
+ko 2b ke hit % se alag se dekhna bekaar hai; dono ek hi cheez hain.
+
+MERI RAI: Vote jodne ki jagah ek hi cheez par daanv lagao jo ginti me saaf ho. Ya to
+2b ki 86 jodi khelo (hit ~86%), ya 30 jodi par utro. "Sab pattern milakar" koi naya
+signal nahi banata - wo sirf 2b ko paani me ghholta hai.
+
+TRAP: 2b ki 86 jodi roz = 86% hit. Uska ROI bhi 86 x 95/100 = -18.3% per result hoga,
+yaani 2b akela random se behtar nahi (aap I me 1.02 likhte ho - wahi baat). To "30
+jodi" ka 33.2% 2b se kaise behtar ho gaya, jab 30 jodi 2b ke andar se hi chuni jaati
+hai? Iska jawab file me nahi hai. Ya to 30 jodi 2b se nahi aati, ya 33.2% ka hisaab
+kahin alag hai. Isse saaf karo - yahi sabse bada sawal hai.
+
+C. PAISE KA NIYAM
+SAHI: 95x, FD 10 / GB 15 / GL 20 / DS 25, fail din -2100, jeet +275 se +675.
+Maine dobara nikala: FD hit +650, GB +675, GL +550, DS +275. Bilkul theek.
+
+SAHI: "100 par 95 wapas, random me 5 ka ghata" - ye sahi hai aur yahi asli dushman hai.
+
+ADHURA: Break-even 31.6% sirf tab sahi hai jab charon game par barabar daanv ho.
+Aapke daanv 10/15/20/25 hain, isliye break-even har game ka alag hai (FD 31.6%,
+DS bhi 31.6% - par weight alag hone se kul ROI ka hisaab stake-weighted hoga).
+Isi wajah se aapka F ka +2.6% aur mera nikala +5.1% alag aa rahe hain. Dono me se
+kaunsa sahi hai, ye batane ke liye game-wise stake-weighted ROI table chahiye.
+
+TRAP: "Hit hone par us din ruk jao" se ROI ka % nahi badalta (ghata bhi utna hi kam
+hota hai), sirf variance kam hota hai. Isliye stop-on-hit ko "sudhaar" mat gino.
+
+D. FAIL DIN AUR MERIT
+SAHI: Aap khud likhte ho "pattern me tha ka matlab bahut kam hai" - ye bilkul sahi
+soch hai. Pattern milkar roz ~95/100 jodi dete hain, to "pattern me tha" lagbhag
+hamesha sach hoga. Is nateeje ko aapne sahi tarah se bekaar kaha.
+
+ADHURA: Rank ka table (31-40:12, 41-50:16, 51-70:21, 71+:29, koi nahi:10) random se
+tulna nahi kiya. Fail din par rank 31-100 me hoti hai. 78 result, 70 slot - har 10
+slot par umeed ~11.1. Aapke 41-50 me 16 hain (thoda zyada), 71+ me 29 (30 slot par
+umeed 33, thoda kam). Ye itna bada jhukav nahi hai ki "ranking kaam karti hai" kaha
+jaye. Chi-square karo; mera andaza: natija random se alag nahi niklega.
+
+MERI RAI: Is table ko chhodo. Asli sawal D nahi, E/F hai.
+
+E. MURDA JODI
+SAHI: Ulti baat milna aur use sach maan lena - yahi imaandari hai. 13 saal, 1 saal,
+6 mahine ka breakdown bhi sahi tareeka hai.
+
+ADHURA: "13 saal +8.0%" - ye total hai ya saalana? Agar 13 saal ka total +8% hai to
+ye 0.6%/saal hai, jo shor (noise) se alag nahi. Har jagah "per bet ROI" likho, total
+nahi. 13 saal me 19,656 result par 1.147x ka z = 10.3 hai - ye itna bada hai ki
+sach maan lena padega KI DATA ME ASAR HAI. Par sawal ye hai: asar kiska hai?
+
+MERI RAI (sabse zaruri): 1.147x aur 33.2% dono ek hi cheez se aa sakte hain -
+source ke digit ka jhukav (dahai 12.2%, ikai 12.7%). Isliye:
+ (a) Murda ko har game par alag jaancho. Sirf DS me asar = shift bug.
+ (b) Murda ko "digit-marginal shuffle" wale null se tulna karo. Agar asar mar jaye,
+     to wo pattern nahi, digit ka jhukav tha.
+ (c) Ek aur cheez: ye site asli nikalo (draw) hai ya banaye hue number? 13 saal ke
+     4 game me digit 12.2%/12.7% - asli machine itna jhukav nahi deti. Agar number
+     site banati hai, to aap generator ka niyam khoj rahe ho, kismat ka nahi. Wo
+     niyam asli khel me kaam nahi karega. Ye file ka sabse bada khula sawal hai.
+
+F. "HAAL WALI 30"
+SAHI: 12 me se 12 saal 30% se upar, aur teen daur ke number alag-alag diye - ye
+tareeka imaandar hai. Savdhani bhi aapne khud likhi ("purana data an-dekha nahi").
+
+ADHURA: "Ek-ek result hit" ka matlab per game-result hai (n = 4914 x 4 = 19,656),
+per din nahi. Ye saaf likhna chahiye, warna 33.2% ka matlab badal jata hai. Per din
+hota to 30 jodi par umeed 76% hoti.
+
+GANIT: 33.2% par equal stake ROI = (0.332 x 95 - 30)/30 = +5.1%, na ki +2.6%.
+Aapka +2.6% stake-weighted lagta hai (FD kamzor). Isliye dono number galat nahi,
+par file me kaunsa kiska hai likhna hoga.
+
+SABSE BADA TRAP: 33.2% ka z = 9.0 (n=19,656). Itna bada asar "kismat" nahi ho sakta.
+To teen hi raste hain: (1) data me asli jhukav hai (digit wala), (2) kahin lookahead
+hai, (3) rule baad me chuna gaya hai (in-sample). Aapne (3) khud maana hai. Isliye
+iska ilaaj ek hi hai: aage ka record. Aur aage ka record (009 par) abhi 1/15 hai.
+
+MERI RAI: "Haal wali 30" ko 33.2% wale purane hisaab se na maapo. Iska apna
+forward pocket banao (R me 1 Dec se likha hai - sahi kiya). Uske bina ye number
+sirf ek purani tasveer hai.
+
+G. MERIT KA WAZAN
+SAHI: Table imaandari se diya, aur natija ("koi wazan app se saaf behtar nahi")
+bilkul theek hai.
+
+ADHURA: Koi confidence interval nahi. 618 din = 2472 result; SE ~0.93 percentage
+point. Isliye 30.8 / 29.9 / 30.4 / 28.7 / 29.1 / 30.7 - ye sab ek hi ankh se dekhe
+jaate hain (shor). Sirf "haal wali 30" (33.2 vs 30.7) asar dikhata hai, aur wo bhi
+aakhri 87 din (n=348) me 32.2% - jahan SE ~2.5pp hai. Yaani aakhri daur me kuch
+saabit nahi hota.
+
+MERI RAI: Table me har number ke saath +/- do (95% CI). Uske baad jo bache, wahi
+asli sawal hai. Aaj ki table se sirf ek line nikalni chahiye: "wazan badalne se
+kuch nahi hota" - aur wahi aapne likha hai.
+
+H. 24, 30 YA 40 JODI
+SAHI: 24: -4.9%, 40: -4.0%, 30: -5% ke aas-paas. Teeno par 5% ka ghata - yahi
+sabse achhi khabar hai is file me.
+
+MERI RAI: Ye ek "sanity check" hai jo aapne galti se kar liya aur uski keemat samajh
+nahi paye: agar aapke backtest me lookahead hota, to ROI positive aata. Aapka basket
+machinery bilkul -5% (theoretical) de raha hai - matlab basket wala hisaab saaf hai.
+Isliye "haal wali 30 ka +2.6%" ek asli anomaly hai jo explain karna zaruri hai, aur
+009 ka digit-level asar usi ki taraf ishara karta hai.
+
+I. HAR PATTERN AKELA
+SAHI: ~30 group jaanche aur khud likha "1-2 kismat se aise dikh sakte hain". Ye
+sahi soch hai. 30 group me sabse bada z kismat se ~2.5-3 tak aa jata hai.
+
+ADHURA: Ratios (0.92-1.04, 1.02, 1.08-1.23, 1.19-1.25) ke saath n aur CI nahi.
+Jodi-Copy 1.25 ka z kitna hai? Agar n chhota hai to wo 2 sigma bhi nahi hoga.
+
+GALAT (aapke andar ka virodh): "Baar 0.87, haal me 0.83 - random se kam, phir bhi 2
+point milte hain." Ek hi paragraph me aap kehte ho ki ye kamzor hai aur use bonus
+bhi de rahe ho. Ise hata kar ek baar 30 jodi dobara banao. Mera andaza: hit % thoda
+badhega (kyunki Baar ki jodi 30 me jagah kha rahi hai). Ye 10 minute ka kaam hai.
+
+J. LAGATAR PASS AUR FAIL
+SAHI: Pass aur fail dono ki ladi dikhana - bahut achha. Lamba fail 4, lamba pass 14-15.
+
+ADHURA (sabse khatarnak): Capital ka hisaab nahi. Fail din 23.4% par:
+ - 4 lagatar fail = -8,400 (10,000 me se 84% gaya)
+ - 5 lagatar fail = -10,500 = poora safaya
+ - 705 din me 4+ ladi ki umeed 1.6, 5+ ki umeed 0.38 (yaani ~32% chance)
+Aapka 30 jodi ka tareeka 10,000 par chal hi nahi sakta. Ya capital 25,000+ chahiye,
+ya stake 2100 se ghatao, ya "5 lagatar fail par band" ka niyam pehle se likho.
+Ye teen me se ek chuno aur file me likho - warna J ka table adhura hai.
+
+K. "FAIL CHAL RAHA HAI TO AB AAYEGA"
+SAHI: Niyam jaancha, 1.03 (+/-0.07) mila, joda nahi. Ye is file ka sabse achha
+kaam hai. Bilkul aise hi aage badho.
+
+L. KOI GAME CHHODNA
+SAHI: Aap khud savdhani likhte ho ("achhe BAAD ME chune gaye"). Sahi pakda.
+
+ADHURA: GB+GL ka 1 saal +8.9% - n ~730, SE 1.7pp, yaani 2.6 sigma. Ye "marginal"
+hai aur baad me chuna gaya hai. 30 jodi ke 3 tokri x 4 game-combo = 12 jaanch; 12 me
+se ek 2.6 sigma aana aam baat hai. Isliye GB+GL ko "behtar" na maano.
+
+MERI RAI: Game chhodne se ghata % nahi badalta (random par har game -5% hai). Jo
+badalta hai wo hai: roz ka nuksan chhota, par lagatar fail lamba. FD ko hatane ka
+faisla paise ke hisaab se nahi, "kitna jhel sakte ho" ke hisaab se karo.
+
+M. "JO HAAL ME CHAL RAHA HAI WO AAGE BHI CHALEGA"
+SAHI: +0.06 correlation, aur "6 mahine kamzor ke baad bhi 33.0%" - ye imaandar
+jaanch hai aur natija saaf hai: persist nahi karta.
+
+MERI RAI: Iska matlab ye bhi hai ki "haal wali 30" ka 33.2% agle mahine guarantee
+nahi. Aapne yahi likha hai - par R me usi par 12 mahine ka faisla tika diya hai.
+Dono baaton me thoda tanav hai; us tanav ko file me saaf likho.
+
+N. HAFTE KA TRACKER
+SAHI: Roz badalna bekaar (0.8 jhoothe alarm/saal vs 0.16), hafte me ek baar, 8 hafte
+chetavni - ye sab sahi design hai.
+
+ADHURA: 30 din 1.07-1.10, 90 din ~1.11, 182-365 din 1.13-1.145. Lambe daur me ratio
+zyada dikhna aam baat hai (zyada data par "sabse achhi list" chunne ka mauka zyada).
+Ye out-of-sample hai ya in-sample? Agar list purane daur se chuni aur usi daur par
+parakhi, to number bada hi aayega. Rolling out-of-sample (window se chuno, agle
+window par parakho) hi sahi hai - file me likho ki aisa hi kiya.
+
+O. EK-EK NAKSHA KA HISAAB
+SAHI: 169 pass vs 179 umeed (0.94) - saaf aur imaandar.
+
+ADHURA: "4863 me 3108 sirf 1 din dikhe" ka muqabla base rate se nahi kiya. Roz 11.3
+naksha, 4863 din - koi bhi naksha kismat se kam din dikhega. Shuffle wala null yahan
+bhi chahiye.
+
+P. BUG JO MILE
+SAHI: Teen bug pakde, do theek kiye, teesre ko "saabit nahi" kaha - yahi tareeka hai.
+
+MERI RAI: "Hu-ba-hu dohre item extra vote dete hain" - ise aaj hi A/B karo: votes
+dedupe karke 30 jodi dobara banao, 618 din par chalao. Agar hit % badla to bug hai,
+nahi to niyam hai. Ye 1 ghante ka kaam hai aur seedha B par asar dalega.
+
+Q. TAIYAR PAR LIVE NAHI
+SAHI: Test pass, phir laagu - bilkul sahi kram.
+
+R. PEHLE SE TAY TEST (December-January)
+SAHI: Pehle se tay test - is poore file ka sabse achha hissa yahi hai. Isse chhodo mat.
+
+GALAT (ganit): Target bahut tight hain.
+ - Dec: 28/30 pass. p(pass)=0.766 par P(28 ya zyada) = 1.7%. Yaani system theek
+   hone par bhi 98% baar FAIL.
+ - "Random 30 se 4+ din aage": Random 30 ka pass bhi ~75.9% hai (170 fail / 705).
+   Yaani 30 din me random ~23 din pass karega. 27+ chahiye - ye bhi ~10% wali baat.
+ - Jan: 26/30 = 13.6% chance.
+ - 12 mahine wala "32.4% ya zyada": SE 1.23pp, yaani asar sach hone par bhi 26% baar
+   fail hoga. Ye wala theek hai (thoda tight, par chalega).
+
+MERI RAI: Target apne hi baseline se banao. Dec ke liye: pass >= 24/30 (42% chance
+random par bhi) mat rakho - wo bahut dheela hai. Behtar: "Dec me per-result hit %
+Random 30 se zyada ho, aur balance Random 30 se zyada ho" - bas itna. Ya phir ek
+proper test: 30 din ke jode hue result par one-sided test, alpha pehle se 0.10.
+Jo bhi ho, target aisa rakho jise sach hone par 80% baar pass ho sake. Aaj ke target
+sach hone par bhi fail honge - usse aap ya to achha system chhod doge, ya niyam
+todkar khud ko dhokha doge. Dono bura hai.
+
+S. NAKSHA KHUD NAYE PATTERN BANA SAKTA HAI
+ADHURA (aapka sawal "khud ko dhokha na ho" - iska seedha jawab):
+ - Niyam pehle shabdon me + code me likho, phir data dekho. Ek baar data dekh liya,
+   to niyam badalna band.
+ - Jaanch ka data aur khoj ka data alag: 2013-2022 par banao, 2023-2026 par jaancho.
+   Beech me haath mat lagao.
+ - Null me poora search daalo: shuffled data par wahi search chalao (jitne dhanche
+   aap try karte ho, utne hi null me bhi). Sirf tab asar maano jab asli data ka
+   result null ke 99% se upar ho.
+ - "Utne hi random niyam se tulna" - aapne socha, sahi socha. Par dhyan: random niyam
+   bhi utna hi "chuna hua" hona chahiye, warna tulna jhooti hogi.
+
+MERI RAI: Sabse aasan sach: 100 jodi me se 30 chunne ke hazaaron tareeke hain. Bina
+null ke koi bhi search "kuch na kuch" zarur dhoondhegi. Isliye search ke bina jaanch
+bekaar hai - jaanch ke saath search hi asli test hai.
+
+T. DOST JODI KA NAYA PATTERN (haath se banaya)
+Aapke sawal ka seedha jawab - haath se banaye pattern me sabse aam 5 galtiyan:
+ 1. Pattern un 2-3 udaharan ko dekhkar banaya jo pehle yaad the (hindsight).
+ 2. "Pattern lagu hai" ki shart dhundhli - aaj lagu hai ya nahi, iska faisla baad me
+    hota hai. Isse lookahead aata hai.
+ 3. Pass/fail ka paimana baad me tay hua.
+ 4. Kitne variant try kiye, ye ginti me nahi - 20 variant me se 1 chal jayega.
+ 5. Jaanch unhi dino par ki jahan pattern dikha tha.
+Ilaaj: (a) niyam shabdon me likho, (b) code me likho, (c) saare dinon par blind
+chalao (2013 se aaj tak, bina chunne), (d) roz jodi ki ginti wahi rakho jo aapka
+pattern deta hai, (e) wahi ginti random jodi se tulna karo, (f) 2023 ke baad ka data
+chhupa kar rakho.
+
+U. NAYI GUIDE
+SAHI: Chhoti, phone par padhne layak, har tab ka "ye kya hai / kab dekhna hai" - sahi.
+
+MERI RAI: Guide me 3 line zarur rakho: (1) ye kagaz ka khel hai, asli paisa nahi;
+(2) 95x par har 100 par ausat 5 ka ghata hai - koi budget tarika ise palat nahi sakta;
+(3) aaj tak ka forward record break-even se neeche hai. Guide jo sach chhupati hai,
+wo lalach paida karti hai - aur lalach hi V ka vishay hai.
+
+V. PSYCHOLOGY
+SAHI: Lalach, nuksan ka darr, haar wapas paane ke liye rakam badhana, "ab to aana
+chahiye", "bas thoda se chook gaya", "sab control me hai", sirf pass yaad rakhna -
+ye saat jaal bilkul sahi chune hain. Kahneman, Housel, Langer bhi sahi naam hain.
+
+MERI RAI - aur jaal aur source (jo aapne poochha):
+ - Hot-hand / "haath garam hai" galatfehmi: Gilovich, Vallone & Tversky (1985).
+ - Near-miss ka nasha (aapka "thoda se chook gaya"): Clark et al. (2009), slot machine
+   par near-miss ka asar.
+ - Sunk cost + "7 saal lagaye hain": Arkes & Blumer (1985); Housel, Psychology of Money.
+ - Researcher degrees of freedom - yaani "main jaanch ka tareeka baad me badal dunga":
+   Simmons, Nelson & Simonsohn (2011), False-Positive Psychology.
+ - "Is baar alag hai" / replicability: Ioannidis (2005), Why Most Published Research
+   Findings Are False.
+ - Prospect theory (nuksan dard dhundhla): Kahneman & Tversky (1979).
+ - Illusion of control: Langer (1975).
+ - Book: "How We Know What Isn't So" (Gilovich) - aapke case par sabse seedha lagu.
+Sabse kaam ki ek baat: aap apne hi research ke sabse bade dushman ho, kyunki aap
+jaante ho kaunsa natija "achha" lagega. Isliye niyam pehle likhna (R) hi bachaav hai.
+
+W. BUDGET
+SAHI: Hadd pehle, roz rakam pakki, haar ke baad na badhao, hadd khatam to band,
+udhaar/ghar-kharch ka paisa nahi, roz hisaab. Sab sahi. Aur "koi budget tarika 95x ke
+ghate ko fayde me nahi badalta" - ye line is file ki sabse imaandar line hai.
+
+ADHURA: Kagaz ke khel me bhi ek asar hota hai jo aapne nahi likha: kagaz par jeetne
+se "main kar sakta hoon" wala bharosa banta hai, aur wahi asli paise par le jaata hai.
+Isliye kagaz ke khel ke saath ek niyam rakho: asli paisa kabhi nahi, chahe kagaz par
+6 mahine plus chale. Ye niyam likh kar aaj se maano.
+
+X. PAISE KI ECONOMICS
+SAHI: 5 model (expected value, 50-30-20, opportunity cost, risk of ruin, emergency
+fund) - theek chune hain.
+
+MERI RAI: Aam aadmi ke liye sabse kaam ka ek hi hai: expected value - kyunki wahi
+batata hai ki "95x" dikhne me bada hai par asal me -5% hai. Uske baad risk of ruin.
+Kelly criterion bhi jodo (chhote shabdon me): jab edge minus ho to Kelly ka jawab
+"daanv zero" hota hai. Yahi aapke poore system ka sabse zaruri sabak hai - aur ise
+app me "Unit" ki tarah dikhana bahut asar karega. 50-30-20 yahan kam kaam ka hai
+(wo ghar-kharch ka niyam hai, khel ka nahi); use "paisa ka kaam" unit me rakho, khel
+ke unit me nahi.
+
+Y. MERI SOCH (imaandari se)
+ - "7 saal ki R&D par bharosa hai" - mehnat sabut nahi hoti. 7 saal me 22 fail din
+   ka data bana; asar tabhi maano jab aage ka record de. Mehnat par bharosa = sunk
+   cost ka jaal (V me aapne khud likha hai). Data par bharosa rakho, mehnat par nahi.
+ - "App kabhi purane model par na ruke" - sahi, par har badlav ke saath purana
+   forward record reset karo. Warna record hamesha "abhi" ka rahega.
+ - "Ek fail din chalega, lagatar fail nahi" - ye umeed hai, niyam nahi (upar point 5).
+   Ise niyam banao: capital, stake, aur rukne ka niyam - teen number likho.
+ - "Pehle test, phir laagu" - sabse achhi baat. Isi ko sabse tight pakdo.
+ - "Kabhi ghair-kanooni nahi" - bilkul sahi. Is line ko file ke shuru me le aao.
+
+
+=====================================================
+Z. AAKHRI SAWAL
+=====================================================
+
+Z1. Sabse badi galti ya khud-dhokha kya ho sakta hai?
+Sabse badi: ek hi asar ko do sabut samajh lena. "Murda 1.147x" aur "haal wali 30
+33.2%" dono "haal ka number dobara aata hai" hai - aur uski jad digit ka jhukav
+(dahai 12.2%, ikai 12.7%) hai. Aap inhe do alag confirmation gin rahe ho, isliye
+bharosa double lag raha hai jabki asar ek hi hai.
+Doosri: test aise tay karna jo pehle se haare (Dec 28/30 = 1.7%).
+Teesri: source ke number asli nikalo hain ya site ke banaye hue - ye aaj tak jaancha
+nahi. Agar banaye hue hain, to poora 13 saal ka pattern generator ka niyam hai, kismat
+ka nahi - aur asli khel me ek rupya bhi nahi banega.
+Chauthi: "purane 13 saal" ko sabut samajhna, jabki rule 2026 me chuna gaya. Ek hi
+saaf sabut hai: 24 Nov 2026 ke baad ka record. Wo abhi 15 bet, 1 hit hai.
+
+Z2. 33.2% asli signal hai ya kuch aur? Ise kaise todkar jaanchein?
+Mera jawab: abhi hum nahi jaan sakte, par 4 test ise turant tod ya saabit kar denge.
+ 1. Game-wise alag: FD, GB, GL (bina shift) vs DS (shifted). Asar sirf DS me = bug.
+ 2. Digit-null: data ko aisa shuffle karo ki dahai/ikai ka jhukav bana rahe par kram
+    mita do. Wahi "haal wali 30" ka niyam chalao. Asar mar jaye = digit ka jhukav tha.
+ 3. Number-wise: 33.2% kis number se aa raha hai? Agar 4-5 number (jinhe 2%+ baar
+    aana hai) poora asar de rahe hain, to ye "pattern" nahi, un numbers ka jhukav hai.
+    Un numbers ko hata kar dobara naapo.
+ 4. Sub-period: jis daur me digit jhukav kam tha, wahan asar hai ya nahi.
+Mera andaza (saaf likh raha hoon, pata nahi par): asar ka bada hissa digit ke jhukav
+se aayega, "pattern" se nahi. Test 2 aur 3 sabse pehle karo - dono ek din ka kaam hai.
+
+Z3. Agla EK sabse kaam ka test kaunsa?
+Digit-null (upar test 2). Ek hi test me teen sawal hal ho jayenge: kya 33.2% sach hai,
+kya murda 1.147x sach hai, aur kya Naksha ke pattern sach hain. Tarika:
+ (a) har game ke dahai/ikai ank ka asli hissa naapo (2013-2026);
+ (b) 500 baar data ko shuffle karo, par har shuffle me digit ka wahi hissa rakho
+     (yaani ank ke jode banao, kram todo);
+ (c) har shuffle par poora tareeka chalao - Naksha, 2b, Family, murda, haal wali 30;
+ (d) asli data ka natija 500 shuffle ke 99th percentile se upar ho to hi "asar hai"
+     maano. Warna "kismat jaisa" likho.
+Ye ek hafte ka kaam hai aur ye aapke poore 7 saal ke R&D ka faisla kar dega. Isse
+pehle koi naya pattern na banao.
+
+Z4. Turant / baad me / chhod do
+TURANT (is hafte):
+ - Baar ka +2 point hatao aur 30 jodi dobara naapo (I).
+ - Hu-ba-hu dohre vote dedupe karke A/B karo (P).
+ - Dec/Jan ke target theek karo - aise jo sach hone par 80% baar pass ho (R).
+ - Game-wise stake-weighted ROI table banao (C, F ka +2.6% vs +5.1% ka jhagda).
+ - Capital/stake/rukne ka niyam teen number me likho (J) - 5 lagatar fail = safaya.
+ - Digit-null test shuru karo (Z3).
+BAAD ME (agle mahine):
+ - S (khud pattern banana), T (Dost pattern), U (guide), V (psychology units),
+   X (economics units) - sab theek hain, par Z3 ke baad. Warna aap ek aise system
+   ko sajane lage ho jo shayad sirf generator ka niyam ho.
+CHHOD DO:
+ - Merit ka wazan badalna (G ne saaf dikha diya - kuch nahi).
+ - Naye pattern variant jodna (I: 30 me se 1-2 kismat se upar dikhega, sabut nahi).
+ - "Fail chal raha hai to ab aayega" (K: 1.03, mar chuka).
+ - "Pattern me tha" wali ginti (D: aapne khud sahi kaha - bekaar).
+ - 24/30/40 ka size badalna (H: sab -4% se -5%).
+
+Z5. Mera sabse achha naya idea (kagaz par jaancha ja sake)
+"Sirf wahan daanv lagao jahan 95x asli chance se zyada de." Seedha tarika:
+ - Har game ke har number ki asli frequency naapo (2013 se aaj tak), par CI ke saath.
+ - 95x par break-even 1.0526% hai. Sirf un number par daanv lagao jinka 95% lower
+   bound 1.0526% se upar ho (yaani jo saaf-saaf 1% se zyada aate hain).
+ - Har mahine dobara naapo, jo line neeche giri use hatao.
+Sach bhi bata deta hoon: per-number ke liye ye bahut kam data hai. 1.1% aur 1.0% me
+farak pakadne ke liye ek number par ~78,000 result chahiye - yaani 53 saal. Isliye
+per-number wala rasta band hai. Par digit-level (dahai/ikai) par aapke paas 4,914
+draw hain aur wahan 12.2% vs 10% ka farak 5 sigma hai - isliye ASAR WAHAN HAI, aur
+aapka 009 (digit-level) hi sahi jagah par hai. Usi par poora focus karo: DS ka dahai
+ank, DS ka ikai ank, FB andar - teen line, 9.5x, break-even 10.53%. Aage ka record
+(15 bet) abhi 1 hit hai - chhota hai, par ise roz likho aur 500 bet tak kuch na
+badlo. 500 bet ~167 din. Uske baad pehla asli faisla.
+
+Ek aakhri baat: aapne mujhse "imaandari" maangi, to yahi hai - aapka sabse mazboot
+hissa pattern nahi, aapka tareeka hai (pehle test, bug likhna, fail din dikhana,
+khud ki galti maanna). Wo tareeka hi aapko 7 saal me sach ke sabse kareeb le aaya
+hai: 30 jodi random jaisa hai (-5%), aur ek chhoti digit-level line hai jispar abhi
+15 bet ka record hai. Ye kam hai - par ye imaandari se mila hai, aur isi par aage
+badhna chahiye. 100 me se 95 wapas aata hai; isliye jo bhi karo, kagaz par hi karo.
