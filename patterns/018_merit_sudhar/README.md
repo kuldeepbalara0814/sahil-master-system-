@@ -424,6 +424,16 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 - Paimana (shakl_base.py): chune hue indicator ki 3-line shakl bina kisi pattern ke bhi agle ~1 mahine me 60%, ~3 mahine me 92% baar phir banti hai.
   ➜ **Sujhav:** "90% aayega" sach lag sakta hai par itna kismat se bhi hota hai. Test me poochho: KAB aur KAUNSI line par aayega - utne hi random indicator se behtar ya nahi.
 
+#### AF-5: Alag branch aur saajha anubhav (user)
+- Har tarike ki alag branch (tarika-1, tarika-2, tarika-3; naksha-seekh); baad me branch ek jaisa kaam bhi kar sake aur ek dusre ke anubhav se seekhe.
+  ➜ **Sujhav:** Git branch apne aap ek dusre se nahi seekhti. Sab ek hi roop me "anubhav diary" (kis din, kaunsa pattern, kya andaza, pass/fail) likhe; wahi saajha file se tulna aur seekh.
+
+#### AF-6: Tarika 2 (meri samajh; tarika2.py) - PUSHTI BAAKI
+- 2 line: laal (14 rashi: 64, 96, 91) -> agli line narangi 59/95. s1 26-27 Apr, s2 02-03 May, s3 06-07 May. Step ki duri 5, phir 4 line.
+- Pichhle mahine wala niyam lagaya: yahi shakl 17-18 Jan, 10-11 Feb, 13-14 Feb, 19-20 Feb 2014 me bhi -> to 26 Apr wala "step 1" shayad aage ka step hai.
+- Paimana: 13 saal me 14-rashi wali line ke baad agli line me 59/95 = 7.8% (random bhi 7.8%).
+  ➜ **Sujhav:** User bataye ki game/jagah bhi milni zaroori hai kya; usse purane step ki ginti badlegi.
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
