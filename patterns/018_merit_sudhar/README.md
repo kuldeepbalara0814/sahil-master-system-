@@ -165,6 +165,28 @@ Naksha 0.92 (+/-0.16) 41% 7/10 | 2b 1.02 (+/-0.02) 100% 705/0 | Family 1.02 43% 
 - Faisla-sujhav: EK tracker, hafte me ek baar padho, 6 mahine aur 1 saal ke number par; 8 hafte wala sirf chetavni. Alarm sirf bade badlav par bajta hai.
 - ⭐ Murda (3 din, palat; ausat 20 jodi): 13 saal guna 1.147, ROI +8.0% (haal wali 1.103, +2.5%); 1 saal +3.4%; 6 mahine +0.4%; pass din 64%, lagatar fail zyada (lamba 8). Iska pocket abhi NAHI bana (user se poochna).
 
+### R. Har Naksha ka hisaab (705 din; naksha_diary.py; November ki roz ki diary: naksha_diary_nov.txt)
+- Roz ausat 11.3 naksha, milake 12.2 alag jodi; roz 0.24 naksha pass; **86% din ek bhi Naksha pass nahi** (usi game me).
+- Kul 169 pass, random umeed 179: **guna 0.94**.
+- Ek hi Naksha (lambai + purani shuru tarikh) tikta nahi: 4863 me 3108 sirf 1 din dikhe; sabse zyada 12 din. Isliye kisi EK naksha ko "solid" saabit karne layak data nahi banta.
+- Pehle pass ho chuka naksha: 1.33 (+/-1.14), bahut kam data. 8+ din wale upar ke 5 kismat se bhi aise nikal sakte hai.
+
+### S. Game ke saare 15 jod (jod.py; ROI: lamba daur | 1 saal | 6 mahine). Lamba daur: haal/murda 13 saal, app 2 saal
+| Khel | App 30 | Haal wali 30 | Murda (~20 jodi) |
+|---|---|---|---|
+| chaaron | -3.9 / -3.0 / -5.8 | +2.5 / -0.9 / +3.2 | +8.0 / +3.4 / +0.4 |
+| GB+GL+DS | +2.0 / +5.9 / +3.5 | +4.5 / +4.9 / +0.4 | +12.1 / +8.5 / -0.5 |
+| GB+DS | -0.7 / +2.8 / -1.0 | +5.9 / +11.0 / +5.7 | +11.6 / +9.2 / +5.2 |
+| GB+GL | +4.0 / +4.8 / -1.0 | +3.0 / +8.9 / +8.4 | +6.2 / +4.6 / +3.3 |
+| FD+DS | -7.2 / -9.7 / -15.3 | +6.5 / -0.9 / -4.5 | +12.2 / +3.7 / -7.6 |
+- ⭐ FD wale jod haal ke daur me sabse kamzor; FD chhodna (GB+GL+DS) teeno tokri me lambe daur me chaaron se behtar.
+- Savdhani: 15 jod x 3 tokri me se achhe baad me chune gaye - aage utne achhe na rahe. Kam game = pass din kam, lagatar fail zyada (2 game me lamba 7-16 din, 1 game me 12-28).
+- Abhi code/pocket me kuch nahi; sirf note.
+
+### T. User ke jawab (29 Nov dopahar tak)
+- Merge/push: upar ke sab sujhav par haan; 95 guna aur tracker hamesha; naya sirf "haal wali" judega (murda pocket nahi); Dana bug lagu ho; 30 Nov subah 5 baje se lagu.
+- Highlight baatein README me waisi hi; sudhar karwake baad me push.
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
 

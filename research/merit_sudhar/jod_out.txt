@@ -1,0 +1,51 @@
+
+haal wali 30: ROI% (13 saal | 1 saal | 6 mah) | pass% | 2+ fail baar | lamba fail (pehle daur ke)
+  FD+GB+GL+DS    +2.5   -0.9   +3.2 | 79.2 |  156 | 6
+  FD+GB+GL       +0.7   +0.1   +6.0 | 68.3 |  335 | 7   <- teeno daur plus
+  FD+GB+DS       +3.1   +0.7   +1.4 | 69.4 |  314 | 7   <- teeno daur plus
+  FD+GL+DS       +4.9   -5.6   -1.1 | 70.2 |  301 | 6
+  GB+GL+DS       +4.5   +4.9   +0.4 | 70.0 |  288 | 7   <- teeno daur plus
+  FD+GB          -0.4   -1.6   +0.6 | 53.0 |  565 | 10
+  FD+GL          +1.7   -9.9   -1.9 | 53.9 |  557 | 10
+  FD+DS          +6.5   -0.9   -4.5 | 56.0 |  543 | 10
+  GB+GL          +3.0   +8.9   +8.4 | 54.5 |  544 | 10   <- teeno daur plus
+  GB+DS          +5.9  +11.0   +5.7 | 55.7 |  539 | 9   <- teeno daur plus
+  GL+DS          +8.1   -1.1   -4.8 | 56.6 |  506 | 10
+  FD             +0.2  -14.8  -16.4 | 31.7 |  735 | 20
+  GB             +1.0  +15.7  +15.6 | 31.9 |  726 | 25   <- teeno daur plus
+  GL             +5.6   -4.9   -2.2 | 33.3 |  731 | 15
+  DS            +13.3  +11.2   +3.2 | 35.8 |  734 | 20   <- teeno daur plus
+
+murda: ROI% (13 saal | 1 saal | 6 mah) | pass% | 2+ fail baar | lamba fail (pehle daur ke)
+  FD+GB+GL+DS    +8.0   +3.4   +0.4 | 64.2 |  387 | 8   <- teeno daur plus
+  FD+GB+GL       +3.0   -0.8   +2.2 | 52.0 |  574 | 10
+  FD+GB+DS       +7.3   +3.1   +2.2 | 53.5 |  574 | 8   <- teeno daur plus
+  FD+GL+DS      +11.9   +3.7   -3.9 | 55.2 |  531 | 9
+  GB+GL+DS      +12.1   +8.5   -0.5 | 55.2 |  538 | 8
+  FD+GB          +1.2   -2.6   +3.1 | 38.2 |  722 | 13
+  FD+GL          +5.7   -3.5   -2.3 | 39.6 |  711 | 12
+  FD+DS         +12.2   +3.7   -7.6 | 41.6 |  706 | 16
+  GB+GL          +6.2   +4.6   +3.3 | 39.7 |  712 | 16   <- teeno daur plus
+  GB+DS         +11.6   +9.2   +5.2 | 41.4 |  735 | 14   <- teeno daur plus
+  GL+DS         +17.4  +10.0   -0.4 | 43.3 |  699 | 12
+  FD             +3.9   -7.4  -13.4 | 22.0 |  663 | 25
+  GB             +2.1   +4.5  +10.2 | 21.6 |  677 | 28   <- teeno daur plus
+  GL            +10.9   +3.2   +7.5 | 23.5 |  681 | 21   <- teeno daur plus
+  DS            +19.7  +15.1   +2.3 | 25.3 |  737 | 24   <- teeno daur plus
+
+app 30: ROI% (2 saal | 1 saal | 6 mah) | pass% | 2+ fail baar | lamba fail (pehle daur ke)
+  FD+GB+GL+DS    -3.9   -3.0   -5.8 | 76.6 |   27 | 4
+  FD+GB+GL       -5.9   -6.6  -10.4 | 65.2 |   51 | 6
+  FD+GB+DS       -5.9   -5.4  -11.5 | 65.2 |   51 | 5
+  FD+GL+DS       -3.9   -6.8   -9.6 | 66.2 |   57 | 4
+  GB+GL+DS       +2.0   +5.9   +3.5 | 68.8 |   49 | 5   <- teeno daur plus
+  FD+GB          -7.8   -7.8  -11.6 | 49.6 |   83 | 11
+  FD+GL          -9.4  -14.1  -21.5 | 48.9 |   95 | 10
+  FD+DS          -7.2   -9.7  -15.3 | 49.9 |   90 | 6
+  GB+GL          +4.0   +4.8   -1.0 | 54.9 |   78 | 8
+  GB+DS          -0.7   +2.8   -1.0 | 52.9 |   80 | 10
+  GL+DS          +2.0   +0.8   +0.6 | 54.0 |   87 | 7   <- teeno daur plus
+  FD            -15.6  -21.1  -28.8 | 26.7 |   99 | 21
+  GB             +4.2   +5.9   +6.7 | 32.9 |   99 | 13   <- teeno daur plus
+  GL             +2.0   -1.3  -11.0 | 32.2 |  106 | 12
+  DS             -4.3   -4.0   -5.7 | 30.2 |  111 | 12

@@ -1,0 +1,384 @@
+NAKSHA DIARY - November 2026 (har din: kaunsa naksha, kitni jodi, pass/fail). Sirf kagaz ka puzzle.
+
+2026-11-01  result FD 77 GB 63 GL 82 DS 64 | naksha 17 | pass 0
+   fail  Naksha-Chakor-74       18 line | GL: 26/62
+   fail  Naksha-Baaz-40         15 line | GL: 26/62
+   fail  Naksha-Bakri-64        10 line | GL: 26/62
+   fail  Naksha-Ghariyal-68     18 line | GL: 23/32
+   fail  Naksha-Koyal-16        18 line | FB: 09/90
+   fail  Naksha-Nadi-21         12 line | FB: 16/61
+   fail  Naksha-Pahad-87        15 line | GB: 69/96
+   fail  Naksha-Bakri-43        10 line | FB: 17/71
+   fail  Naksha-Chakor-17       15 line | GB: 12/21
+   fail  Naksha-Bhalu-60        12 line | FB: 12/21
+   fail  Naksha-Sambhar-69      10 line | FB: 12/21
+   fail  Naksha-Ghariyal-81     10 line | GB: 09/90
+   fail  Naksha-Hiran-17        15 line | FB: 09/90
+   fail  Naksha-Garud-52        10 line | FB: 09/90
+   fail  Naksha-Machhli-33      12 line | FB: 09/90
+   fail  Naksha-Gainda-97       12 line | GB: 12/21
+   fail  Naksha-Titli-57        18 line | GL: 47/74
+
+2026-11-02  result FD 20 GB 79 GL 78 DS 99 | naksha 12 | pass 0
+   fail  Naksha-Baaz-80         18 line | GL: 12/21
+   fail  Naksha-Cheel-55        18 line | GL: 16/61
+   fail  Naksha-Hans-18         15 line | FB: 27/72 ; FB: 69/96
+   fail  Naksha-Chakor-98       15 line | GL: 09/90
+   fail  Naksha-Uloo-65         10 line | FB: 25/52
+   fail  Naksha-Jharna-87       12 line | FB: 09/90
+   fail  Naksha-Nilgai-40       12 line | GB: 47/74
+   fail  Naksha-Mor-10          12 line | GL: 26/62
+   fail  Naksha-Titli-85        15 line | FB: 09/90
+   fail  Naksha-Kabutar-95      18 line | FB: 27/72 ; FB: 69/96
+   fail  Naksha-Suraj-72        18 line | FB: 09/90
+   fail  Naksha-Hiran-40        18 line | GB: 12/21
+
+2026-11-03  result FD 51 GB 15 GL 74 DS 62 | naksha 13 | pass 0
+   fail  Naksha-Kabutar-35      10 line | DS: 77
+   fail  Naksha-Hawa-93         18 line | GL: 34/43
+   fail  Naksha-Bagula-75       12 line | GL: 09/90
+   fail  Naksha-Kabutar-28      12 line | DS: 09/90 ; DS: 77
+   fail  Naksha-Panda-63        18 line | GL: 12/21
+   fail  Naksha-Uloo-48         15 line | GB: 27/72
+   fail  Naksha-Sher-78         15 line | DS: 09/90 ; DS: 77
+   fail  Naksha-Mor-79          18 line | DS: 09/90 ; DS: 77
+   fail  Naksha-Chanda-11       12 line | FB: 99
+   fail  Naksha-Bijli-51        15 line | GL: 16/61
+   fail  Naksha-Chita-64        18 line | FB: 69/96
+   fail  Naksha-Kachua-12       18 line | FB: 12/21
+   fail  Naksha-Koyal-72        18 line | GL: 16/61
+
+2026-11-04  result FD 91 GB 41 GL 02 DS 86 | naksha 13 | pass 0
+   fail  Naksha-Hans-74         18 line | FB: 15/51
+   fail  Naksha-Ghoda-19        15 line | GL: 15/51
+   fail  Naksha-Badal-35        18 line | FB: 09/90
+   fail  Naksha-Sher-33         18 line | GL: 77
+   fail  Naksha-Sarus-84        15 line | FB: 09/90
+   fail  Naksha-Baaz-35         15 line | FB: 23/32
+   fail  Naksha-Garud-53        10 line | FB: 09/90
+   fail  Naksha-Titli-12        10 line | GB: 78/87 ; GL: 78/87
+   fail  Naksha-Chita-43        10 line | GL: 15/51
+   fail  Naksha-Hawa-21         10 line | GL: 77 ; DS: 15/51
+   fail  Naksha-Uloo-39         12 line | GB: 78/87 ; GL: 78/87
+   fail  Naksha-Garud-84        12 line | GB: 78/87
+   fail  Naksha-Tota-36         15 line | DS: 47/74
+
+2026-11-05  result FD 40 GB 07 GL 81 DS 38 | naksha 11 | pass 0
+   fail  Naksha-Tota-35         18 line | FB: 77
+   fail  Naksha-Sarus-32        12 line | GB: 78/87
+   fail  Naksha-Tara-85         15 line | FB: 12/21
+   fail  Naksha-Sarus-86        18 line | GL: 69/96 ; GL: 78/87
+   fail  Naksha-Titli-48        18 line | FB: 15/51
+   fail  Naksha-Bhalu-61        15 line | GL: 78/87
+   fail  Naksha-Sher-38         12 line | GB: 26/62
+   fail  Naksha-Nilgai-45       12 line | FB: 12/21
+   fail  Naksha-Mor-96          10 line | GL: 47/74
+   fail  Naksha-Kabutar-64      12 line | GL: 26/62
+   fail  Naksha-Chita-94        12 line | DS: 25/52
+
+2026-11-06  result FD 75 GB 55 GL 62 DS 46 | naksha 10 | pass 0
+   fail  Naksha-Baaz-73         12 line | FB: 34/43
+   fail  Naksha-Cheel-75        10 line | DS: 04/40
+   fail  Naksha-Bulbul-60       12 line | DS: 04/40
+   fail  Naksha-Machhli-40      15 line | DS: 04/40
+   fail  Naksha-Kabutar-66      15 line | FB: 17/71
+   fail  Naksha-Hathi-68        12 line | DS: 78/87
+   fail  Naksha-Chakor-30       18 line | FB: 12/21 ; FB: 34/43
+   fail  Naksha-Machhli-53      12 line | FB: 17/71
+   fail  Naksha-Bakri-73        18 line | DS: 27/72
+   fail  Naksha-Bulbul-58       10 line | FB: 17/71
+
+2026-11-07  result FD 79 GB 24 GL 57 DS 74 | naksha 10 | pass 0
+   fail  Naksha-Chita-48        10 line | GB: 04/40
+   fail  Naksha-Tara-91         12 line | GB: 04/40
+   fail  Naksha-Chanda-25       10 line | FB: 78/87
+   fail  Naksha-Lomdi-86        15 line | GB: 04/40
+   fail  Naksha-Hiran-58        15 line | FB: 34/43
+   fail  Naksha-Hans-21         15 line | FB: 78/87
+   fail  Naksha-Pahad-64        12 line | FB: 78/87
+   fail  Naksha-Titli-12        15 line | DS: 26/62
+   fail  Naksha-Sarus-92        18 line | FB: 34/43
+   fail  Naksha-Sarus-76        18 line | GL: 02/20
+
+2026-11-08  result FD 94 GB 77 GL 69 DS 24 | naksha 14 | pass 0
+   fail  Naksha-Jharna-99       10 line | GL: 78/87
+   fail  Naksha-Cheel-71        15 line | FB: 12/21 ; FB: 99
+   fail  Naksha-Cheel-90        18 line | FB: 26/62
+   fail  Naksha-Mor-33          12 line | FB: 26/62
+   fail  Naksha-Tota-19         10 line | DS: 57/75
+   fail  Naksha-Bagula-56       12 line | DS: 26/62
+   fail  Naksha-Bulbul-94       15 line | DS: 26/62
+   fail  Naksha-Cheel-41        18 line | DS: 26/62
+   fail  Naksha-Hathi-85        15 line | FB: 26/62
+   fail  Naksha-Kabutar-75      10 line | DS: 26/62
+   fail  Naksha-Chanda-65       10 line | FB: 99
+   fail  Naksha-Hawa-92         12 line | DS: 26/62
+   fail  Naksha-Pahad-23        12 line | GB: 78/87
+   fail  Naksha-Hawa-97         15 line | DS: 26/62
+
+2026-11-09  result FD 65 GB 18 GL 01 DS 16 | naksha 7 | pass 0
+   fail  Naksha-Suraj-49        10 line | DS: 24/42
+   fail  Naksha-Chita-82        10 line | FB: 77
+   fail  Naksha-Chakor-34       12 line | FB: 26/62
+   fail  Naksha-Lomdi-87        15 line | FB: 77
+   fail  Naksha-Titli-65        15 line | DS: 34/43 ; DS: 24/42
+   fail  Naksha-Sambhar-83      10 line | GB: 15/51
+   fail  Naksha-Baaz-55         18 line | DS: 78/87
+
+2026-11-10  result FD 20 GB 05 GL 29 DS 51 | naksha 14 | pass 0
+   fail  Naksha-Ghoda-52        12 line | FB: 57/75
+   fail  Naksha-Uloo-34         15 line | DS: 79/97
+   fail  Naksha-Morni-51        18 line | DS: 79/97
+   fail  Naksha-Bijli-91        15 line | GL: 25/52 ; DS: 09/90
+   fail  Naksha-Baaz-96         12 line | FB: 01/10 ; GL: 24/42
+   fail  Naksha-Bulbul-97       18 line | DS: 55
+   fail  Naksha-Hawa-55         18 line | DS: 18/81
+   fail  Naksha-Bulbul-30       12 line | DS: 78/87
+   fail  Naksha-Baaz-11         15 line | FB: 01/10 ; GL: 24/42
+   fail  Naksha-Hiran-37        10 line | DS: 79/97
+   fail  Naksha-Lomdi-13        12 line | GL: 15/51
+   fail  Naksha-Sambhar-80      12 line | DS: 79/97
+   fail  Naksha-Hans-10         15 line | GB: 34/43
+   fail  Naksha-Mor-62          18 line | DS: 77
+
+2026-11-11  result FD 89 GB 93 GL 37 DS 54 | naksha 13 | pass 0
+   fail  Naksha-Garud-41        12 line | FB: 69/96 ; GL: 15/51 ; DS: 15/51
+   fail  Naksha-Badal-77        12 line | DS: 79/97
+   fail  Naksha-Jharna-14       15 line | DS: 79/97
+   fail  Naksha-Hiran-36        18 line | DS: 79/97
+   fail  Naksha-Lomdi-71        18 line | GB: 02/20
+   fail  Naksha-Mor-47          18 line | GL: 09/90 ; GL: 15/51
+   fail  Naksha-Sambhar-83      12 line | DS: 26/62
+   fail  Naksha-Gainda-53       12 line | DS: 79/97
+   fail  Naksha-Badal-72        15 line | DS: 79/97
+   fail  Naksha-Gainda-56       10 line | DS: 26/62
+   fail  Naksha-Sambhar-78      10 line | GL: 26/62
+   fail  Naksha-Sambhar-97      12 line | DS: 18/81
+   fail  Naksha-Sambhar-22      15 line | DS: 18/81
+
+2026-11-12  result FD 52 GB 16 GL 15 DS 10 | naksha 3 | pass 0
+   fail  Naksha-Chakor-91       18 line | FB: 77
+   fail  Naksha-Bhalu-30        18 line | GL: 26/62
+   fail  Naksha-Chanda-11       12 line | FB: 79/97
+
+2026-11-13  result FD 98 GB 94 GL 26 DS 93 | naksha 12 | pass 1
+   PASS  Naksha-Baaz-12         18 line | GL: 26/62  -> GL 26
+   fail  Naksha-Sambhar-16      15 line | DS: 02/20
+   fail  Naksha-Chakor-38       18 line | DS: 02/20
+   fail  Naksha-Badal-11        10 line | DS: 26/62
+   fail  Naksha-Bagula-32       12 line | DS: 26/62
+   fail  Naksha-Chakor-24       18 line | FB: 47/74
+   fail  Naksha-Tota-45         12 line | FB: 47/74
+   fail  Naksha-Sambhar-95      12 line | DS: 02/20
+   fail  Naksha-Garud-76        10 line | GL: 24/42
+   fail  Naksha-Tara-63         12 line | GL: 24/42
+   fail  Naksha-Titli-22        15 line | GL: 24/42
+   fail  Naksha-Koyal-63        18 line | GB: 15/51
+
+2026-11-14  result FD 92 GB 54 GL 97 DS 85 | naksha 17 | pass 0
+   fail  Naksha-Titli-90        12 line | GB: 15/51 ; DS: 24/42
+   fail  Naksha-Ghariyal-40     15 line | GB: 15/51 ; DS: 24/42
+   fail  Naksha-Tara-78         12 line | FB: 49/94 ; DS: 89/98
+   fail  Naksha-Hans-39         18 line | GL: 39/93
+   fail  Naksha-Bulbul-72       18 line | DS: 15/51
+   fail  Naksha-Bakri-41        18 line | FB: 26/62
+   fail  Naksha-Panda-37        10 line | GL: 49/94
+   fail  Naksha-Kachua-33       10 line | FB: 49/94 ; DS: 89/98
+   fail  Naksha-Chita-73        10 line | DS: 89/98
+   fail  Naksha-Jharna-27       15 line | GL: 25/52 ; FB: 49/94 ; DS: 89/98
+   fail  Naksha-Chakor-92       15 line | DS: 25/52
+   fail  Naksha-Tara-62         10 line | GL: 01/10
+   fail  Naksha-Sagar-66        12 line | GB: 39/93
+   fail  Naksha-Tara-50         15 line | GB: 39/93
+   fail  Naksha-Chita-16        15 line | GL: 39/93
+   fail  Naksha-Hathi-67        18 line | GL: 49/94
+   fail  Naksha-Koyal-21        18 line | GB: 39/93
+
+2026-11-15  result FD 57 GB 85 GL 81 DS 57 | naksha 16 | pass 0
+   fail  Naksha-Chakor-74       18 line | DS: 17/71 ; GL: 39/93
+   fail  Naksha-Baaz-40         15 line | GL: 39/93
+   fail  Naksha-Garud-41        12 line | FB: 15/51 ; GL: 24/42 ; DS: 24/42
+   fail  Naksha-Hans-70         15 line | FB: 15/51 ; GL: 24/42 ; DS: 24/42
+   fail  Naksha-Chanda-15       10 line | DS: 79/97
+   fail  Naksha-Hawa-12         15 line | GB: 26/62
+   fail  Naksha-Bagula-86       18 line | GB: 26/62
+   fail  Naksha-Mor-29          12 line | GL: 29/92
+   fail  Naksha-Sher-79         15 line | DS: 47/74
+   fail  Naksha-Bulbul-41       18 line | DS: 78/87
+   fail  Naksha-Bhalu-69        12 line | GB: 26/62
+   fail  Naksha-Pahad-50        12 line | GB: 26/62
+   fail  Naksha-Panda-16        12 line | DS: 15/51
+   fail  Naksha-Panda-82        15 line | FB: 15/51
+   fail  Naksha-Titli-70        18 line | GL: 26/62
+   fail  Naksha-Hathi-43        18 line | FB: 15/51
+
+2026-11-16  result FD 36 GB 25 GL 51 DS 23 | naksha 10 | pass 0
+   fail  Naksha-Cheel-75        10 line | DS: 57/75 ; GB: 45/54
+   fail  Naksha-Bulbul-60       12 line | DS: 57/75 ; GB: 45/54
+   fail  Naksha-Tara-51         12 line | GB: 89/98
+   fail  Naksha-Badal-17        10 line | GB: 57/75
+   fail  Naksha-Chita-95        15 line | GB: 45/54
+   fail  Naksha-Panda-19        10 line | GL: 49/94
+   fail  Naksha-Bakri-48        12 line | GB: 57/75
+   fail  Naksha-Badal-35        18 line | DS: 01/10
+   fail  Naksha-Sher-53         12 line | GL: 29/92
+   fail  Naksha-Chakor-38       15 line | DS: 15/51
+
+2026-11-17  result FD 17 GB 33 GL 45 DS 80 | naksha 19 | pass 0
+   fail  Naksha-Chita-48        10 line | GB: 57/75
+   fail  Naksha-Tara-91         12 line | GB: 57/75
+   fail  Naksha-Pahad-82        18 line | DS: 36/63
+   fail  Naksha-Tota-80         12 line | GL: 57/75 ; GL: 58/85
+   fail  Naksha-Nadi-58         18 line | GL: 57/75 ; GL: 58/85
+   fail  Naksha-Chita-47        15 line | FB: 57/75 ; DS: 57/75
+   fail  Naksha-Sher-13         10 line | FB: 57/75
+   fail  Naksha-Nadi-29         10 line | GL: 58/85
+   fail  Naksha-Cheel-78        12 line | GL: 58/85
+   fail  Naksha-Lomdi-15        12 line | DS: 57/75
+   fail  Naksha-Ghoda-24        10 line | DS: 57/75
+   fail  Naksha-Sher-11         10 line | GL: 29/92
+   fail  Naksha-Jharna-61       10 line | GB: 01/10 ; DS: 01/10
+   fail  Naksha-Nadi-70         12 line | GL: 29/92
+   fail  Naksha-Tara-71         12 line | FB: 26/62
+   fail  Naksha-Sarus-68        12 line | FB: 18/81
+   fail  Naksha-Hathi-87        15 line | GL: 29/92
+   fail  Naksha-Nilgai-43       15 line | GL: 57/75 ; GL: 58/85
+   fail  Naksha-Bakri-31        18 line | GL: 29/92
+
+2026-11-18  result FD 44 GB 57 GL 05 DS 70 | naksha 7 | pass 0
+   fail  Naksha-Hiran-90        15 line | GB: 45/54 ; GL: 45/54
+   fail  Naksha-Hathi-55        18 line | GB: 45/54 ; GL: 45/54
+   fail  Naksha-Sarus-32        12 line | DS: 57/75
+   fail  Naksha-Sambhar-80      12 line | DS: 29/92
+   fail  Naksha-Tara-12         15 line | DS: 29/92
+   fail  Naksha-Bakri-50        18 line | DS: 26/62
+   fail  Naksha-Hiran-47        18 line | DS: 26/62
+
+2026-11-19  result FD 12 GB 47 GL 85 DS 47 | naksha 7 | pass 0
+   fail  Naksha-Hans-73         15 line | GL: 26/62
+   fail  Naksha-Gainda-65       18 line | GB: 18/81 ; GL: 18/81
+   fail  Naksha-Hans-80         18 line | GL: 26/62
+   fail  Naksha-Machhli-84      18 line | GB: 57/75
+   fail  Naksha-Hathi-84        12 line | FB: 24/42 ; DS: 15/51
+   fail  Naksha-Morni-45        12 line | GB: 57/75
+   fail  Naksha-Mor-98          15 line | FB: 24/42 ; DS: 15/51
+
+2026-11-20  result FD 95 GB 15 GL 47 DS 76 | naksha 9 | pass 0
+   fail  Naksha-Chita-71        12 line | DS: 39/93
+   fail  Naksha-Hathi-84        18 line | GL: 26/62 ; GL: 58/85
+   fail  Naksha-Chita-27        15 line | FB: 45/54
+   fail  Naksha-Hawa-97         18 line | FB: 45/54
+   fail  Naksha-Morni-90        18 line | GL: 89/98
+   fail  Naksha-Titli-65        15 line | DS: 57/75 ; DS: 47/74
+   fail  Naksha-Bhalu-56        10 line | DS: 58/85
+   fail  Naksha-Ghoda-34        12 line | FB: 25/52
+   fail  Naksha-Titli-31        15 line | GL: 89/98
+
+2026-11-21  result FD 90 GB 94 GL 41 DS 67 | naksha 9 | pass 0
+   fail  Naksha-Koyal-57        15 line | GB: 57/75
+   fail  Naksha-Mor-24          15 line | GB: 58/85
+   fail  Naksha-Badal-75        18 line | GB: 58/85
+   fail  Naksha-Kabutar-49      18 line | GL: 49/94
+   fail  Naksha-Chanda-61       10 line | DS: 39/93
+   fail  Naksha-Tara-69         12 line | GB: 16/61
+   fail  Naksha-Bakri-23        15 line | GB: 47/74
+   fail  Naksha-Tara-60         15 line | DS: 39/93
+   fail  Naksha-Jharna-12       18 line | FB: 07/70
+
+2026-11-22  result FD 13 GB 37 GL 55 DS 59 | naksha 14 | pass 0
+   fail  Naksha-Kabutar-60      10 line | FB: 67/76
+   fail  Naksha-Nilgai-88       15 line | GL: 18/81 ; FB: 67/76
+   fail  Naksha-Tara-32         12 line | DS: 05/50
+   fail  Naksha-Jharna-37       12 line | GL: 29/92
+   fail  Naksha-Lomdi-74        15 line | GB: 49/94
+   fail  Naksha-Jharna-28       15 line | GL: 15/51
+   fail  Naksha-Kachua-86       15 line | FB: 58/85
+   fail  Naksha-Nilgai-21       10 line | DS: 47/74
+   fail  Naksha-Gainda-11       10 line | GL: 15/51
+   fail  Naksha-Hathi-44        12 line | FB: 58/85
+   fail  Naksha-Bagula-89       12 line | GB: 29/92
+   fail  Naksha-Hans-14         18 line | GB: 29/92
+   fail  Naksha-Kachua-72       18 line | GB: 49/94
+   fail  Naksha-Garud-75        18 line | DS: 58/85
+
+2026-11-23  result FD 81 GB 73 GL 52 DS 44 | naksha 10 | pass 0
+   fail  Naksha-Jharna-38       15 line | GL: 49/94 ; GB: 45/54
+   fail  Naksha-Bagula-75       12 line | GL: 37/73 ; GL: 49/94
+   fail  Naksha-Jharna-80       18 line | GL: 37/73 ; GL: 49/94
+   fail  Naksha-Machhli-12      18 line | GL: 57/75
+   fail  Naksha-Hans-31         10 line | GL: 57/75
+   fail  Naksha-Kabutar-49      15 line | GL: 37/73 ; GL: 49/94
+   fail  Naksha-Baaz-41         18 line | FB: 05/50 ; GB: 05/50
+   fail  Naksha-Tara-69         12 line | GB: 45/54
+   fail  Naksha-Chita-37        12 line | GB: 45/54
+   fail  Naksha-Bhalu-62        15 line | GB: 45/54
+
+2026-11-24  result FD 53 GB 93 GL 90 DS 15 | naksha 11 | pass 2
+   PASS  Naksha-Hans-97         10 line | DS: 15/51  -> DS 15
+   PASS  Naksha-Mor-36          12 line | DS: 15/51  -> DS 15
+   fail  Naksha-Tota-20         10 line | DS: 37/73
+   fail  Naksha-Hathi-49        12 line | DS: 37/73
+   fail  Naksha-Nadi-25         15 line | DS: 37/73
+   fail  Naksha-Panda-62        18 line | DS: 45/54
+   fail  Naksha-Machhli-53      12 line | FB: 57/75
+   fail  Naksha-Morni-11        18 line | DS: 67/76
+   fail  Naksha-Bulbul-58       10 line | FB: 57/75
+   fail  Naksha-Ghariyal-82     12 line | DS: 67/76
+   fail  Naksha-Gainda-76       15 line | DS: 67/76
+
+2026-11-25  result FD 22 GB 61 GL 79 DS 80 | naksha 13 | pass 0
+   fail  Naksha-Lomdi-93        12 line | DS: 37/73
+   fail  Naksha-Hiran-61        18 line | FB: 01/10
+   fail  Naksha-Bakri-94        15 line | GL: 15/51
+   fail  Naksha-Kabutar-50      10 line | FB: 09/90 ; GB: 09/90
+   fail  Naksha-Chanda-79       12 line | FB: 09/90 ; GB: 09/90
+   fail  Naksha-Bagula-10       18 line | FB: 09/90 ; GB: 09/90
+   fail  Naksha-Ghariyal-58     10 line | DS: 37/73
+   fail  Naksha-Sagar-98        15 line | DS: 37/73
+   fail  Naksha-Gainda-95       10 line | GL: 15/51
+   fail  Naksha-Sagar-16        12 line | GL: 15/51
+   fail  Naksha-Suraj-16        18 line | GB: 15/51
+   fail  Naksha-Bulbul-64       18 line | GL: 15/51
+   fail  Naksha-Titli-24        18 line | DS: 37/73
+
+2026-11-26  result FD 56 GB 24 GL 52 DS 66 | naksha 10 | pass 0
+   fail  Naksha-Badal-83        18 line | GL: 58/85
+   fail  Naksha-Mor-91          15 line | GL: 58/85
+   fail  Naksha-Sher-68         15 line | FB: 79/97
+   fail  Naksha-Chanda-92       15 line | GL: 59/95
+   fail  Naksha-Nadi-27         18 line | GL: 59/95
+   fail  Naksha-Machhli-67      15 line | DS: 37/73
+   fail  Naksha-Morni-26        18 line | DS: 37/73
+   fail  Naksha-Hathi-83        10 line | GB: 09/90
+   fail  Naksha-Gainda-14       12 line | GB: 09/90
+   fail  Naksha-Tota-34         12 line | DS: 44
+
+2026-11-27  result FD 98 GB 19 GL 79 DS 54 | naksha 14 | pass 0
+   fail  Naksha-Bagula-45       10 line | DS: 67/76
+   fail  Naksha-Hathi-77        12 line | DS: 18/81
+   fail  Naksha-Mor-38          12 line | DS: 57/75
+   fail  Naksha-Bulbul-64       10 line | GL: 47/74
+   fail  Naksha-Kabutar-10      12 line | GL: 37/73
+   fail  Naksha-Garud-32        15 line | DS: 15/51
+   fail  Naksha-Mor-62          12 line | DS: 25/52
+   fail  Naksha-Badal-16        15 line | DS: 15/51 ; GB: 25/52
+   fail  Naksha-Nilgai-20       15 line | DS: 15/51
+   fail  Naksha-Kabutar-36      15 line | DS: 25/52
+   fail  Naksha-Bijli-82        18 line | GL: 01/10
+   fail  Naksha-Ghariyal-20     18 line | DS: 15/51 ; GB: 25/52
+   fail  Naksha-Ghoda-14        18 line | DS: 25/52
+   fail  Naksha-Kachua-75       18 line | DS: 18/81
+
+2026-11-28  result FD 60 GB 84 GL 87 DS 47 | naksha 12 | pass 0
+   fail  Naksha-Garud-98        15 line | GL: 57/75
+   fail  Naksha-Tara-10         18 line | GB: 37/73
+   fail  Naksha-Bijli-47        15 line | FB: 58/85 ; FB: 59/95
+   fail  Naksha-Bakri-34        12 line | DS: 25/52
+   fail  Naksha-Cheel-76        15 line | FB: 67/76
+   fail  Naksha-Koyal-98        10 line | GL: 44
+   fail  Naksha-Ghariyal-78     10 line | FB: 59/95
+   fail  Naksha-Titli-21        10 line | FB: 47/74
+   fail  Naksha-Bijli-69        12 line | GL: 44
+   fail  Naksha-Chanda-76       15 line | GL: 44
+   fail  Naksha-Badal-86        15 line | FB: 49/94
+   fail  Naksha-Uloo-76         18 line | GL: 44
