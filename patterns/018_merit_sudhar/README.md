@@ -2,17 +2,31 @@
 
 Sab kagaz ka puzzle. App ki 30 jodi ka tarika abhi badla nahi. 30 Nov subah 1 Dec ki pehli tokri lock hogi; tarika badalna ho to usse pehle (aaj raat) tay karna hai.
 
+➜ **Sujhav:** Tokri ka tarika Dec-Jan me na badlo; naye vichar alag kagaz pocket me chalao, taaki muqabla saaf rahe.
+
+> User (29 Nov): har baat ke neeche "➜ Sujhav" likho, aage bhi aise hi.
+
 ## KAAM KI BAATEIN (chahe 1% ki ho) - user: "highlight karke likhna"
 1. **Haal wali 30 jodi** (sabse naye number): ek-ek hit **33.2%** banaam random 30; 12/12 saal 30 se upar. Paisa kinara patla (+2.6%), 2020-2023 minus.
+   ➜ **Sujhav:** Alag pocket me chalao (bana diya); faisla 12 mahine par. Paise ka kinara patla hai, isliye abhi sirf parakh.
 2. **Murda number murda nahi:** pichle 3 din wali jodi (palat samet) random se **1.15 guna** aati hai (1 saal me 1.09). Inhe tokri se NIKALNA nahi.
+   ➜ **Sujhav:** Murda ka apna kagaz pocket bhi banana layak hai (13 saal me sabse mazboot aankda). Aapne abhi sirf haal wali kaha, isliye nahi banaya.
 3. **Dana-farak 1.13** (mazboot) banaam **Dana-gap 0.81** (kamzor) - dono ko barabar vote dena shayad theek nahi.
+   ➜ **Sujhav:** Agla sudhar yahi parakho: Dana-gap ka vote ghata ke / hata ke. Jaldi na jodo; pehle alag test, aur 30 jodi me Jan ke baad.
 4. **Baar ki jodi** random se kam (0.87; haal me 0.83, lambi fail 13) - Baar ke +2 point par dobara sochna.
+   ➜ **Sujhav:** Baar ke +2 point hata ke alag test karo. Dec-Jan ke dauran asli tarike me na badlo.
 5. **Jodi-Copy 1.19** aur **Steps 007 1.23** - thoda upar, par abhi saabit nahi (kam data).
+   ➜ **Sujhav:** Inhe bas nazar me rakho; data badhne tak wazan na badhao.
 6. **Merit ka wazan badalne se** (4 tareeke) koi saaf fayda nahi; **Rashi 2b hatane se** hit gira (30.8 -> 28.7).
+   ➜ **Sujhav:** Ab wazan ghumane me aur samay mat lagao; naya signal (haal/murda jaisa) khojna zyada kaam ka.
 7. **Haal ke 6 mahine kamzor** hone par bhi agla mahina saamaan raha - jaldi band/badlav nahi.
+   ➜ **Sujhav:** Do-chaar hafte kharab dekh ke tarika mat badlo; 6-12 mahine ka aankda dekho.
 8. **GB+GL / GB+GL+DS:** ek fail din ka nuksan kam (-750 / -1350), par lagatar fail zyada. ROI ka farak pakka nahi.
+   ➜ **Sujhav:** Pehle kagaz par parakho. Kam game ka matlab chhota nuksan par zyada lagatar fail - dono saath dekho.
 9. **Lagatar fail ke baad "ab to aayega"** - saabit nahi (1.03, +/-0.07).
+   ➜ **Sujhav:** Is niyam ko chhod do; fail ke baad stake badhana bhi mat.
 10. **Mile bug:** Dana chhuti wala box (theek), 90 guna (ab 95). Jaanchne baaki: hu-ba-hu dohre item ke extra vote.
+   ➜ **Sujhav:** Dohre item wale vote ki alag jaanch karo (agla bug-jaanch ka kaam), Dec-Jan ke baad badlav.
 
 > User (29 Nov): in highlight baaton par push baad me, sudhar karwake; tab tak ye yahan waisi hi rahen (inpar abhi code nahi).
 
@@ -28,34 +42,46 @@ Live (push) sirf user ke "push karo" par. **Samay seema: 29 Nov ka DS aane se pe
 
 ## User ne aaj kya kaha (kram se)
 1. 30 jodi roz pass ho rahi hai; backtest aur din-ba-din alag hote hai; apne 7 saal ki R&D par bharosa.
+   ➜ **Sujhav:** Roz ke pass ko random ke pass (30 jodi = 76%) se hi naapo; sirf 'pass hui' se faisla mat lo.
 2. Fail dino me number pattern me hota hai par merit me 30 ke andar nahi aata - merit ka wazan theek nahi.
+   ➜ **Sujhav:** 'Pattern me tha' se kaam nahi chalta jab pattern 95/100 jodi dete ho; pehle kam jodi dene wale signal par dhyan do.
 3. "Murda jodi" = kal / pichle 3 din me aayi jodi (seedhi ya palat, kisi bhi location).
+   ➜ **Sujhav:** Aapki ye paribhasha kaam ki nikli (C dekho); isi par aage ka kaam banao.
 4. Rashi wale pattern (Naksha-Rashi 2b) mazboot nahi lagte; unke faltu number bahar karne par vichar.
+   ➜ **Sujhav:** Rashi 2b abhi mat hatao (hatane se hit gira); uska alag record dekhte raho.
 5. Tokri 24 / 30 / 40 bhi parakho; paisa-budget baad me.
+   ➜ **Sujhav:** 30 hi rakho; 24/40 se fayda nahi dikha. Budget ki baat saabit hone ke baad.
 6. Payout 95 guna hi milta hai (90 nahi): sab jagah 95.
+   ➜ **Sujhav:** Sahi niyam ek jagah (paper.PAYOUT) rakha hai; aage kahin naya hisaab ho to wahi se lo.
 7. Aaj aakhri din; har cheez README me note; aakhir me tay karenge kya push ho.
+   ➜ **Sujhav:** Yahi note har badlav ke saath bharte rahenge.
 
 ## Jaanch aur natije
 ### A. Nov 1-28: app jaisi 30 jodi banaam Random 30 (har din sirf pehle ka data)
 - 30 jodi: pass 22/28 din, ek-ek 32/112 = 28.6%. Random 30 (pocket wali): 21/28. 20,000 random ka ausat 21.3; 48% ne itne ya zyada din kiye.
 - Lock tokri se milan (24-28): 25, 28, 26, 30, 30 / 30 same; paancho din ka hit wahi.
+  ➜ **Sujhav:** Chhota daur saboot nahi; Random 30 pocket saath chalta rahe.
 
 ### B. Merit ke kinare par barabari (Nov)
 - 17/28 din 30ve number par barabar score; ausat 1.4 jodi bahar (chhota number pehle). Aisi bahar rahi jodi result me 0 baar.
 - Asli result score list me: upar 30 me 32/112 (barabar hissa 34): score se farak nahi dikha.
+  ➜ **Sujhav:** Barabari todne ka niyam (chhota number pehle) badalne layak nahi saabit; abhi chhod do.
 
 ### C. Murda jodi
 - 13 saal: pichle 3 din me aayi (palat samet) jodi random se 1.147 guna zyada aayi (kal wali 1.188); baaki 0.963. 1 saal 1.093; Sep-Nov 1.141. Yaani inhe nikalna ulta ho sakta hai.
 - 30 jodi se murda hata ke (Sep-Nov, 87 din): app 65, kal-wali hata ke 67, 3-din hata ke 62 pass; random ~66.
+  ➜ **Sujhav:** Murda ko tokri se mat nikalo.
 
 ### D. Fail din
 - Sep-Nov ke 22 fail din ke 88 result: 78 kisi pattern me the, par patterns roz ausat 95/100 jodi dete hai. Rank: 31-40 me 12, 41-50 me 16, 51-70 me 21, 71+ me 29, kisi me nahi 10.
+  ➜ **Sujhav:** Merit ki jagah pehle har pattern ki jodi-ginti ghatane par socho (jo sab kuch de, wo kuch nahi batata).
 
 ### E. Sonnet agent (sirf padh ke jaanch)
 - Lookahead nahi mila. Ranking ka ~80% vote akele Naksha-Rashi 2b se.
 - 30/31 par barabari 64% din. Dost ki "month" list mahine ki shuruat me lagbhag khali.
-- Dana-Farak: mahine ki chhuti par khatam hone wale box agle din bhi vote dete hai. **Maine verify kiya: 1 Dec ki tokri me aise 6 box.** (Theek nahi kiya; faisla baaki.)
+- Dana-Farak: mahine ki chhuti par khatam hone wale box agle din bhi vote dete hai. **Maine verify kiya: 1 Dec ki tokri me aise 6 box.** (Baad me theek kiya - HANDOFF 88.)
 - Test-niyam: mukhya paimana pehle se tay ho; Sep-Nov bhi "dekha hua" hai (niyam 22-26 Nov me bane).
+  ➜ **Sujhav:** Aage koi bhi naya niyam: paimana pehle likho, fir natija dekho, fir aage ke dino par parakho.
 
 ### F. 2 saal ka merit test (Dec 2024 - 28 Nov 2026, ~705 din)
 Pehle se tay: A app, B har pattern type barabar awaaz, C vote = 1/jodi-ginti, D rashi 2b bahar, G rashi+family bahar, E haal ki 30 (seedhi tulna), R random; tokri 24/30/40; mukhya paimana = 30 jodi ek-ek hit, Dec24-Aug26 me.
@@ -75,6 +101,7 @@ Pehle se tay: A app, B har pattern type barabar awaaz, C vote = 1/jodi-ginti, D 
 - Sirf E random se saaf upar (Tune me); A se +2.4 +/- 2.2 point. Check me disha wahi par pakki nahi. Paisa ROI Tune +2.6%, Check +3.3% (bahut chhota, jhool sakta hai). E ka vichar murda wali jaanch se mila hai jo isi data par thi, isliye aage ke dino par saabit karna zaroori.
 - Tokri 24/30/40: A me kisi size par fayda nahi; 40 me pass din zyada par paisa minus.
 - Akela pattern (guna, 1.00 = random): Naksha 1.04, 2b 1.02 (86 jodi/din), Family 1.06, Jodi-Copy 1.25 (+/-0.28, kam jodi), Dana 0.99, 007 1.08, Dost 0.99, Baar 0.87 (+/-0.11, random se neeche).
+  ➜ **Sujhav:** Merit abhi waisi hi rakho; Baar aur Dana-gap par alag test agla kadam.
 
 Lagatar PASS (user: har cheez me pass aur fail dono ki ladi likhni hai):
 | Tokri | Pass din | Ausat ladi | 7+ din wali ladi | Sabse lambi |
@@ -84,9 +111,12 @@ Lagatar PASS (user: har cheez me pass aur fail dono ki ladi likhni hai):
 | Random 30 | 535 | 4.1 | 23 | 17 |
 | Sirf kismat | - | 4.2 | 25 | ~20 |
 
+➜ **Sujhav:** Pass aur fail dono ki ladi har report me rakho (hafta jaanch me hai).
+
 ### G. Har pattern ki parakh ka paimana (track.py me natija dekhne se pehle likha)
 - Guna = asli pass / random umeed (utni hi jodi). MAZBOOT: Dec24-Aug26 me guna-2SE > 1 aur Sep-Nov26 me > 1. KAMZOR: guna+2SE < 1. Baaki random jaisa.
 - Sudhar: README me ye hissa pehle likhne wala command beech me ruk gaya tha; paimana tab sirf track.py me tha (natija se pehle), README me baad me joda.
+  ➜ **Sujhav:** Paimana hamesha README me pehle save karke, check karke, tab test chalao.
 
 ### H. Lagatar fail aur pass (705 din, 30 jodi)
 | Tokri | Fail din | Akela | Lagatar 2 | 3 | 4+ | Lamba fail |
@@ -96,10 +126,13 @@ Lagatar PASS (user: har cheez me pass aur fail dono ki ladi likhni hai):
 | Random 30 | 170 | 104 | 20 | 5 | 2 | 6 |
 Ek poora fail din -2100; ek jeet +275 se +675.
 
+➜ **Sujhav:** Ek jeet se ek fail din cover nahi hota; stake barabar rakho aur kagaz par hi.
+
 ### I. User ka niyam: lagatar 2+ din fail wali cheez ki jodi ko 30 me jagah (research/merit_sudhar/due.py)
 - 2+ fail ke baad pass (2b, Dost chhod ke): 1.032 guna random umeed ke (+/-0.070; 501 banaam 486) = koi pakka asar nahi. Naksha me ulta jhukav: 0 fail 1.13, 3+ fail 0.89.
 - H2 (due jodi pakki andar): Dec24-Aug26 31.5% (app 30.8), fail din 130 (143); Sep-Nov26 26.4% (app 28.4), fail din 24 (22). Bachaye 64 din, bigaade 53: farak kismat ki had me. H1 (+5 point): koi fayda nahi.
 - Faisla: niyam saabit nahi hua; merit me nahi jodna.
+  ➜ **Sujhav:** Niyam mat jodo.
 
 ### J. Har pattern ki tracking (705 din; poora: research/merit_sudhar/track_out.txt)
 Guna (usi game me, Dec24-Aug26) | pass% (koi bhi jodi, kisi game) | lambi pass / lambi fail:
@@ -107,16 +140,19 @@ Naksha 0.92 (+/-0.16) 41% 7/10 | 2b 1.02 (+/-0.02) 100% 705/0 | Family 1.02 43% 
 - Chhote group: MAZBOOT = Dana-farak 1.13 (+/-0.11), 2b 12 line 1.05 (+/-0.05), 2b app-theek 1.27 (+/-0.24). KAMZOR = Dana-gap 0.81 (+/-0.14), Naksha step-3 0.66. ~30 group me 1-2 kismat se aise dikhte hai; sabse dekhne layak Dana farak banaam gap.
 - Naksha ke saare vote wale item app khud "kamzor" kehta hai (ek bhi theek/mazboot nahi).
 - Jaanchna baaki: hu-ba-hu dohre item (wahi game+jodi) extra vote dete hai: dana 611, steps 1227, naksha 2762, 2b 4721 (do alag milan ka same andaza bhi isme ho sakta hai - abhi bug saabit nahi). Dana chhuti wala: 87 vote (bug, verify).
+  ➜ **Sujhav:** Dana farak/gap aur dohre item - ye do agli jaanch ke layak hai.
 
 ### K. Sirf GB+GL (FD, DS chhodkar) - research/merit_sudhar/gbgl_out.txt
 - Dec24-Aug26 app: chaaron -3.1% (pass 77%, lagatar 2+ fail 22, lamba 4); GB+GL +4.3% (pass 55%, 2+ fail 67, lamba 8). Random GB+GL -6.4%. Per-game farak jhool (+/-3.7) ke andar.
 - Purane data (K se alag, L dekho) me GB+GL ka koi khaas fayda nahi: DS sabse achha game nikla (35.7%).
+  ➜ **Sujhav:** GB+GL ko abhi 'saabit' mat maano.
 
 ### L. "Haal me aayi 30 jodi" - purana data 2013 - Nov 2024 (M dekho) (4200 din; purana.py)
 - Ek-ek hit 33.20% (+/-0.71) banaam random 30; 12 me se 12 saal 30% se upar (31.3 - 35.5). FD 32.4, GB 31.2, GL 33.5, DS 35.7.
 - Paisa: chaaron +2.6%, GB+GL +2.3% (barabar-paisa 31.6%). **2020-2023 lagatar 4 saal minus (-4% se -10%).**
 - Data jaanch: dohri tarikh 0, kram sahi, poori line dohrai 0.
 - Matlab: asar random se alag dikhta hai, par paise ka kinara patla aur saalo tak ulta ho sakta hai. Aage ke dino par parakhna zaroori.
+  ➜ **Sujhav:** Haal wali ko 1 saal aage ke dino par parakho; beech me minus mahine aayenge, ghabrake band mat karo.
 
 ### M. Audit (doosra Sonnet agent, sirf padh ke)
 - Teeno mukhya natije ko palatne wala bug nahi mila; haal wali 30 me lookahead nahi; 95 guna se kuch toota nahi.
@@ -125,6 +161,7 @@ Naksha 0.92 (+/-0.16) 41% 7/10 | 2b 1.02 (+/-0.02) 100% 705/0 | Family 1.02 43% 
 - B me "ausat 1.4 jodi bahar" sab 28 din ka hai; barabari wale 17 din me ~2.3.
 - Lagatar fail ke baad "koi badhat nahi dikhi"; +10% tak ka chhupa asar is data se nakara nahi ja sakta.
 - research/merit_sudhar ke script repo se seedha nahi chalenge (raw files scratchpad me).
+  ➜ **Sujhav:** Jaanch ke script zarurat pade to repo se chalne layak banayenge; abhi jaruri nahi.
 
 ### N. Vichar jo RAKHE hai, faisla NAHI (user, 29 Nov: "abhi readme me rakho, fensa nahi")
 - Murda / haal wali 30; sirf GB+GL; GB+GL+DS (FD chhod ke); Dana farak banaam gap; 95 guna push; alag pocket.
@@ -137,11 +174,13 @@ Naksha 0.92 (+/-0.16) 41% 7/10 | 2b 1.02 (+/-0.02) 100% 705/0 | Family 1.02 43% 
   | GB,GL | +3.3% pass 55% | +8.9% | +8.4% | 10 | -750 |
   Tarike ke beech ka ROI farak chhota/jhool wala hai.
 - "Pichle 6 mahine jaisa aage bhi?" (chalta.py): pichla -> agla mahina rishta +0.06 (lagbhag nahi); pichle 6 mahine kamzor hone par bhi agla mahina 33.0% (achhe ke baad 33.2%). -> haal ke kamzor daur par jaldi band/badlna fayda nahi deta. (6 mahine wala +0.38 overlap wale daur se badha dikhta hai.)
+  ➜ **Sujhav:** Ye sab vichar rakho; ek samay me ek hi naya badlav parkho taaki pata rahe kisne asar kiya.
 
 ### O. Hafta jaanch ka tracker: scripts/hafta_jaanch.py
 - Niyam script ke upar likhe (6 mahine ka haal; 8 hafte banaam pichla saal, 2.5 SE; haal badle to ishara). 0.8 sec me chalta hai.
 - 28 Nov ki pehli jaanch: haal wali 30 = 1.05 (6 mah) / 1.07 (1 saal); murda 3 din = 1.07 / 1.09; baar = 0.83 / 0.78 (lambi fail 13). Badlav ka ishara: koi nahi. Lock wali tokriyon me data kam (1 Dec se bharega).
 - Apne aap: daily.yml har data update par report `data/hafta_report.txt` me likhta hai; padhna/faisla hafte me ek baar. Tarika badalna ho to user ki haan; 30 jodi badli to Dec-Jan parakh dobara shuru.
+  ➜ **Sujhav:** Hafte me ek din (jaise Ravivar) 'hafta jaanch' bolo; ek hi tracker kaafi hai.
 
 ### P. Ek game chhodna (3 game, stake 10/15/20; chhodo.py)
 "kamzor chhod ke" = pichle 182 din me sabse kam hit wala game aaj chhoda (aage ka data nahi).
@@ -152,6 +191,7 @@ Naksha 0.92 (+/-0.16) 41% 7/10 | 2b 1.02 (+/-0.02) 100% 705/0 | Family 1.02 43% 
 | Haal wali, 1 saal | -0.9% / 78% / 9 | +4.9% / 70% / 17 | +1.6% / 69% / 21 |
 - Ek game chhodne se ek fail din -2100 ke badle -1350; par pass din ~10 point kam aur lagatar fail lagbhag dugna.
 - App me FD sabse kamzor raha (isliye chhodne se behtar); haal wali me 13 saal me GB chhodna sabse achha (+4.9%). Kaunsa game kamzor hai, ye tareeke aur daur ke saath badalta hai. Faisla nahi.
+  ➜ **Sujhav:** FD chhodna sabse pehle kagaz par parakhne layak jod hai; abhi code na badlo.
 
 ### Q. Tracker kitni baar aur kitna peeche dekhe (tracker_kaunsa.py, 2014-2026)
 | Peeche dekha | roz badlo | har hafta | har mahina |
@@ -164,12 +204,14 @@ Naksha 0.92 (+/-0.16) 41% 7/10 | 2b 1.02 (+/-0.02) 100% 705/0 | Family 1.02 43% 
 - ⭐ Lamba peeche dekhna (6-12 mahine) zaruri; roz dekhna bekaar (zyada badlav, jhoothe alarm 0.8/saal banaam hafte me 0.16).
 - Faisla-sujhav: EK tracker, hafte me ek baar padho, 6 mahine aur 1 saal ke number par; 8 hafte wala sirf chetavni. Alarm sirf bade badlav par bajta hai.
 - ⭐ Murda (3 din, palat; ausat 20 jodi): 13 saal guna 1.147, ROI +8.0% (haal wali 1.103, +2.5%); 1 saal +3.4%; 6 mahine +0.4%; pass din 64%, lagatar fail zyada (lamba 8). Iska pocket abhi NAHI bana (user se poochna).
+  ➜ **Sujhav:** 6-12 mahine wala number dekho, roz ka nahi. Murda pocket par aapka faisla chahiye.
 
 ### R. Har Naksha ka hisaab (705 din; naksha_diary.py; November ki roz ki diary: naksha_diary_nov.txt)
 - Roz ausat 11.3 naksha, milake 12.2 alag jodi; roz 0.24 naksha pass; **86% din ek bhi Naksha pass nahi** (usi game me).
 - Kul 169 pass, random umeed 179: **guna 0.94**.
 - Ek hi Naksha (lambai + purani shuru tarikh) tikta nahi: 4863 me 3108 sirf 1 din dikhe; sabse zyada 12 din. Isliye kisi EK naksha ko "solid" saabit karne layak data nahi banta.
 - Pehle pass ho chuka naksha: 1.33 (+/-1.14), bahut kam data. 8+ din wale upar ke 5 kismat se bhi aise nikal sakte hai.
+  ➜ **Sujhav:** Ek-ek Naksha ko solid/kamzor mat thehrao; Naksha ko ek samooh ki tarah dekho (abhi random jaisa).
 
 ### S. Game ke saare 15 jod (jod.py; ROI: lamba daur | 1 saal | 6 mahine). Lamba daur: haal/murda 13 saal, app 2 saal
 | Khel | App 30 | Haal wali 30 | Murda (~20 jodi) |
@@ -182,13 +224,17 @@ Naksha 0.92 (+/-0.16) 41% 7/10 | 2b 1.02 (+/-0.02) 100% 705/0 | Family 1.02 43% 
 - ⭐ FD wale jod haal ke daur me sabse kamzor; FD chhodna (GB+GL+DS) teeno tokri me lambe daur me chaaron se behtar.
 - Savdhani: 15 jod x 3 tokri me se achhe baad me chune gaye - aage utne achhe na rahe. Kam game = pass din kam, lagatar fail zyada (2 game me lamba 7-16 din, 1 game me 12-28).
 - Abhi code/pocket me kuch nahi; sirf note.
+  ➜ **Sujhav:** Aage ke liye sabse saaf tarika: 'GB+GL+DS' ka ek alag kagaz hisaab, 3-6 mahine, phir dekho. Aap kaho tab banega.
 
 ### T. User ke jawab (29 Nov dopahar tak)
 - Merge/push: upar ke sab sujhav par haan; 95 guna aur tracker hamesha; naya sirf "haal wali" judega (murda pocket nahi); Dana bug lagu ho; 30 Nov subah 5 baje se lagu.
 - Highlight baatein README me waisi hi; sudhar karwake baad me push.
+  ➜ **Sujhav:** Push aaj raat 5 baje se pehle; uske baad kal subah live app, tokri lock aur hafta report main jaanchun.
 
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
+  ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
 
 ## Baaki (faisla nahi hua)
 - 24/40 jodi ke pocket; GB-GL khel; Dana farak/gap ka alag wazan; Baar ke point; dohre item ke vote.
+  ➜ **Sujhav:** Kram: (1) Dana farak/gap, (2) Baar point, (3) dohre vote, (4) FD chhodne ka kagaz hisaab. Ek-ek karke.
