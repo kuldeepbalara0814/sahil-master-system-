@@ -405,6 +405,11 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 - Niyam (meri samajh): seedha = indicator (din n) -> number X (n+1) -> X/palat (n+2); ulta = X (n) -> X/palat (n+1) -> indicator (n+2); game koi bhi; indicator = wo number/palat jo step 1 aur 2 dono me jodi ke saath aaya.
   ➜ **Sujhav:** Haan milne par seedha aur ulta alag-alag, sab dino par random ke muqable parkho.
 
+#### AF-3: User ki seekh (⭐ highlight)
+- ⭐ "Isi liye alag-alag karke dikhaya; ek sheet par sab dikhata to kachra ho jata aur sawal badh jaate." (Step 3 aur 4 aapas me guthe the.)
+- ⭐ Step 1 akele me 13 -> 81, 81 ko "rashi" bhi keh sakte ho (81, 13 ki rashi me hai - sahi hai). Par pattern hamesha MIRROR do cheezon se banta hai: 2 step dekhkar 3rd khelte hai. Step 2 (13 -> 12, 12) aaya to pata chala rashi nahi, ye JODI hai jo koi bhi number ho sakti hai; 13 MUKHIYA/indicator hai jo sab step me hai.
+  ➜ **Sujhav:** Code me yahi tareeka: ek step se niyam mat banao; sirf wahi baat rakho jo step 1 aur 2 dono me sach ho; step 3 uski parakh. Ek sheet par ek hi pattern dikhao.
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
