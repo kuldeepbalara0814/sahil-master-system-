@@ -335,6 +335,17 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
   - 20 jodi (10/5/5) me: FD 15/10/5, GB 15/10/5, GL 30/20/10, DS 57/38/19; poora fail din -1,755; par haal wali par din-fail 35.6% (30 jodi me 19.9%).
   ➜ **Sujhav:** 30 jodi wali sakht shart mat lagao (ek fail din sab le jata hai). Chaho to dono tarike (A seedhi, C 20 jodi) kagaz par. Daanv ka koi bantwara ausat 5% ghata nahi hatata.
 
+### AB. Daanv ke 4 tarike, 2 saal (705 din; daanv.py, daanv_out.txt). ROI / net (paisa khatam na ho maankar) / Rs 15,000 kab khatam
+| Tarika | App 30 | Haal wali 30 | Random 30 (beech) |
+|---|---|---|---|
+| Abhi 10/15/20/25 | -3.9% / -32,450 / din 334 | +2.7% / +21,825 / nahi | -5.1%; 95% me khatam |
+| A 15/10/5 dheere | -4.7% / -44,342 / din 38 | +5.5% / +49,760 / nahi | -4.7%; 96% |
+| B low par bhi na ghate | +1.3% / +52,502 / din 4 | +9.2% / +3,34,340 / din 7 | -5.1%; 99% |
+| C 20 jodi | -8.6% / -70,285 / din 40 | +8.3% / +63,565 / nahi | -4.7%; 91% |
+- Sabse badi girawat (haal wali): abhi 19,225; A 16,068; B 1,06,204; C 19,435. C me lamba fail 10 din.
+- Haal wali ki soch inhi saalon se nikli, aur upar ke 15 wala bantwara rank dekhne ke baad - isliye ye natija ummeed se achha dikhta hai.
+  ➜ **Sujhav:** App 30 par naya daanv fayda nahi deta. A aur C ko sirf haal wali par kagaz me parakhne layak; B nahi.
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).

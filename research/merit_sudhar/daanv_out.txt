@@ -1,0 +1,19 @@
+din 705 2024-12-01 2026-11-28
+
+== APP 30
+ABHI 10/15/20/25 (30)          pass 540 fail 165 lamba 4 | laga 840,900 net -32,450 (-3.9%) | sabse badi girawat 39,700 | 15k khatam: (334, '2025-11-10')
+A 15/10/5 dheere (30)          pass 540 fail 165 lamba 4 | laga 939,005 net -44,342 (-4.7%) | sabse badi girawat 55,652 | 15k khatam: (38, '2025-01-08')
+B low par bhi na ghate (30)    pass 540 fail 165 lamba 4 | laga 3,908,713 net +52,502 (+1.3%) | sabse badi girawat 206,935 | 15k khatam: (4, '2024-12-04')
+C 20 jodi 15/10/5              pass 405 fail 300 lamba 10 | laga 821,925 net -70,285 (-8.6%) | sabse badi girawat 79,325 | 15k khatam: (40, '2025-01-10')
+
+== HAAL WALI 30
+ABHI 10/15/20/25 (30)          pass 559 fail 146 lamba 4 | laga 808,950 net +21,825 (+2.7%) | sabse badi girawat 19,225 | 15k khatam: nahi
+A 15/10/5 dheere (30)          pass 559 fail 146 lamba 4 | laga 903,328 net +49,760 (+5.5%) | sabse badi girawat 16,068 | 15k khatam: nahi
+B low par bhi na ghate (30)    pass 559 fail 146 lamba 4 | laga 3,629,725 net +334,340 (+9.2%) | sabse badi girawat 106,204 | 15k khatam: (7, '2024-12-07')
+C 20 jodi 15/10/5              pass 449 fail 256 lamba 10 | laga 766,260 net +63,565 (+8.3%) | sabse badi girawat 19,435 | 15k khatam: nahi
+
+== RANDOM 30 (300 alag random, beech ka natija)
+ABHI 10/15/20/25 (30)          net beech -41,625 (-5.1%) | 90% beech -95,325 se +4,475 | girawat 57,750 | 15k khatam 95%
+A 15/10/5 dheere (30)          net beech -43,682 (-4.7%) | 90% beech -113,318 se +11,132 | girawat 65,722 | 15k khatam 96%
+B low par bhi na ghate (30)    net beech -195,026 (-5.1%) | 90% beech -612,615 se +199,499 | girawat 368,207 | 15k khatam 99%
+C 20 jodi 15/10/5              net beech -38,245 (-4.7%) | 90% beech -109,845 se +33,140 | girawat 68,185 | 15k khatam 91%
