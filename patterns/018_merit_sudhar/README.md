@@ -318,6 +318,9 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 - Naya: 20-30 din purane number kam aate hai (guna 0.86-0.94); ek hi din me game ke beech dohrav 410 banaam umeed 289.
   ➜ **Sujhav:** Aaj: test theek karke push, aur 015 me doosra paimana (user ki haan par). Pocket bug Dec ke dauran theek ho sakta hai (30 jodi ka tarika nahi chhuta).
 
+> User (29 Nov ~20:20): "aaj hi push karenge, chahe subah 4 baje tak; befikar raho, har cheez README me rakhte raho".
+> Push ke waqt tay karne wale: A push; B doosra paimana (ganit 30% se); C haal30 se balance-wali shart hatana. (Abhi faisla baaki.)
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
