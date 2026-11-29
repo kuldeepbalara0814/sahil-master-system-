@@ -1,0 +1,39 @@
+== 1) nakal jaanch
+kal wala hi number usi game me %: FD 1.12 GB 1.06 GL 0.96 DS 0.90 (umeed 1.00)
+lagatar din 2+ game same: 1 (umeed ~ 2.9 ) | poori line dohri: 0
+gayab tarikh: {'mahine ka aakhri din': 166}
+== 2) kitne din purana number (guna; 1.00 = random) seedha | palat samet
+   1 din pehle: 1.242 | 1.187  (+/-0.072)
+   2 din pehle: 1.146 | 1.180  (+/-0.072)
+   3 din pehle: 1.091 | 1.087  (+/-0.072)
+   4 din pehle: 1.109 | 1.090  (+/-0.072)
+   5 din pehle: 1.115 | 1.107  (+/-0.072)
+   6 din pehle: 1.056 | 1.046  (+/-0.072)
+   7 din pehle: 0.988 | 0.997  (+/-0.072)
+  10 din pehle: 1.023 | 1.028  (+/-0.072)
+  15 din pehle: 0.960 | 0.945  (+/-0.072)
+  30 din pehle: 0.875 | 0.891  (+/-0.072)
+== 3) haal30: saal x game hit% | barabar-daanv ROI | seedhi(10/15/20/25, hit par ruk) ROI
+  2013: FD 33.1 GB 34.7 GL 35.3 DS 38.7 | sab 35.4 | flat +12.3 | seedhi +13.0
+  2014: FD 34.0 GB 29.2 GL 33.7 DS 41.4 | sab 34.6 | flat +9.4 | seedhi +13.5
+  2015: FD 33.4 GB 29.2 GL 37.7 DS 35.4 | sab 33.9 | flat +7.4 | seedhi +6.9
+  2016: FD 35.6 GB 25.4 GL 32.2 DS 35.9 | sab 32.3 | flat +2.2 | seedhi -1.8
+  2017: FD 36.0 GB 31.2 GL 32.6 DS 33.7 | sab 33.4 | flat +5.6 | seedhi +3.7
+  2018: FD 29.2 GB 33.4 GL 37.4 DS 38.8 | sab 34.7 | flat +9.9 | seedhi +5.6
+  2019: FD 32.0 GB 30.3 GL 33.1 DS 37.4 | sab 33.2 | flat +5.2 | seedhi +6.0
+  2020: FD 29.4 GB 31.1 GL 31.6 DS 34.7 | sab 31.7 | flat +0.4 | seedhi -4.0
+  2021: FD 34.8 GB 28.0 GL 34.3 DS 30.0 | sab 31.8 | flat +0.7 | seedhi -6.7
+  2022: FD 29.7 GB 32.6 GL 31.2 DS 32.0 | sab 31.4 | flat -0.6 | seedhi -9.7
+  2023: FD 30.3 GB 33.4 GL 27.2 DS 34.3 | sab 31.3 | flat -0.9 | seedhi -6.2
+  2024: FD 31.4 GB 36.4 GL 35.9 DS 34.7 | sab 34.6 | flat +9.6 | seedhi +14.1
+  2025: FD 26.6 GB 35.1 GL 35.1 DS 39.1 | sab 34.0 | flat +7.6 | seedhi +3.6
+  2026: FD 27.3 GB 37.0 GL 29.2 DS 35.1 | sab 32.1 | flat +1.8 | seedhi +0.6
+== 4) rank-hissa (sabse naya = rank 1): har jodi ka hit % (random 1.00, barabar paisa 1.053)
+  rank 1-5: 1.206  (+/-0.064)
+  rank 6-10: 1.106  (+/-0.064)
+  rank 11-15: 1.168  (+/-0.064)
+  rank 16-20: 1.072  (+/-0.064)
+  rank 21-30: 1.041  (+/-0.045)
+  rank 31-50: 0.998  (+/-0.032)
+  rank 51-100: 0.938  (+/-0.020)
+== 5) 33.2% par din-pass 80.1% | Dec 28/30 mauka 4.5% | Dec aur Jan dono 1.2%

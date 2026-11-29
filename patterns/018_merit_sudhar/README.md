@@ -268,6 +268,14 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 - Sahi baatein: murda aur haal ek hi asar hai, do saboot nahi (dono); 5 lagatar fail = -10,500, 10,000 ka pocket khali (Sarvam); Dec 28/30 bahut sakht (pass-dar .766 par 1.7%, .85 par 15%); Baar +2 par sawal (dono); dohre vote A/B (dono).
   ➜ **Sujhav:** Dec ka niyam kamzor mat karo; chaho to Dec shuru hone se PEHLE ek doosra paimana jodo (ek-ek hit aur balance banaam Random). Baar +2 aur dohre vote ko pehle test karo, tab faisla.
 
+### W. Teesri rai (research/reviews/2026-11-29_teesra_AZ.md) aur 4-step jaanch (forensic.py, forensic_out.txt)
+- Nakal/dohrai: koi nahi (poori line dohri 0; 2+ game same sirf 1 baar; gayab sirf mahine ke aakhri din). Shuffle (V) se number-hissa wajah nahi.
+- Kitne din tak: guna 1 din 1.24, 2 din 1.15, 3-5 din ~1.1, 7 din 1.0, 30 din 0.88. Dheere ghatta hai = kuch din ka asli dohrav (data me), ek din ka copy-spike nahi.
+- Barabar daanv ROI: 14 me 12 saal plus (2022 -0.6, 2023 -0.9). 2020-23 ka -4 se -10% **seedhi 10/15/20/25 + hit par ruk** se tha. Parakh barabar daanv (flat) par bhi likhni chahiye.
+- Rank hissa (per jodi %, barabar paisa 1.053): 1-5 1.21, 6-10 1.11, 11-15 1.17, 16-20 1.07, 21-30 1.04, 31-50 1.00, 51-100 0.94. Yaani asar sabse naye 15-20 me. (Dekh kar mila, aage parakhna zaroori.)
+- Unki sahi pakad: Dec 28/30 ka mauka 33.2% asar sach hone par bhi 4.5% (dono mahine 1.2%); tracker 1.145 hamesha-murda 1.147 se behtar nahi (Q ka "lamba tracker" koi naya fayda nahi deta, meri baat badha-chadha thi); 10/15/20/25 din ke andar paisa badhana hai jo "haar ke baad na badhao" se takrata hai; 13 pocket me koi ek kismat se aage dikh sakta hai.
+  ➜ **Sujhav:** Ranking tonight bina test ke mat badlo. Dec se pehle patterns/015 me doosra paimana jodo (ek-ek hit + flat ROI banaam Random 30). Tracker ko sirf sehat-nigrani maano. Top-15/20 haal wali abhi sirf note.
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
