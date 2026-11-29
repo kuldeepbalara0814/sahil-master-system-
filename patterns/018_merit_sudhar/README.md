@@ -258,7 +258,7 @@ Naksha 0.92 (+/-0.16) 41% 7/10 | 2b 1.02 (+/-0.02) 100% 705/0 | Family 1.02 43% 
   ➜ **Sujhav:** Ye bahut kaam ki cheez hai; guide me "Dimaag ke jaal" hissa banayein: lalach, nuksan ka darr (loss aversion), nuksan wapas paane ko paisa badhana, "ab to aana hi chahiye" (gambler's fallacy), "bas thoda se chook gaya" (near miss), apna control samajhna, sirf pass yaad rakhna. Authors: Daniel Kahneman (Thinking, Fast and Slow), Morgan Housel (The Psychology of Money), Ellen Langer (illusion of control). Har point: matlab, apne khel ka udaharan, bachne ka tarika. Author ki baat apne shabdon me, source ke saath; aapke point alag nishaan se.
 
 5. User: "doosra: budget - kaise, kya khele, kya na kare".
-  ➜ **Sujhav:** Guide me "Budget ke niyam" hissa, kagaz ke khel ke liye: mahine ki hadd pehle se tay; roz ki rakam pakki (ladder 10/15/20/25), haar ke baad na badhao; hadd khatam to band; udhaar/ghar-kharch ka paisa kabhi nahi; har din hisaab likho. Sach saaf likho: 95 guna par 100 jodi me wapsi 95, yani random khel me har ₹100 par ausat ₹5 ghata; koi budget tarika is ghate ko faayde me nahi badalta. Asli paise ka satta ghair-kanooni hai - guide use khelne ka tarika nahi batayegi.
+  ➜ **Sujhav:** Guide me "Budget ke niyam" hissa, kagaz ke khel ke liye: mahine ki hadd pehle se tay; roz ki rakam pakki (ladder 10/15/20/25), haar ke baad na badhao; hadd khatam to band; udhaar/ghar-kharch ka paisa kabhi nahi; har din hisaab likho. Sach saaf likho: 95 guna par 100 jodi me wapsi 95, yani random khel me har ₹100 par ausat ₹5 ghata; koi budget tarika is ghate ko faayde me nahi badalta. Asli paise wala daanv ghair-kanooni hai - guide use khelne ka tarika nahi batayegi.
 
 6. User: "budget me economics kya hoti hai - us model par aasan bhasha me batayenge, app me model rakhenge".
   ➜ **Sujhav:** App me chhota "Paisa samajh" hissa, 5 model: (1) Umeed ka hisaab (expected value): 95 guna par har Rs 100 me ausat Rs 5 ghata; roz Rs 2100 x 30 din = Rs 63,000 lagane par ausat ghata lagbhag Rs 3,150. (2) 50-30-20 ghar budget (zarurat/shauk/bachat). (3) Mauka keemat (opportunity cost): yahi paisa/samay kahin aur kya deta. (4) Sab doobne ka khatra (risk of ruin): hadd na ho to lagatar fail sab le jata hai. (5) Emergency fund: 3-6 mahine ka kharch pehle. Har model: ek line matlab, rupee udaharan, chhota calculator. Rank code nahi chhuta, Dec test par asar nahi.
@@ -308,6 +308,15 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 ### Y. Doosre Claude ki rai (research/reviews/2026-11-29_claude_AZ.txt)
 - Baaki teeno se milti; nayi baat: ranking ke saare badlav 1 Dec se PEHLE (X me jaancha); "lag curve" se haal+murda ek model, alag pocket 12 mahine; app me Naksha ko "signal" ki tarah na dikhana; budget me samay ki hadd bhi.
   ➜ **Sujhav:** Lag-curve model aur Naksha par saaf likhi chetavni - dono baad ke kaam; Dec se pehle nahi.
+
+### Z. Opus ki doosri jaanch (research/reviews/2026-11-29_opus_jaanch.md)
+- Meri galti: README me mana shabd likhne se help-bot ka ek test fail tha; "223 pass" purana ho gaya tha. Shabd badla.
+- Push ka code theek (nakli 29 Nov line se 1 Dec lock: 13 list, haal30, late nahi); mere aankde dobara sahi nikle.
+- Doosra paimana: Random pocket nahi, ganit ka 30% (barabar 31.58%) aadhar; flat ROI hit% se hi banta hai (alag saboot nahi). Mera pehla sujhav sudhra.
+- Haal30 niyam: "balance > Random 30" shart asli asar ko bhi fail karati hai (pass mauka ~72% se ~55%).
+- Purana bug (aaj ka nahi): pocket.statement "paisa kam" din ko hit/din ginti me nahi leta, jabki balance me leta hai; Dec ki ginti lock tokri se karni hogi (hafta_jaanch.locked).
+- Naya: 20-30 din purane number kam aate hai (guna 0.86-0.94); ek hi din me game ke beech dohrav 410 banaam umeed 289.
+  ➜ **Sujhav:** Aaj: test theek karke push, aur 015 me doosra paimana (user ki haan par). Pocket bug Dec ke dauran theek ho sakta hai (30 jodi ka tarika nahi chhuta).
 
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
