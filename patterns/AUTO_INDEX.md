@@ -19,7 +19,7 @@
 - `015_auto_pockets`: 015 Auto paper pockets (user, 27 Nov 2026)  -- sirf KAGAZ, asli paisa nahi
 - `016_connector`: 016 Claude connector (MCP)  -- KAGAZ KA KALPNIK PUZZLE KHEL
 - `017_roz_ka_card`: 017 Roz ka card  -- KAGAZ KA KALPNIK PUZZLE (paper test)
-- `018_merit_sudhar`: 018 Merit (30 jodi) sudhar: 29 Nov 2026 ka din-bhar ka note  [KUCH BHI PUSH NAHI - aakhir me user tay karega]
+- `018_merit_sudhar`: 018 Merit (30 jodi) sudhar: 29 Nov 2026 ka din-bhar ka note  [30 Nov raat user ke kehne par push]
 
 ## Code (har file ka kaam)
 
@@ -104,9 +104,8 @@
 - `tests/test_paper.py`: 7 test
 - `tests/test_server.py`: 8 test
 
-## HANDOFF ke aakhri faisle (kul 89)
+## HANDOFF ke aakhri faisle (kul 90)
 
-- 78. Connector ke 9 aur sirf-padhne wale tool (user, 28 Nov 2026):
 - 79. Roz ka card (user, 28 Nov 2026: "same card same design roj app banaye, DS ka result aane ke baad, kal ke old par nahi"):
 - 80. Roz ke card ka pocket + duet ka request box (user, 28 Nov 2026):
 - 81. Bada laal box (user, 28 Nov 2026):
@@ -118,3 +117,4 @@
 - 87. Haal wali 30 pocket (user haan, 29 Nov):
 - 88. Dana-Farak chhuti bug theek (29 Nov, Sonnet agent ne pakda, verify kiya):
 - 89. Dost sheet (user, 29 Nov: "dost wale me roz har number ki alag sheet, 4; month ke beech border; baaki dost ka niyam same"):
+- 90. Current 3 Month Pattern (user, 30 Nov: "lock kar do, is naam se push"):
