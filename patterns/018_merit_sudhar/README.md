@@ -501,7 +501,9 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 
 > User (30 Nov ~00:20): push se pehle 1 saal par dekho ki aise pattern bante bhi hai ya nahi; ek baat aur batani hai (isi niyam me likhni). Push taiyar, roka hua (224 tests OK).
 
-## Badlav jo 30 Nov raat push hone hai (branch payout-95)
+> ⭐⭐ User (30 Nov ~00:18): "chalo ye dalo (push). Step pattern ADHA samjha hai - highlight karo; current 1-3 mahine se resume." Dekho patterns/019 ke upar. B (doosra paimana) aur C (haal30 balance shart) par faisla abhi baaki - push me nahi.
+
+## Badlav jo 30 Nov raat push hue (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
 

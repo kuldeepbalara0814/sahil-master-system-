@@ -1,4 +1,10 @@
 # Current 3 Month Pattern  [LOCK: user, 30 Nov 2026 raat]
+
+> ⭐⭐ **ADHA SAMJHA HAI (user, 30 Nov 2026) - aage yahin se RESUME karna.**
+> User: "aapne 73 ya 87 par hi banaya, kuch naya nahi khoja; aap foundation nahi samajhte, copy karke usi tarah ki cheez banate ho."
+> Kyu adha: maine sirf user ke diye do roop (indicator + family, tay ginti) copy kiye. Foundation ye hai ki current ke 1 se 3 mahine me S1 aur S2 ko KHUD compare karke naya roop khojna (dohrav / rashi / dost, boundary), phir hint par dikhana. Wo khoj abhi nahi bani.
+> Resume: chal raha mahina + pichhle 2 (1 se 3 mahine) se naye pattern khud khojna; user ke saath milakar jaanchna.
+
 Step pattern (tarika 1/2) ka niyam. Sirf kagaz ka puzzle; salah ya bhavishyavani nahi. NAKSHA (002) se alag; uska code nahi chheda.
 App me abhi iska tab/scan NAHI bana (sirf niyam aur research/step_tarika/ ke Excel script).
 
