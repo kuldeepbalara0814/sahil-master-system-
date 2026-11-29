@@ -352,6 +352,13 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 - Poochhna baaki: "saath" = kitne din/kis jagah; shuruaat kis number se; pass/fail kya.
   ➜ **Sujhav:** Test me 4 baatein pehle tay hon: (1) dost sirf us din se PEHLE ke data se (warna aage ka data ghus jayega), (2) kitne din ki khidki, (3) tulna utne hi random number se - 13 number 3 din (12 result) me random bhi ausat ~1.6 baar aate hai aur 81% baar kam se kam ek, (4) "jo nahi aaya wo ab aayega" alag se jaancho.
 
+#### AC-test: user ka niyam, meri samajh (29 Nov ~21:00, natija dekhne se PEHLE likha; dost_chain.py)
+- User: "60 aane se le kar agle din ya uske agle din (beech me gap na ho) dost wala koi bhi aa jaye, palat valid; jaise pehle 77 aaya to 77 ke baad shuru; agle DS tak nahi aaya - active hone ke baad poori row FD se DS khali = fail. 06 aaye to yahi dost. 6 mahine ka chhota test; Excel me aise mark."
+- Har din D: kal ki line ke 4 number "mukhiya"; dost = app jaisa (3 poora, 3 teen-mahine, 3 is-mahina), sirf D se pehle ke data se; set = dost + palat (mukhiya aur uska palat ginti me NAHI; "mukhiya samet" alag dikhaya).
+- Active: D ya D+1 me set ka pehla number. Pass: uske baad usi din ke bache game ya agli poori row me set ka koi number. Fail: kuch nahi.
+- "Jo dost abhi nahi aaye": usi khidki me unka per-number hit (random 1.00).
+- Tulna: utne hi random number, wahi tarika. "Kaam ka" tabhi jab pass% random se 2 SE upar 6 mahine AUR 2 saal dono me.
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
