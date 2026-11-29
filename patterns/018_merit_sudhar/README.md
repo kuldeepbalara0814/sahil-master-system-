@@ -321,6 +321,14 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 > User (29 Nov ~20:20): "aaj hi push karenge, chahe subah 4 baje tak; befikar raho, har cheez README me rakhte raho".
 > Push ke waqt tay karne wale: A push; B doosra paimana (ganit 30% se); C haal30 se balance-wali shart hatana. (Abhi faisla baaki.)
 
+### AA. User ke naye vichar (29 Nov raat; note, abhi laagu nahi)
+1. Pocket Rs 10,000 ki jagah Rs 15,000.
+  ➜ **Sujhav:** Haan layak: 30 jodi ka poora fail din -2100, to 4 ke badle 7 fail din jhel sakta hai. Badalna ho to 1 Dec se pehle. Ghata % isse nahi badalta.
+2. 30 jodi par alag-alag daanv: (meri samajh, user se pakki karni hai) upar ki 15 jodi x Rs 15, agli 7 x Rs 10, aakhri 8 x Rs 5; aage ke game me isi anupat se; saath me roz bachat aur halka compounding.
+  ➜ **Sujhav:** FD par kharch 335; 95 guna par jeet 1425 / 950 / 475 (kis hisse me aaya). Random par ausat ghata wahi 5%. Haal wali 30 ke purane data par ye 5.0% ke badle 6.9% deta, par ye dekhkar nikala hai. App 30 ka kram random jaisa hai, wahan fayda nahi. Alag kagaz pocket me hi parkho. Compounding ghate wale khel me nuksan bhi tez karta hai; sirf bachat alag rakhna theek.
+3. Sawal: "Rs 10 lakh ek baar ya Rs 500 roz, aap kya chunoge?" (economics/account + lalach).
+  ➜ **Sujhav:** Jawab samay par tika: Rs 500 roz = 15,000 mahina; 7% byaaj par uski aaj ki keemat 5 saal me 7.58 lakh, 7 saal me 9.94 lakh, 10 saal me 12.92 lakh, zindagi bhar ~26 lakh. Yaani ~7 saal se kam to 10 lakh, zyada to Rs 500 roz. User ki baat (ek saath paisa lalach me sab ud sakta hai, roz wala nahi) = behavioural economics (khud par rok / commitment). Guide/Unit ka bahut achha pehla udaharan.
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
