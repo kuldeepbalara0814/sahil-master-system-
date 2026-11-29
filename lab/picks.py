@@ -11,7 +11,6 @@ from . import data
 GAMES = data.GAMES
 WEIGHTS = dict(yday_gb=4.0, same_day=4.0, same_day_gb=2.0, rec3=2.0, rec12=0.4, same_game_yday=-3.0, family_yday=-1.0)
 K_DEFAULT = 10
-PAYOUT_FEWER_THAN_40 = 95
 
 
 def family(n):

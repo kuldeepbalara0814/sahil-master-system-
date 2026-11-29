@@ -6,7 +6,7 @@ Ye **puzzle-logic R&D** ka hissa hai. **Sirf paper trading.** Asli paisa lagane 
 - **DS me jo number abhi 2 se 5 result pehle aaye wo thoda zyada wapas aate hai.** 100 me 1 baar (1.0%) ki jagah lagbhag **1.4%** (1.37%; 2022-26 me 1.47%).
 - Ye **60 saal (1966-2026) me har dashak me** dikha aur **dusre website ke alag data me bhi** (2022-26: 1.41%). Yani data ki galti nahi lagti.
 - **Rule (jo forward-test ho raha hai):** DS ke **2, 3, 4, 5 result pehle wale 4 exact number** (1 result pehle wala chhodo; palat nahi). Roz, **har din** (hint din ka koi filter kaam nahi karta).
-- Break-even: rate 95 guna ho (40 se kam number par) to 1.05% per number, 90 guna ho to 1.11%. Isliye 1.4% = kagaz par lagbhag **+30 se +40%** har lagaye rupaye par.
+- Break-even: payout 95 guna (hamesha) to 1.05% per number. Isliye 1.4% = kagaz par lagbhag +30% har lagaye rupaye par.
 - Ye **saal ka %** nahi hai (share market ke "15-20% saal" se mat milao). Ye har ₹1 par kagaz ka munafa hai, jisme hit bahut kam aata hai.
 
 ## Imandari se (kya NAHI pakka)
@@ -28,7 +28,7 @@ Active tab ke "DS rule" card me: **Roz 1 number** (DS ka 2 result pehle wala) ya
 Rule ka sudhar (lag subset, set size, recycling-pool probability), 41/05/doubles ke jhukav ka asar, edge gayab hone par jaldi pakadna (CUSUM/SPRT), bankroll aur gaddha (drawdown), dusre website par dohrana. Nateeje research/recency/.
 
 ## DS-only deep R&D (23 Nov 2026, research/recency/out/)
-- Rule ka sudhar nahi mila: **lag 2-5 sabse achha** (chunav 1966-2012, test 2013-26): train 1.52%, test 1.37% (ROI +30% @95x, +23% @90x, z 5.1). Lag 2-6 1.26%, 2-7 1.23%: bada set patla; chhota set (lag 2-3: 1.40%, lag 2: 1.47%) ka rate similar par 1-2 number.
+- Rule ka sudhar nahi mila: **lag 2-5 sabse achha** (chunav 1966-2012, test 2013-26): train 1.52%, test 1.37% (ROI +30% @95x, z 5.1). Lag 2-6 1.26%, 2-7 1.23%: bada set patla; chhota set (lag 2-3: 1.40%, lag 2: 1.47%) ka rate similar par 1-2 number.
 - Rolling yearly walk-forward: 1.368% (264 hit / 19,293 stake). Pool model (lag-profile se top-4) 1.35%: simple lag set se behtar nahi.
 - 41/05/doubles ka jhukav **extra fayda nahi** deta (+-0.01 ROI, shor). Weekday/din/mahina filter kuch nahi (24 shart, best p_adj 0.89).
 - **Dusre website** (2013-26): wahi rule 1.36% (261/19,199): data pakka.

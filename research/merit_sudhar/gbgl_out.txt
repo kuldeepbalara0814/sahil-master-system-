@@ -1,0 +1,35 @@
+HAR GAME alag hit % (30 jodi; random 30.0; barabar paisa 31.6)
+  Dec24-Aug26 app        FD 27.5 | GB 33.5 | GL 32.2 | DS 29.9 | jhool +/-3.7
+  Dec24-Aug26 haal wali  FD 26.5 | GB 37.2 | GL 32.7 | DS 36.4 | jhool +/-3.7
+  Dec24-Aug26 random     FD 29.9 | GB 32.7 | GL 28.6 | DS 31.4 | jhool +/-3.7
+  Sep-Nov26 app        FD 20.7 | GB 28.7 | GL 32.2 | DS 32.2 | jhool +/-9.8
+  Sep-Nov26 haal wali  FD 29.9 | GB 32.2 | GL 32.2 | DS 34.5 | jhool +/-9.8
+  Sep-Nov26 random     FD 27.6 | GB 35.6 | GL 24.1 | DS 32.2 | jhool +/-9.8
+
+KHELNE KE TARIKE (har jodi stake)
+  Dec24-Aug26 618 din
+    app        chaaron 10/15/20/25        pass 76.9% | lambi pass 14 | lambi fail 4 | 2+fail 22 | ek fail din -2100 | laga 727650 | net -22750 (-3.1%) | sabse gehra gaddha -26825
+    app        sirf GB,GL 10/15           pass 55.0% | lambi pass 10 | lambi fail 8 | 2+fail 67 | ek fail din -750 | laga 370350 | net +15825 (+4.3%) | sabse gehra gaddha -3125
+    app        sirf GB,GL 15/20           pass 55.0% | lambi pass 10 | lambi fail 8 | 2+fail 67 | ek fail din -1050 | laga 524700 | net +22975 (+4.4%) | sabse gehra gaddha -4325
+    app        sirf FD,DS 10/15 (tulna)   pass 50.6% | lambi pass  7 | lambi fail 6 | 2+fail 78 | ek fail din -750 | laga 387000 | net -21725 (-5.6%) | sabse gehra gaddha -22400
+    haal wali  chaaron 10/15/20/25        pass 79.3% | lambi pass 15 | lambi fail 4 | 2+fail 16 | ek fail din -2100 | laga 711450 | net +18625 (+2.6%) | sabse gehra gaddha -2025
+    haal wali  sirf GB,GL 10/15           pass 57.3% | lambi pass 10 | lambi fail 6 | 2+fail 65 | ek fail din -750 | laga 360000 | net +35200 (+9.8%) | sabse gehra gaddha -100
+    haal wali  sirf GB,GL 15/20           pass 57.3% | lambi pass 10 | lambi fail 6 | 2+fail 65 | ek fail din -1050 | laga 510900 | net +52450 (+10.3%) | sabse gehra gaddha -75
+    haal wali  sirf FD,DS 10/15 (tulna)   pass 55.0% | lambi pass 12 | lambi fail 6 | 2+fail 68 | ek fail din -750 | laga 389700 | net +16900 (+4.3%) | sabse gehra gaddha -11825
+    random     chaaron 10/15/20/25        pass 76.9% | lambi pass 17 | lambi fail 5 | 2+fail 21 | ek fail din -2100 | laga 706050 | net -19675 (-2.8%) | sabse gehra gaddha -28825
+    random     sirf GB,GL 10/15           pass 50.5% | lambi pass  8 | lambi fail 7 | 2+fail 72 | ek fail din -750 | laga 372600 | net -23950 (-6.4%) | sabse gehra gaddha -28800
+    random     sirf GB,GL 15/20           pass 50.5% | lambi pass  8 | lambi fail 7 | 2+fail 72 | ek fail din -1050 | laga 527700 | net -30850 (-5.8%) | sabse gehra gaddha -38900
+    random     sirf FD,DS 10/15 (tulna)   pass 52.1% | lambi pass  8 | lambi fail 8 | 2+fail 71 | ek fail din -750 | laga 380250 | net -9275 (-2.4%) | sabse gehra gaddha -13725
+  Sep-Nov26 87 din
+    app        chaaron 10/15/20/25        pass 74.7% | lambi pass  9 | lambi fail 2 | 2+fail  5 | ek fail din -2100 | laga 113250 | net -9700 (-8.6%) | sabse gehra gaddha -12825
+    app        sirf GB,GL 10/15           pass 54.0% | lambi pass  5 | lambi fail 4 | 2+fail 10 | ek fail din -750 | laga 54000 | net +1100 (+2.0%) | sabse gehra gaddha -1550
+    app        sirf GB,GL 15/20           pass 54.0% | lambi pass  5 | lambi fail 4 | 2+fail 10 | ek fail din -1050 | laga 76350 | net +1075 (+1.4%) | sabse gehra gaddha -2225
+    app        sirf FD,DS 10/15 (tulna)   pass 44.8% | lambi pass  4 | lambi fail 5 | 2+fail 12 | ek fail din -750 | laga 57150 | net -10125 (-17.7%) | sabse gehra gaddha -10950
+    haal wali  chaaron 10/15/20/25        pass 79.3% | lambi pass  8 | lambi fail 2 | 2+fail  3 | ek fail din -2100 | laga 97500 | net +3200 (+3.3%) | sabse gehra gaddha -2450
+    haal wali  sirf GB,GL 10/15           pass 55.2% | lambi pass  5 | lambi fail 9 | 2+fail  8 | ek fail din -750 | laga 52650 | net +2450 (+4.7%) | sabse gehra gaddha -1725
+    haal wali  sirf GB,GL 15/20           pass 55.2% | lambi pass  5 | lambi fail 9 | 2+fail  8 | ek fail din -1050 | laga 74550 | net +3350 (+4.5%) | sabse gehra gaddha -2475
+    haal wali  sirf FD,DS 10/15 (tulna)   pass 52.9% | lambi pass  4 | lambi fail 7 | 2+fail 12 | ek fail din -750 | laga 53550 | net -350 (-0.7%) | sabse gehra gaddha -1850
+    random     chaaron 10/15/20/25        pass 69.0% | lambi pass 10 | lambi fail 6 | 2+fail  6 | ek fail din -2100 | laga 106500 | net -21000 (-19.7%) | sabse gehra gaddha -24400
+    random     sirf GB,GL 10/15           pass 48.3% | lambi pass  5 | lambi fail 7 | 2+fail 12 | ek fail din -750 | laga 51300 | net -6175 (-12.0%) | sabse gehra gaddha -8875
+    random     sirf GB,GL 15/20           pass 48.3% | lambi pass  5 | lambi fail 7 | 2+fail 12 | ek fail din -1050 | laga 72750 | net -7675 (-10.5%) | sabse gehra gaddha -11850
+    random     sirf FD,DS 10/15 (tulna)   pass 51.7% | lambi pass  6 | lambi fail 6 | 2+fail 12 | ek fail din -750 | laga 54450 | net -1725 (-3.2%) | sabse gehra gaddha -9450

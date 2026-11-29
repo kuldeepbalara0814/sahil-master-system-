@@ -1,0 +1,106 @@
+din 705 2024-12-01 -> 2026-11-28 | scan galti 0
+vote wali alag jodi/din (ausat): 95.1
+ausat item/din: {'copy': 0.5, 'naksha': 11.3, 'naksha2': 43.5, 'family': 1.8, 'dana': 8.5, 'steps': 4.7}
+
+===== Tune (Dec24-Aug26): 618 din, 2472 result
+-- tokri 24 jodi | random ek-ek 24% (+/- 1.7 aam), pass din 66.6% | barabar-paisa ke liye ek-ek 25.3% chahiye
+   G rashi+family bahar ek-ek  23.9%  z -0.1 | pass din  64.7% | paisa ROI -9.2%
+   A app                ek-ek  24.6%  z +0.7 | pass din  66.5% | paisa ROI -4.9%
+   B barabar awaaz      ek-ek  23.9%  z -0.2 | pass din  65.2% | paisa ROI -8.2%
+   C kam jodi = zyada   ek-ek  24.1%  z +0.1 | pass din  67.2% | paisa ROI -3.7%
+   D rashi bahar        ek-ek  23.6%  z -0.5 | pass din  64.4% | paisa ROI -9.6%
+   E haal wali 30       ek-ek  27.0%  z +3.5 | pass din  71.2% | paisa ROI +6.3%
+   R random             ek-ek  25.0%  z +1.2 | pass din  67.8% | paisa ROI -2.3%
+-- tokri 30 jodi | random ek-ek 30% (+/- 1.8 aam), pass din 76.0% | barabar-paisa ke liye ek-ek 31.6% chahiye
+   G rashi+family bahar ek-ek  29.1%  z -1.0 | pass din  73.5% | paisa ROI -10.9%
+   A app                ek-ek  30.8%  z +0.9 | pass din  76.9% | paisa ROI -3.1%
+   B barabar awaaz      ek-ek  29.9%  z -0.1 | pass din  75.7% | paisa ROI -6.2%
+   C kam jodi = zyada   ek-ek  30.4%  z +0.4 | pass din  77.8% | paisa ROI -1.7%
+   D rashi bahar        ek-ek  28.7%  z -1.4 | pass din  73.6% | paisa ROI -10.6%
+   E haal wali 30       ek-ek  33.2%  z +3.5 | pass din  79.3% | paisa ROI +2.6%
+   R random             ek-ek  30.7%  z +0.7 | pass din  76.9% | paisa ROI -2.8%
+-- tokri 40 jodi | random ek-ek 40% (+/- 2.0 aam), pass din 87.0% | barabar-paisa ke liye ek-ek 42.1% chahiye
+   G rashi+family bahar ek-ek  38.0%  z -2.0 | pass din  83.7% | paisa ROI -13.6%
+   A app                ek-ek  40.4%  z +0.4 | pass din  87.9% | paisa ROI -4.0%
+   B barabar awaaz      ek-ek  40.2%  z +0.2 | pass din  89.0% | paisa ROI -2.5%
+   C kam jodi = zyada   ek-ek  41.2%  z +1.2 | pass din  88.5% | paisa ROI -3.4%
+   D rashi bahar        ek-ek  38.3%  z -1.8 | pass din  85.3% | paisa ROI -10.6%
+   E haal wali 30       ek-ek  41.8%  z +1.9 | pass din  88.0% | paisa ROI -4.2%
+   R random             ek-ek  39.7%  z -0.3 | pass din  87.2% | paisa ROI -3.9%
+
+===== Check (Sep-Nov26): 87 din, 348 result
+-- tokri 24 jodi | random ek-ek 24% (+/- 4.6 aam), pass din 66.6% | barabar-paisa ke liye ek-ek 25.3% chahiye
+   G rashi+family bahar ek-ek  20.7%  z -1.4 | pass din  59.8% | paisa ROI -18.8%
+   A app                ek-ek  21.0%  z -1.3 | pass din  62.1% | paisa ROI -13.5%
+   B barabar awaaz      ek-ek  19.5%  z -1.9 | pass din  57.5% | paisa ROI -22.6%
+   C kam jodi = zyada   ek-ek  20.7%  z -1.4 | pass din  62.1% | paisa ROI -14.0%
+   D rashi bahar        ek-ek  19.5%  z -1.9 | pass din  58.6% | paisa ROI -21.1%
+   E haal wali 30       ek-ek  25.3%  z +0.6 | pass din  66.7% | paisa ROI -4.3%
+   R random             ek-ek  23.6%  z -0.2 | pass din  62.1% | paisa ROI -15.3%
+-- tokri 30 jodi | random ek-ek 30% (+/- 4.9 aam), pass din 76.0% | barabar-paisa ke liye ek-ek 31.6% chahiye
+   G rashi+family bahar ek-ek  25.3%  z -1.9 | pass din  71.3% | paisa ROI -15.1%
+   A app                ek-ek  28.4%  z -0.6 | pass din  74.7% | paisa ROI -8.6%
+   B barabar awaaz      ek-ek  27.0%  z -1.2 | pass din  70.1% | paisa ROI -17.2%
+   C kam jodi = zyada   ek-ek  28.7%  z -0.5 | pass din  78.2% | paisa ROI -1.5%
+   D rashi bahar        ek-ek  25.0%  z -2.0 | pass din  69.0% | paisa ROI -19.4%
+   E haal wali 30       ek-ek  32.2%  z +0.9 | pass din  79.3% | paisa ROI +3.3%
+   R random             ek-ek  29.9%  z -0.0 | pass din  69.0% | paisa ROI -19.7%
+-- tokri 40 jodi | random ek-ek 40% (+/- 5.3 aam), pass din 87.0% | barabar-paisa ke liye ek-ek 42.1% chahiye
+   G rashi+family bahar ek-ek  33.6%  z -2.4 | pass din  78.2% | paisa ROI -24.9%
+   A app                ek-ek  38.8%  z -0.5 | pass din  87.4% | paisa ROI -8.1%
+   B barabar awaaz      ek-ek  36.5%  z -1.3 | pass din  82.8% | paisa ROI -16.3%
+   C kam jodi = zyada   ek-ek  36.2%  z -1.4 | pass din  88.5% | paisa ROI -7.9%
+   D rashi bahar        ek-ek  33.9%  z -2.3 | pass din  80.5% | paisa ROI -21.0%
+   E haal wali 30       ek-ek  40.5%  z +0.2 | pass din  88.5% | paisa ROI -3.0%
+   R random             ek-ek  37.6%  z -0.9 | pass din  80.5% | paisa ROI -20.7%
+
+result kis daswe hisse me (har hissa 10% hona chahiye agar score bekaar):
+   A app                 9.9 10.0 10.6  9.7 10.8 10.2 10.0  9.3 10.5  8.9
+   B barabar awaaz       9.6 10.2  9.8 10.2  9.5 10.7 10.2 10.9  9.1  9.8
+   C kam jodi = zyada   10.4  9.8 10.0 10.4  9.9 10.0  9.8 10.4  9.6  9.7
+   D rashi bahar        10.1  9.1  9.0  9.5 11.0 10.0 10.5 10.0 10.6 10.2
+   E haal wali 30       11.4 11.3 10.4  8.6  9.8 10.2  9.4 11.0 10.1  7.9
+
+30 jodi, har tareeka banaam A (ek hi dino par jodi-war farak; +/- do SE):
+  Tune (Dec24-Aug26)
+    B barabar awaaz      -0.9 point (+/- 1.9)
+    C kam jodi = zyada   -0.4 point (+/- 1.5)
+    D rashi bahar        -2.1 point (+/- 2.1)
+    E haal wali 30       +2.4 point (+/- 2.2)
+    R random             -0.1 point (+/- 2.7)
+  Check (Sep-Nov26)
+    B barabar awaaz      -1.4 point (+/- 5.7)
+    C kam jodi = zyada   +0.3 point (+/- 4.0)
+    D rashi bahar        -3.4 point (+/- 6.0)
+    E haal wali 30       +3.7 point (+/- 6.0)
+    R random             +1.4 point (+/- 7.0)
+
+asli result ki ausat jagah (49.5 = bilkul random; chhoti = achhi):
+   A app                Tune (Dec24-Aug26)   48.77 (+/- 1.16)
+   A app                Check (Sep-Nov26)    50.40 (+/- 3.10)
+   B barabar awaaz      Tune (Dec24-Aug26)   49.38 (+/- 1.16)
+   B barabar awaaz      Check (Sep-Nov26)    51.43 (+/- 3.10)
+   C kam jodi = zyada   Tune (Dec24-Aug26)   48.92 (+/- 1.16)
+   C kam jodi = zyada   Check (Sep-Nov26)    51.28 (+/- 3.10)
+   D rashi bahar        Tune (Dec24-Aug26)   49.99 (+/- 1.16)
+   D rashi bahar        Check (Sep-Nov26)    52.99 (+/- 3.10)
+   E haal wali 30       Tune (Dec24-Aug26)   47.55 (+/- 1.16)
+   E haal wali 30       Check (Sep-Nov26)    48.64 (+/- 3.10)
+
+HAR PATTERN AKELA: uski di hui jodi me asli result kitni baar (guna 1.00 = random jaisa; +/- do SE):
+   Naksha             Tune (Dec24-Aug26)   din 618 | ausat  12.2 jodi | 1.038 guna (+/- 0.107)
+   Naksha             Check (Sep-Nov26)    din  87 | ausat  12.3 jodi | 0.909 guna (+/- 0.284)
+   Naksha-Rashi 2b    Tune (Dec24-Aug26)   din 618 | ausat  86.3 jodi | 1.023 guna (+/- 0.016)
+   Naksha-Rashi 2b    Check (Sep-Nov26)    din  87 | ausat  86.3 jodi | 0.998 guna (+/- 0.042)
+   Family             Tune (Dec24-Aug26)   din 563 | ausat  13.1 jodi | 1.060 guna (+/- 0.107)
+   Family             Check (Sep-Nov26)    din  74 | ausat  13.5 jodi | 1.054 guna (+/- 0.290)
+   Jodi-Copy          Tune (Dec24-Aug26)   din 258 | ausat   4.7 jodi | 1.251 guna (+/- 0.279)
+   Jodi-Copy          Check (Sep-Nov26)    din  37 | ausat   4.6 jodi | 1.618 guna (+/- 0.747)
+   Dana-Farak         Tune (Dec24-Aug26)   din 618 | ausat  20.4 jodi | 0.985 guna (+/- 0.079)
+   Dana-Farak         Check (Sep-Nov26)    din  87 | ausat  21.0 jodi | 1.014 guna (+/- 0.207)
+   Puzzle-Steps 007   Tune (Dec24-Aug26)   din 571 | ausat   6.6 jodi | 1.084 guna (+/- 0.156)
+   Puzzle-Steps 007   Check (Sep-Nov26)    din  76 | ausat   6.4 jodi | 0.878 guna (+/- 0.435)
+   Dost               Tune (Dec24-Aug26)   din 618 | ausat  61.3 jodi | 0.990 guna (+/- 0.032)
+   Dost               Check (Sep-Nov26)    din  87 | ausat  60.7 jodi | 0.960 guna (+/- 0.086)
+   Baar               Tune (Dec24-Aug26)   din 618 | ausat  11.0 jodi | 0.865 guna (+/- 0.114)
+   Baar               Check (Sep-Nov26)    din  87 | ausat  11.0 jodi | 0.808 guna (+/- 0.304)

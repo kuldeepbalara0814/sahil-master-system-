@@ -1,7 +1,7 @@
 """Auto paper pockets (patterns/015_auto_pockets/README.md). Sirf KAGAZ ka hisaab, asli paisa nahi.
 
 Har tarah ki list ka apna Rs 10,000 ka pocket, ek hi niyam (Meri Window wala): har jodi par FB Rs 10, na aaye to GB Rs 15, GL Rs 20, DS Rs 25;
-jis game me aaye wahin us din ruk. Milta hai stake ka 95 guna (40 ya zyada jodi par 90 guna).
+jis game me aaye wahin us din ruk. Milta hai stake ka 95 guna (list kitni bhi badi ho).
 Tokri us din ke subah ke scan (DS ke baad) par ek baar LOCK; result aane ke baad bani tokri (late) ginti me nahi.
 Ginti START se; balance chalta rehta hai (mahine ka closing = agle mahine ka opening). data/pockets.json kabhi kaata nahi jata."""
 import datetime as dt

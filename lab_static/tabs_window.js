@@ -226,7 +226,7 @@ tabs.meri=async function(root){
   el("ul",{class:"small",style:"margin:0;padding-left:18px"},[
    "Kya hai: do chhoti tokri (Naksha ki naye pattern wali jodi, aur Top 30 jodi). Har tokri ka alag kagaz ka pocket, har ek Rs 10,000.",
    "Ladder: pehle FB par har jodi Rs 10; na aaye to GB par Rs 15; na aaye to GL par Rs 20; na aaye to DS par Rs 25. Jis game me hit aaya, us din wahin ruk jao.",
-   "Udaharan: 20 jodi hon to FB par Rs 200, GB par Rs 300, GL par Rs 400, DS par Rs 500. Hit par har jodi ka 95 guna (40 ya zyada jodi par 90 guna).",
+   "Udaharan: 20 jodi hon to FB par Rs 200, GB par Rs 300, GL par Rs 400, DS par Rs 500. Hit par har jodi ka 95 guna (list kitni bhi badi ho).",
    `Tokri roz ke pehle scan me lock ho jati hai, baad me nahi badalti. Pocket ki ginti ${dm(w.start)} se.`,
    "Ye sirf kagaz ka research hai. Software dikhata hai, faisla aapka."].map(x=>el("li",{style:"margin:4px 0"},x)))));
 };

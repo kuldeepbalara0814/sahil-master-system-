@@ -1,7 +1,7 @@
 """Paper trading (kalpnik paisa). Koi asli paisa nahi.
 
 Ledger = ek JSON: {"capital": 10000, "bets": [...]}.  Har bet: strategy, date, game, number, stake, status.
-Jeet: stake x 95 (agar us game me us din 40 se kam alag number khele) warna x 90. Net = stake x (mult-1).
+Jeet: stake x 95 (har haal me 95 guna; user ka niyam, 29 Nov 2026). Net = stake x 94.
 Stake hamesha 5 ke multiple (min 5).
 """
 import datetime as dt
@@ -15,6 +15,9 @@ STRATEGIES = {
     "list10": "10 number ki list (har game se pehle, aaj ke pehle ke result dekh kar)",
     "manual": "Meri apni pick",
 }
+
+
+PAYOUT = 95                    # har bet par, list kitni bhi badi ho
 
 
 def new_ledger(capital=10000):
@@ -45,15 +48,12 @@ def place(ledger, strategy, date, game, number, stake=5):
 def settle(ledger, rows):
     """Jo bet ka result aa chuka use jeet/haar likho. Kitni settle hui."""
     res = {d.isoformat(): R for d, R, _ in rows}
-    distinct = {}
-    for b in ledger["bets"]:
-        distinct.setdefault((b["strategy"], b["date"], b["game"]), set()).add(b["number"])
     n = 0
     for b in ledger["bets"]:
         if b["status"] != "pending" or b["date"] not in res:
             continue
         r = res[b["date"]][data.GAMES.index(b["game"])]
-        mult = 95 if len(distinct[(b["strategy"], b["date"], b["game"])]) < 40 else 90
+        mult = PAYOUT
         b["result"] = r
         if b["number"] == r:
             b["status"], b["net"] = "win", b["stake"] * (mult - 1)
@@ -114,8 +114,7 @@ def summary(ledger, strategy=None):
         x["bets"] += 1
         x["wins"] += b["status"] == "win"
         x["net"] += b["net"]
-    net90 = sum(b["stake"] * 89 if b["status"] == "win" else -b["stake"] for b in done)   # worst-case: 90x payout par
-    return {"bets": len(done), "pending": len(bets) - len(done), "wins": len(wins), "roi_90x": (net90 / staked) if staked else 0.0,
+    return {"bets": len(done), "pending": len(bets) - len(done), "wins": len(wins),
             "hit_pct": (len(wins) / len(done)) if done else 0.0, "staked": staked, "net": net,
             "roi": (net / staked) if staked else 0.0, "capital_now": ledger["capital"] + net,
             "max_drawdown": dd, "curve": curve, "months": months}

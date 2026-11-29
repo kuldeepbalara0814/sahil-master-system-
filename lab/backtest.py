@@ -9,7 +9,7 @@ Idea (spec) ek chhota dict hai:
   on       ["FD","GB"..]   kin games me lagana hai
   days     None ya [0..6] (Somvar=0)
   window, topk   hot/cold ke liye
-Har number par Rs5. Payout 95 guna (40 se kam number) ya 90 guna. Koi bhi bet sirf us din tak ke data se banti hai (aage ka data nahi dekhta).
+Har number par Rs5. Payout hamesha 95 guna. Koi bhi bet sirf us din tak ke data se banti hai (aage ka data nahi dekhta).
 """
 import datetime as dt
 import math
@@ -177,7 +177,7 @@ def _stats(h, sel):
     trials = sum(b[2] for b in sel)
     hits = sum(b[3] for b in sel)
     cost = sum(b[2] * STAKE for b in sel)
-    ret = sum(STAKE * (95 if b[2] < 40 else 90) * b[3] for b in sel)
+    ret = sum(STAKE * 95 * b[3] for b in sel)
     hit = hits / trials if trials else 0.0
     lo, hi = monitor.wilson(hits, trials)
     return {"bets": n_bets, "numbers": trials, "hits": hits, "hit_pct": hit, "ci_low": lo, "ci_high": hi,

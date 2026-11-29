@@ -1,0 +1,74 @@
+din 705 | scan galti 0
+
+== PATTERN
+group                              item-din | Tune seedha guna (+/-) | kahin bhi | Check seedha | din | pass% | lambi pass | lambi fail | 2+fail baar | THAPPA
+Dana-Farak                             5971 | 0.98 (+/-0.07) | 0.98 | 0.91 | 705 |  58 |  10 |   8 |  73 | random jaisa
+Family                                 1294 | 1.02 (+/-0.13) | 1.04 | 1.02 | 637 |  43 |   6 |  11 |  89 | random jaisa
+Jodi-Copy                               362 | 1.19 (+/-0.27) | 1.19 | 1.25 | 295 |  21 |   3 |  16 |  38 | random jaisa
+Naksha                                 7938 | 0.92 (+/-0.16) | 1.13 | 1.10 | 705 |  41 |   7 |  10 |  94 | random jaisa
+Naksha-Rashi 2b                       30692 | 1.02 (+/-0.02) | 1.00 | 1.03 | 705 | 100 | 705 |   0 |   0 | random jaisa
+Steps 007                              3332 | 1.23 (+/-0.24) | 1.19 | 1.11 | 647 |  24 |   5 |  22 |  99 | random jaisa
+
+== NAKSHA lambai
+group                              item-din | Tune seedha guna (+/-) | kahin bhi | Check seedha | din | pass% | lambi pass | lambi fail | 2+fail baar | THAPPA
+Naksha 10 line                         1538 | 0.97 (+/-0.36) | 1.29 | 1.64 | 642 |  19 |   2 |  22 |  82 | random jaisa
+Naksha 12 line                         1806 | 0.89 (+/-0.34) | 1.05 | 1.46 | 674 |  19 |   3 |  18 |  83 | random jaisa
+Naksha 15 line                         2101 | 0.94 (+/-0.31) | 1.06 | 0.46 | 671 |  22 |   5 |  19 |  90 | random jaisa
+Naksha 18 line                         2493 | 0.88 (+/-0.28) | 1.13 | 1.13 | 694 |  27 |   7 |  18 |  86 | random jaisa
+
+== NAKSHA app ka thappa
+group                              item-din | Tune seedha guna (+/-) | kahin bhi | Check seedha | din | pass% | lambi pass | lambi fail | 2+fail baar | THAPPA
+Naksha app-kamzor                      7896 | 0.92 (+/-0.16) | 1.12 | 1.11 | 705 |  41 |   7 |  10 |  94 | random jaisa
+
+== NAKSHA rank
+group                              item-din | Tune seedha guna (+/-) | kahin bhi | Check seedha | din | pass% | lambi pass | lambi fail | 2+fail baar | THAPPA
+Naksha rank 1-3                        2141 | 0.95 (+/-0.30) | 1.29 | 0.93 | 643 |  21 |   4 |  30 |  80 | random jaisa
+Naksha rank 4-6                        1997 | 0.92 (+/-0.31) | 1.11 | 1.42 | 663 |  20 |   4 |  18 |  86 | random jaisa
+Naksha rank 7+                         3800 | 0.89 (+/-0.23) | 1.04 | 1.03 | 702 |  29 |   5 |  15 | 101 | random jaisa
+
+== NAKSHA kitne jode (step)
+group                              item-din | Tune seedha guna (+/-) | kahin bhi | Check seedha | din | pass% | lambi pass | lambi fail | 2+fail baar | THAPPA
+Naksha step 2                           857 | 1.40 (+/-0.50) | 1.24 | 0.00 | 412 |  12 |   3 |  37 |  36 | random jaisa
+Naksha step 3                          2502 | 0.66 (+/-0.28) | 1.09 | 1.68 | 665 |  19 |   4 |  22 |  81 | KAMZOR
+Naksha step 4                          2273 | 0.76 (+/-0.30) | 1.05 | 1.08 | 656 |  19 |   3 |  23 |  85 | random jaisa
+Naksha step 5+                         2161 | 1.16 (+/-0.29) | 1.16 | 1.06 | 655 |  23 |   5 |  15 |  85 | random jaisa
+
+== RASHI 2b lambai
+group                              item-din | Tune seedha guna (+/-) | kahin bhi | Check seedha | din | pass% | lambi pass | lambi fail | 2+fail baar | THAPPA
+2b 10 line                             7041 | 0.97 (+/-0.06) | 0.99 | 0.99 | 705 |  96 |  80 |   1 |   0 | random jaisa
+2b 12 line                             7498 | 1.05 (+/-0.05) | 1.01 | 1.05 | 705 |  98 | 166 |   2 |   1 | MAZBOOT
+2b 15 line                             7955 | 1.01 (+/-0.04) | 1.00 | 1.10 | 705 |  99 | 223 |   1 |   0 | random jaisa
+2b 18 line                             8198 | 1.03 (+/-0.04) | 1.00 | 1.00 | 705 | 100 | 705 |   0 |   0 | random jaisa
+
+== RASHI 2b app ka thappa
+group                              item-din | Tune seedha guna (+/-) | kahin bhi | Check seedha | din | pass% | lambi pass | lambi fail | 2+fail baar | THAPPA
+2b app-kamzor                         30392 | 1.02 (+/-0.02) | 1.00 | 1.03 | 705 | 100 | 705 |   0 |   0 | random jaisa
+2b app-mazboot                           41 | 0.97 (+/-0.59) | 1.01 | 1.35 |  34 |  59 |   5 |   3 |   4 | random jaisa
+2b app-theek                            259 | 1.27 (+/-0.24) | 1.04 | 1.38 | 193 |  64 |   9 |   4 |  19 | MAZBOOT
+
+== FAMILY roop
+group                              item-din | Tune seedha guna (+/-) | kahin bhi | Check seedha | din | pass% | lambi pass | lambi fail | 2+fail baar | THAPPA
+Family seedha                           648 | 0.96 (+/-0.18) | 0.98 | 1.25 | 490 |  32 |   4 |  12 |  76 | random jaisa
+Family ulta                             646 | 1.08 (+/-0.18) | 1.10 | 0.81 | 479 |  37 |   5 |  10 |  70 | random jaisa
+
+== DANA kism
+group                              item-din | Tune seedha guna (+/-) | kahin bhi | Check seedha | din | pass% | lambi pass | lambi fail | 2+fail baar | THAPPA
+Dana farak                             2386 | 1.13 (+/-0.11) | 1.13 | 1.04 | 685 |  39 |   4 |  11 | 100 | MAZBOOT
+Dana gap                               2793 | 0.81 (+/-0.14) | 0.81 | 0.62 | 684 |  20 |   4 |  20 |  91 | KAMZOR
+Dana same                               792 | 0.89 (+/-0.14) | 0.89 | 0.92 | 498 |  27 |   3 |  28 |  75 | random jaisa
+
+== STEPS box
+group                              item-din | Tune seedha guna (+/-) | kahin bhi | Check seedha | din | pass% | lambi pass | lambi fail | 2+fail baar | THAPPA
+Steps 10 box                           1162 | 1.32 (+/-0.41) | 1.29 | 1.34 | 548 |  17 |   3 |  26 |  70 | random jaisa
+Steps 12 box                           1496 | 1.14 (+/-0.36) | 1.11 | 1.12 | 597 |  18 |   3 |  27 |  77 | random jaisa
+Steps 8 box                             674 | 1.26 (+/-0.51) | 1.19 | 0.59 | 455 |  14 |   3 |  26 |  56 | random jaisa
+
+== BUG JAANCH
+  copy: hu-ba-hu dohra item (extra vote): 5
+  dana: hu-ba-hu dohra item (extra vote): 611
+  dana: khatam (end < aaj) fir bhi vote: 87
+  ek hi id do baar: 0
+  family: hu-ba-hu dohra item (extra vote): 50
+  naksha2: hu-ba-hu dohra item (extra vote): 4721
+  naksha: hu-ba-hu dohra item (extra vote): 2762
+  steps: hu-ba-hu dohra item (extra vote): 1227

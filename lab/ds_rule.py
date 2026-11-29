@@ -10,7 +10,7 @@ from . import data
 START = dt.date(2026, 11, 24)        # forward test yahin se (isse pehle ka sab itihaas)
 LAGS = (2, 3, 4, 5)                  # "four" rule; lag 1 (abhi nikla number) chhodte hain
 MODES = {"one": (2,), "four": LAGS}
-PAYOUT = 95                          # 40 se kam number par 95 guna
+PAYOUT = 95                          # hamesha 95 guna
 STAKE = 30                           # rupaye per number per din (user ne kaha: roz 30 Rs)
 CAPITAL = 10000                      # kagaz ki shuruaati raqam
 HORIZON = 90

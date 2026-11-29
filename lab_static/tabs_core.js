@@ -133,7 +133,7 @@ async paper(m){
   const mrows=Object.entries(s.months).sort().slice(-6).reverse();
   m.append(el("div",{class:"card"},el("h2",{},fb(names[k])),el("div",{class:"row"},
    el("div",{},el("div",{class:"mut"},"Poori bet"),el("b",{},s.bets+" + "+s.pending+" baaki")),el("div",{},el("div",{class:"mut"},"Jeet"),el("b",{},s.wins+" ("+pct(s.hit_pct,2)+")")),
-   el("div",{},el("div",{class:"mut"},"Net"),el("b",{class:s.net>=0?"ok":"bad"},(s.net>=0?"+":"")+s.net+" Rs")),el("div",{},el("div",{class:"mut",title:"Net asli payout ka hai (40 se kam number ki list par 95x, warna 90x). 90x wala ROI sabse kharab hisaab dikhane ke liye hai."},"ROI (95x / 90x par)"),el("b",{class:s.roi>=0?"ok":"bad"},pct(s.roi)+(s.roi_90x!=null?" / "+pct(s.roi_90x):""))),
+   el("div",{},el("div",{class:"mut"},"Net"),el("b",{class:s.net>=0?"ok":"bad"},(s.net>=0?"+":"")+s.net+" Rs")),el("div",{},el("div",{class:"mut",title:"Har jeet par 95 guna."},"ROI (95 guna)"),el("b",{class:s.roi>=0?"ok":"bad"},pct(s.roi))),
    el("div",{},el("div",{class:"mut"},"Ab ka paisa"),el("b",{},s.capital_now+" Rs")),el("div",{},el("div",{class:"mut"},"Sabse badi giraavat"),el("b",{},s.max_drawdown+" Rs"))),
    s.curve.length?svg:el("p",{class:"mut"},"Abhi settle hui bet nahi."),
    mrows.length?el("table",{},el("thead",{},el("tr",{},["Mahina","Bet","Jeet","Net"].map(x=>el("th",{},x)))),el("tbody",{},mrows.map(([mm,v])=>el("tr",{},el("td",{},mm),el("td",{},v.bets),el("td",{},v.wins),el("td",{class:v.net>=0?"ok":"bad"},v.net))))):null))}

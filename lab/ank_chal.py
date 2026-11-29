@@ -165,7 +165,7 @@ def view(rows):
             "breakeven": round(100 * BREAKEVEN, 2), "today": today, "lines": lines, "last90": scoreboard(rows, 90), "forward": fw,
             "balance": round(bal, 1), "ledger": led[-30:][::-1],
             "picks_rate": round(100 * stats(rows)["PICKS"]["rate"], 2),
-            "warning": "Ye ank-level asar hai: DS ka dahai ank (~12.2%) aur ikai ank (~12.7%) alag-alag, 2 draw pehle jaise aate hain (random 10%). Dono aapas me alag-alag (independent) hain: dono ek saath 1.55% = 12.2% x 12.7%, yaani number ka lag-2 repeat isi ka jod hai. DS andar/bahar aur FB andar alag line hain. Chuni hui line 2013-19 me chuni, 2020-26 me parakhi; asli sabut sirf 24 Nov 2026 se ka record. 9.5x par katauti/limit se asli fayda kam ho sakta hai; 9x par break-even 11.11%. 90 din me kuch sabit nahi hota."}
+            "warning": "Ye ank-level asar hai: DS ka dahai ank (~12.2%) aur ikai ank (~12.7%) alag-alag, 2 draw pehle jaise aate hain (random 10%). Dono aapas me alag-alag (independent) hain: dono ek saath 1.55% = 12.2% x 12.7%, yaani number ka lag-2 repeat isi ka jod hai. DS andar/bahar aur FB andar alag line hain. Chuni hui line 2013-19 me chuni, 2020-26 me parakhi; asli sabut sirf 24 Nov 2026 se ka record. 9.5x par katauti/limit se asli fayda kam ho sakta hai; 90 din me kuch sabit nahi hota."}
 
 
 def scan(rows, asof=None):

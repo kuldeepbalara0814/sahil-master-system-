@@ -10,7 +10,7 @@
 Us din (play_date) ka **pehla scan** tokri bana kar lock kar deta hai. Baad ke scan (jab result aa jaye) tokri nahi badalte, taaki result dekh kar tokri na badle. Tokri `window_log.json` me jati hai (sirf yahi state).
 
 ## Ladder (har jodi par Rs)
-FB par Rs 10; na aaye to GB par Rs 15; na aaye to GL par Rs 20; na aaye to DS par Rs 25. Jis game me hit aaya, us din wahin STOP. Hit par 95 guna per jodi (40 ya zyada jodi par 90 guna).
+FB par Rs 10; na aaye to GB par Rs 15; na aaye to GL par Rs 20; na aaye to DS par Rs 25. Jis game me hit aaya, us din wahin STOP. Hit par 95 guna per jodi (list kitni bhi badi ho).
 Udaharan: 20 jodi => FB Rs 200, GB Rs 300, GL Rs 400, DS Rs 500 (sabse zyada Rs 1,400).
 
 ## Do pocket

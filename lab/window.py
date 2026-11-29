@@ -13,7 +13,7 @@ Hisaab 'rows' (site ka poora result) aur hath se dale result (manual_results.jso
 """
 import datetime as dt
 
-from . import data, rank
+from . import data, paper as paper_mod, rank
 
 START = dt.date(2026, 11, 25)           # pehla poora din jiski tokri subah ke scan me bani (24 Nov ki tokri result ke baad bani, isliye nahi ginte)
 CAPITAL = 10000
@@ -127,7 +127,7 @@ def numbers_of(day, pocket):
 
 
 def _mult(count):
-    return 95 if count < 40 else 90                                # paper.settle jaisa hi niyam
+    return paper_mod.PAYOUT                                        # har haal me 95 guna (paper jaisa)
 
 
 def _results(rows_by_date, manual, date):

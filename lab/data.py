@@ -13,8 +13,7 @@ GAMES = ("FD", "GB", "GL", "DS")
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA_FILE = os.environ.get("LAB_DATA_FILE", os.path.join(os.path.dirname(HERE), "data", "results.csv"))
 HEADER = ["date", "fd", "gb", "gl", "ds", "source"]
-BREAKEVEN_95 = 1 / 95          # 40 se kam number par 95 guna
-BREAKEVEN_90 = 1 / 90
+BREAKEVEN_95 = 1 / 95          # jodi par hamesha 95 guna
 
 
 def parse_date(s):

@@ -19,6 +19,7 @@
 - `015_auto_pockets`: 015 Auto paper pockets (user, 27 Nov 2026)  -- sirf KAGAZ, asli paisa nahi
 - `016_connector`: 016 Claude connector (MCP)  -- KAGAZ KA KALPNIK PUZZLE KHEL
 - `017_roz_ka_card`: 017 Roz ka card  -- KAGAZ KA KALPNIK PUZZLE (paper test)
+- `018_merit_sudhar`: 018 Merit (30 jodi) sudhar: 29 Nov 2026 ka din-bhar ka note  [KUCH BHI PUSH NAHI - aakhir me user tay karega]
 
 ## Code (har file ka kaam)
 
@@ -100,9 +101,8 @@
 - `tests/test_paper.py`: 7 test
 - `tests/test_server.py`: 8 test
 
-## HANDOFF ke aakhri faisle (kul 84)
+## HANDOFF ke aakhri faisle (kul 85)
 
-- 73. Auto paper pockets (user, 27 Nov 2026):
 - 74. 3 bug (bahari jaanch, 27 Nov, maine verify ki):
 - 75. 28 Nov 2026:
 - 76. 30 jodi ki parakh ka niyam tay (user ki haan, 28 Nov 2026):
@@ -114,3 +114,4 @@
 - 82. "Koi bhi AI bina bataye samajh sake" + 3-2-1 backup (user, 28 Nov 2026: "itni mehnat se app bani, kal kuch ho to sab suru se batana possible nahi"):
 - 83. GitHub panna + branch ka tareeka (user, 28 Nov 2026: "open source, jaise git par diya hota hai, naksha ke photo; engineer ki tarah branch"):
 - 84. first_seen backfill (bahari AI jaanch, 28 Nov 2026; maine verify ki):
+- 85. Payout hamesha 95 guna (user, 29 Nov 2026: "95 guna milta hai, 90 nahi; sab jagah 95"):

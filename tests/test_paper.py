@@ -32,14 +32,14 @@ class PaperTests(unittest.TestCase):
         self.assertEqual((s["bets"], s["wins"], s["pending"]), (2, 1, 1))
         self.assertEqual(s["net"], 5 * 94 - 10)       # 95 guna -> net 94 x stake
 
-    def test_payout_drops_to_90_with_40_numbers(self):
+    def test_payout_stays_95_with_40_numbers(self):
         L = paper.new_ledger()
         for n in range(40):
             paper.place(L, "manual", "2026-01-03", "FD", n, 5)
         paper.place(L, "manual", "2026-01-03", "FD", 30, 5)            # 30 pehle se hai -> dobara nahi
         paper.settle(L, rows3())
         win = [b for b in L["bets"] if b["status"] == "win"][0]
-        self.assertEqual(win["net"], 5 * 89)                           # 40 number -> 90 guna
+        self.assertEqual(win["net"], 5 * 94)                           # 40 number par bhi 95 guna
 
     def test_auto_place_counts_and_play_date(self):
         rows = [r for r in data.load() if r[0] <= D(2026, 11, 19)]

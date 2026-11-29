@@ -17,7 +17,7 @@ Roz 8 baar apne aap fetch + scan (IST): FB result ke baad 6:45 pm (retry 7:15), 
 - **Active:** upar "Aaj ka saar" (aaj ke DS number aur ank), hath se result dalna, DS rule ka kagaz ka khata, DS ank (009) card, jo pattern abhi chal rahe hain, pichle 1-3 din ke PASS aur "Hit hue map", 30 din ka scoreboard.
 - **Aaj ki List:** har game ki 10 number ki list, single jodi, dost jodi, DS ka apna rule (008) ke number. Yahan se paper bet lagti hai.
 - **Pattern Scan:** sab pattern aaj kya bana rahe hain. Har pattern ka number (Pattern 01...), "Kholo (rang me dekho)", Excel download, "Dekh liya" tick, "Edit karo".
-- **Paper Trading:** kalpnik paisa (Rs 10,000). 4 khate alag chalte hain: list10, list10s, single, manual. Ek hi number kayi khate me aa sakta hai, wo duplicate nahi hai. Payout 95 guna (40 se kam number ki list), warna 90 guna.
+- **Paper Trading:** kalpnik paisa (Rs 10,000). 4 khate alag chalte hain: list10, list10s, single, manual. Ek hi number kayi khate me aa sakta hai, wo duplicate nahi hai. Payout 95 guna (number ki list chhoti ho ya badi, farak nahi).
 - **Aur menu me:** Meri Window, Number Rank, Dost Khojo, Lab, Monitor, Record, Pattern, Din (Baar), Data, Guide.
 - **Meri Window:** apni chuni hui screen: aaj ke naye Naksha pattern ki jodi (copy ho sakti hai), Top 30 jodi (copy), "Pattern number se kholo" (kind chuno, number likho, rang wala chart aur Excel), aur do kagaz ki pocket (Rs 10,000 each).
 - **Number Rank:** aaj ke saare pattern ke vote se number ki ranking. Ek map = ek vote. Location ke hisaab se list (FB, GB, GL, DS, ALL) aur Copy button. Din (weekday, Baar) ki tokri me ho to +2. Dost: pichhli line ke har number ke 12 dost (5 hara, 4 peela, 3 narangi) teeno samay me; dost list me jitni baar aaye utne point (har baar 1).
@@ -39,13 +39,13 @@ Roz 8 baar apne aap fetch + scan (IST): FB result ke baad 6:45 pm (retry 7:15), 
 - **004 Baar Tokri:** din (weekday) ki tokri ka hint. Ye sirf highlight tool hai, DS par chalta nahi mila.
 - **005 Dana-Farak:** 4 din ke box me do number jinme dana 10/01 ka farak. 6 mahine me 91/236 pass, random ~89: yaani signal nahi, "yaad dilane wala tool".
 - **007 Puzzle-Steps:** 3 mahine ek lambi sheet: Step 1 (pichle se pichla mahina), Step 2 (pichla), Step 3 (abhi, adhura). Boundary = design ka dayra; link (repeat/cross/rashi) dono step me wahi hone chahiye; Step 3 me wahi number boundary ke andar kisi bhi location me aa jaye to PASS. Indicator ek laal cell (zaroori nahi). "?" box = aane wale din ka box.
-- **008 DS rule:** DS ke 2, 3, 4, 5 draw pehle wale exact number (4 number) roz. Asli hit lagbhag 1.4% vs break-even 1.05% (95 guna) / 1.11% (90 guna). Kagaz ka khata Rs 30 har number, 24 Nov 2026 se. 90 din me faisla nahi hota (~5 saal chahiye).
-- **009 Ank-Chal:** 2 draw pehle wale number ka ank (andar = dahai, bahar = ikayi) aaj usi game me usi jagah aaye to PASS. Sirf 3 line: DS andar, DS bahar, FB andar. Ye ek ANK (0-9) ka khel hai, jodi ka nahi: "DS andar 5" = DS ke sirf 50-59; "DS bahar 9" = 09, 19, ..., 99. Payout 9.5 guna, break-even 10.53% (9 guna par 11.11%). Hit lagbhag 12%. Andar aur bahar aapas me independent hain; number ka lag-2 repeat (1.55%) unka jod hai. Asli sabut sirf 24 Nov 2026 se ka record. Kagaz khata Rs 30 har ank.
+- **008 DS rule:** DS ke 2, 3, 4, 5 draw pehle wale exact number (4 number) roz. Asli hit lagbhag 1.4% vs break-even 1.05% (95 guna). Kagaz ka khata Rs 30 har number, 24 Nov 2026 se. 90 din me faisla nahi hota (~5 saal chahiye).
+- **009 Ank-Chal:** 2 draw pehle wale number ka ank (andar = dahai, bahar = ikayi) aaj usi game me usi jagah aaye to PASS. Sirf 3 line: DS andar, DS bahar, FB andar. Ye ek ANK (0-9) ka khel hai, jodi ka nahi: "DS andar 5" = DS ke sirf 50-59; "DS bahar 9" = 09, 19, ..., 99. Payout 9.5 guna, break-even 10.53%. Hit lagbhag 12%. Andar aur bahar aapas me independent hain; number ka lag-2 repeat (1.55%) unka jod hai. Asli sabut sirf 24 Nov 2026 se ka record. Kagaz khata Rs 30 har ank.
 
 ## Shabd
 - **Rashi/family:** number ka ank +-5 (aur palat) wale group; 15 family. **Palat:** 41 ka 14. **Jodi:** 2 ank ka number (00-99). **Ank:** ek digit.
 - **Flat:** usi din alag location. **Standing:** usi location alag din. **Duri (gap):** do cell ke beech ka samay (Excel ke box ginke). **Boundary:** pehle se aakhri cell tak (dono sire samet). **Link:** repeat, cross ya rashi ka jod. **Step 1-4:** pehla design, uski copy, adhura aage ka, aur aage.
-- **Break-even:** itna hit-rate chahiye tab kharcha nikle: jodi par 1.05% (95x) / 1.11% (90x); ank par 10.53% (9.5x).
+- **Break-even:** itna hit-rate chahiye tab kharcha nikle: jodi par 1.05% (95x); ank par 10.53% (9.5x).
 
 ## Research ki saaf baatein (imaandari)
 - FB, GB, GL (2013 ke baad) lagbhag random hain. DS me kuch asli asar hai: 2-5 draw pehle wala number dobara aana (lagbhag 1.4%), aur dahai/ikai ank 2 draw pehle jaisa (lagbhag 12%).

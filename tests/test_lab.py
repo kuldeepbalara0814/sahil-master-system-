@@ -461,8 +461,8 @@ class ScannerTests(unittest.TestCase):
         self.assertGreater(n_old, 3)
 
 
-class Roi90Tests(unittest.TestCase):
-    def test_roi_90x_worst_case(self):
+class Payout95Tests(unittest.TestCase):
+    def test_roi_uses_95_only(self):
         from lab import paper
         led = paper.new_ledger(1000)
         for i, (st, net) in enumerate([("win", 5 * 94), ("loss", -5), ("loss", -5), ("pending", None)]):
@@ -470,8 +470,7 @@ class Roi90Tests(unittest.TestCase):
         s = paper.summary(led, "single")
         self.assertEqual((s["bets"], s["pending"], s["wins"]), (3, 1, 1))
         self.assertAlmostEqual(s["roi"], (470 - 10) / 15)               # 95x: 5*94 - 5 - 5 par 15 staked
-        self.assertAlmostEqual(s["roi_90x"], (5 * 89 - 10) / 15)        # 90x worst-case
-        self.assertLess(s["roi_90x"], s["roi"])
+        self.assertNotIn("roi_90x", s)                                   # 90 guna ka koi hisaab nahi
 
 
 class FriendsLastDayTests(unittest.TestCase):
@@ -713,7 +712,7 @@ class WindowTests(unittest.TestCase):
         p = window.ladder_day(nums, {"FB": 1}, 10000)                                      # GB ka result abhi nahi
         self.assertEqual((p["status"], p["net"], p["next"]["game"]), ("pending", -20, "GB"))
         self.assertEqual(window.ladder_day([], {"FB": 1}, 10000)["status"], "nothing")
-        self.assertEqual(window.ladder_day(list(range(40)), {"FB": 0}, 10000)["mult"], 90)  # 40 ya zyada jodi par 90x (paper jaisa)
+        self.assertEqual(window.ladder_day(list(range(40)), {"FB": 0}, 10000)["mult"], 95)  # user: badi list par bhi 95 guna
 
     def test_ladder_low_balance_stops(self):
         from lab import window

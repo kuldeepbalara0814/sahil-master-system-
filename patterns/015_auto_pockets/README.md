@@ -4,7 +4,7 @@ User: "30 jori ka auto jaisa har tarah ki list ka alag 10000 pocket, roz apne aa
 
 - **Kahan:** Monitor tab ke upar (index), "Kholo" se din-wise hisaab, "Excel statement download".
 - **Pocket:** 30 jodi, Dost 30, Baar, Rashi (Naksha-Rashi) 30, Naksha naye, Naksha sab (naye + pehle bane), Card 007, Family, Dana-Farak, Jodi-Copy, aur **Random 30 (tulna)**. Har ek Rs 10,000.
-- **Niyam (Meri Window wala):** har jodi par FB 10, GB 15, GL 20, DS 25; hit par us din ruk; milta hai 95 guna (40+ jodi par 90).
+- **Niyam (Meri Window wala):** har jodi par FB 10, GB 15, GL 20, DS 25; hit par us din ruk; milta hai 95 guna (hamesha).
 - **Tokri:** subah DS ke scan par ek baar lock; result ke baad bani tokri nahi ginti.
 - **Shuru:** 01 Dec 2026. Balance chalta rehta hai, isliye mahine ka closing = agle mahine ka opening. Paisa kam pade to wo din "paisa kam" likha jata hai (apne aap naya paisa nahi judta).
 - **Random ummeed:** utni jodi random hoti to kitne din hit hota. Hit din isse zyada na ho to fayda saabit nahi.
