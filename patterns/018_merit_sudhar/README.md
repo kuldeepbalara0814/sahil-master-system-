@@ -399,6 +399,12 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 - Meri nazar: unki sheet ka step 3 khud ulta kram hai (13 GB 03 May, 13 FD 04 May, phir 31 DS 04 May).
   ➜ **Sujhav:** Dono disha ko alag-alag ginna (seedha / ulta), har ek random ke muqable; niyam user ki haan ke baad hi code me.
 
+#### AF-2: User ke jawab + sheet dobara (pehle wali meri jodi galat thi)
+- User: shabd pehle sikhaye ja chuke (GLOSSARY/002/003): standing = same column agle din; cross = agle din doosra column (aankh ka naam, zaroori nahi). Step 1-2 me gap nahi, isliye beech me gap allowed nahi (poori row khali = step ki shart toot gayi). Ulte kram me intezar sirf agle din, kisi bhi location.
+- Sahi jodi (har step 3 lagatar line): s1 13(21 Apr GL), 81(22), 81(23). s2 13(27 DS), 12(28), 12(29). s3 ULTA 13(03 May GB), 13(04), 31(05 DS). s4 31(04 DS), 76(05 GL), 67(06 DS). Pehle maine s3 me 04 May wala 31 aur s4 me 05 May wala 31 jod diya tha - galat.
+- Niyam (meri samajh): seedha = indicator (din n) -> number X (n+1) -> X/palat (n+2); ulta = X (n) -> X/palat (n+1) -> indicator (n+2); game koi bhi; indicator = wo number/palat jo step 1 aur 2 dono me jodi ke saath aaya.
+  ➜ **Sujhav:** Haan milne par seedha aur ulta alag-alag, sab dino par random ke muqable parkho.
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
