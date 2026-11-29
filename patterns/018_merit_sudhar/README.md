@@ -410,6 +410,11 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 - ⭐ Step 1 akele me 13 -> 81, 81 ko "rashi" bhi keh sakte ho (81, 13 ki rashi me hai - sahi hai). Par pattern hamesha MIRROR do cheezon se banta hai: 2 step dekhkar 3rd khelte hai. Step 2 (13 -> 12, 12) aaya to pata chala rashi nahi, ye JODI hai jo koi bhi number ho sakti hai; 13 MUKHIYA/indicator hai jo sab step me hai.
   ➜ **Sujhav:** Code me yahi tareeka: ek step se niyam mat banao; sirf wahi baat rakho jo step 1 aur 2 dono me sach ho; step 3 uski parakh. Ek sheet par ek hi pattern dikhao.
 
+- User (22:15): "haan, niyam aise hi banayein, tabhi ye seekh kar apne aap bana payega; par pehle se jo chal raha hai use na bigado; sab branch alag-alag rakhna."
+  - Seekhne wala code branch `naksha-seekh` me banega (app aur Naksha/30 jodi nahi chhedega); main/push wali branch me user ki haan ke bina nahi.
+  - Baaki 2 sawal (abhi/baad me): step 3 fail ho to pattern band? step ke beech zyada se zyada kitni line?
+  ➜ **Sujhav:** Pehle tarika 2 aur 3 samajh lein, phir teeno ke liye ek saath ye sawal.
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
