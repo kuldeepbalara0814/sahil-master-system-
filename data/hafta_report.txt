@@ -1,0 +1,43 @@
+HAFTA JAANCH - 28 Nov 2026 tak (guna 1.00 = random; ladi pichle 6 mahine ki; sirf kagaz ka puzzle)
+
+haal wali 30
+  din 544 | 8 hafte 1.02 | 6 mahine 1.05 | 1 saal 1.07 | random jaisa
+  lambi pass 8 | lambi fail 2 | abhi lagatar 6 pass
+murda (3 din, palat)
+  din 544 | 8 hafte 1.08 | 6 mahine 1.07 | 1 saal 1.09 | random jaisa
+  lambi pass 7 | lambi fail 4 | abhi lagatar 1 fail
+baar ki jodi
+  din 544 | 8 hafte 0.74 | 6 mahine 0.83 | 1 saal 0.78 | random jaisa
+  lambi pass 3 | lambi fail 13 | abhi lagatar 1 fail
+lock: 30 jodi
+  din 5 | 8 hafte 1.00 | 6 mahine 1.00 | 1 saal 1.00 | data kam
+  lambi pass 5 | lambi fail 0 | abhi lagatar 5 pass
+lock: dost
+  din 1 | 8 hafte 0.00 | 6 mahine 0.00 | 1 saal 0.00 | data kam
+  lambi pass 0 | lambi fail 1 | abhi lagatar 1 fail
+lock: rashi
+  din 1 | 8 hafte 0.83 | 6 mahine 0.83 | 1 saal 0.83 | data kam
+  lambi pass 1 | lambi fail 0 | abhi lagatar 1 pass
+lock: family
+  din 1 | 8 hafte 2.08 | 6 mahine 2.08 | 1 saal 2.08 | data kam
+  lambi pass 1 | lambi fail 0 | abhi lagatar 1 pass
+lock: dana
+  din 1 | 8 hafte 0.00 | 6 mahine 0.00 | 1 saal 0.00 | data kam
+  lambi pass 0 | lambi fail 1 | abhi lagatar 1 fail
+lock: baar
+  din 1 | 8 hafte 0.00 | 6 mahine 0.00 | 1 saal 0.00 | data kam
+  lambi pass 0 | lambi fail 1 | abhi lagatar 1 fail
+lock: naksha
+  din 1 | 8 hafte 1.47 | 6 mahine 1.47 | 1 saal 1.47 | data kam
+  lambi pass 1 | lambi fail 0 | abhi lagatar 1 pass
+lock: naksha_sab
+  din 1 | 8 hafte 0.78 | 6 mahine 0.78 | 1 saal 0.78 | data kam
+  lambi pass 1 | lambi fail 0 | abhi lagatar 1 pass
+lock: card007
+  din 1 | 8 hafte 0.00 | 6 mahine 0.00 | 1 saal 0.00 | data kam
+  lambi pass 0 | lambi fail 1 | abhi lagatar 1 fail
+lock: random
+  din 1 | 8 hafte 1.67 | 6 mahine 1.67 | 1 saal 1.67 | data kam
+  lambi pass 1 | lambi fail 0 | abhi lagatar 1 pass
+
+BADLAV KA ISHARA: koi nahi
