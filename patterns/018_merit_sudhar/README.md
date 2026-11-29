@@ -547,6 +547,19 @@ User: AI review ke in sawalon (research/reviews/2026-11-29_sawal_jawab.txt: 1-20
 
 > User (30 Nov ~01:05): "2 fail lagatar ho to ruko"; guide me jodi/paisa/unit aur percent profit ka asli hisaab aasaan bhasha me; sab ijazat di, 5 baje tak push, zaruri pehle, baaki pending (na ho paye to ok). KAL: README me note karwayi har baat ek-ek karke jaanchenge - kya hua, kya nahi, bug bhi; kuch na chhute.
 
+### AI. RAAT KA AAKHRI HAAL aur KAL KI SOOCHI (30 Nov ~01:20)
+**Live (main 2b5111b; CI test+browser pass):** 95 guna; hafta tracker; haal30 pocket; Dana bug; Dost sheet; Current 3 Month Pattern niyam (adha); 13 pocket Rs 15,000; doosra paimana; haal30 balance shart hati; rukne ka niyam 2 fail; **Samajh** tab; **Testing** tab (4 pocket).
+
+**KAL (user: "ek-ek point check karenge, kya hua kya nahi, bug bhi; kuch na chhute"):**
+1. Subah scan ke baad: 1 Dec ki 13 pocket lock hui? Testing tab ki aaj ki list; data/hafta_report.txt.
+2. Agent se is README ke A se AI tak har point: ho gaya / baaki / galat; saboot ke saath. Excel banane wale scripts me khud-jaanch.
+3. Phone par Samajh aur Testing tab user dekhe (rendering sirf nakli DOM aur CI se jaancha, aankh se nahi).
+4. Bug baaki: pocket "paisa kam" din ginti me nahi (O5); scripts/puzzle_pattern.py purani.
+5. Current 3 Month Pattern: chunne ki shart; family-hint se box?; tarika 3; khud naya roop khojna.
+6. Naksha par "random jaisa" likhna; Naksha shuffle test.
+7. Samajh me rupee ke udaharan aur kitab ke naam user ke saath dobara padhna.
+  ➜ **Sujhav:** Pehle 1, phir 2; naya kaam tab tak nahi.
+
 ## Badlav jo 30 Nov raat push hue (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
