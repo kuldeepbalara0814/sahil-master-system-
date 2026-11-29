@@ -452,6 +452,11 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 - Backtest ka dhancha (meri samajh, chala nahi): har din sirf pichhle 3 mahine (chal raha + 2) ki sheet; usme apne aap (family -> agli line number) jodi khojo; 2+ copy = zinda pattern; seedha/ulta agle din; 3 mahine se bahar gaya to khatam.
   ➜ **Sujhav:** Pehle ek mahine par user ke saath chala kar milaan (kya software wahi step pakadta hai jo user ko dikhte hai), tab 13 saal. Kitne zinda pattern roz bante hai, ye bhi ginna.
 
+#### AF-9: Khidki pakki (user, 29 Nov ~22:47)
+- Chal raha mahina HAMESHA + pichhle 2. Nov chal raha: Sep, Oct, Nov. Dec shuru hote hi Sep hata: Oct, Nov, Dec.
+- Maksad: har date par haath me "recipe" ho - roz number mile, warna fayda nahi.
+  ➜ **Sujhav:** Roz ka output aisa ho: kaunsa pattern zinda, uske step kis tarikh ko, seedha/ulta, aaj kya khelna, kyun. Kis din koi valid pattern na ho to saaf "aaj kuch nahi" likhe, zabardasti number na bhare.
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
