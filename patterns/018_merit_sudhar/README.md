@@ -486,6 +486,8 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 - Saajhe niyam: patterns/019_step_tarika.md. Naksha ka code nahi chheda.
   ➜ **Sujhav:** "Box poora mila" = baad me dikhna. Pass/fail ke liye pehle andaza likha jaye (indicator aate hi kya khelna), tab ginti.
 
+> ⭐ User (29 Nov ~23:50): "Excel matlab Excel, boundary matlab boundary, S1-S4 jaise maine banaye waise + jo sikhaya; seekhne ke baad apne man ki na chalao." (PDF/list dene se user ko 15 min Sarvam se Excel banana pada.) Ab: meri_tarah.py -> Download/Sahil_Meri_Tarah_29Nov.xlsx, sirf unka design.
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
