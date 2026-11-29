@@ -415,6 +415,15 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
   - Baaki 2 sawal (abhi/baad me): step 3 fail ho to pattern band? step ke beech zyada se zyada kitni line?
   ➜ **Sujhav:** Pehle tarika 2 aur 3 samajh lein, phir teeno ke liye ek saath ye sawal.
 
+#### AF-4: STEP PATTERN ke pakke niyam (user, 29 Nov ~22:25)
+1. Step 3 fail ho to pattern phir ban sakta hai: usi mahine, agle, ya 3 mahine tak; har agle mahine kamzor hota jata hai. User ka anubhav: step 3 "90% aayega hi".
+2. ⭐ PAKKA NIYAM: step 1 aur 2 pakadne se pehle PICHHLE 2-3 MAHINE dekho; wahi step pehle bana ho to jise step 1 samjha wo step 2 (ya aage) hai.
+3. 3 se zyada step bane to bhi dikhao; Excel me saaf note: step 1, step 2, step 3...
+4. Step se step ke beech line-duri aam taur par tay nahi; kahin duri hoti hai to wo bhi mayne rakhti hai.
+5. ⭐ DO ALAG CHEEZ: (A) NAKSHA (002) = purane saal/mahine ka dhancha naye mahine me, SAME DURI me wahi kaam; step ki ginti mayne nahi. (B) STEP PATTERN (tarika 1/2/3) = 1-3 mahine ki sheet par step 1,2,3; dono ke niyam mat milao.
+- Paimana (shakl_base.py): chune hue indicator ki 3-line shakl bina kisi pattern ke bhi agle ~1 mahine me 60%, ~3 mahine me 92% baar phir banti hai.
+  ➜ **Sujhav:** "90% aayega" sach lag sakta hai par itna kismat se bhi hota hai. Test me poochho: KAB aur KAUNSI line par aayega - utne hi random indicator se behtar ya nahi.
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
