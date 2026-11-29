@@ -385,6 +385,12 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 - Mili kami: scripts/puzzle_pattern.py (akeli script) purani hai - 25 Nov ka "usi box par hi gino" niyam usme nahi; app (lab/steps.py) sahi hai. Abhi badla nahi.
   ➜ **Sujhav:** Akeli script ko app jaisa karna ya "purani" likhna - baad ka chhota kaam.
 
+### AF. User ke 3 tarike (screenshot 29 Nov 21:49; "3 Game khisak kar" sheet ke neeche, tukda 18 Apr-06 May 2014). Meri samajh - USER KI PUSHTI BAAKI
+- Tarika 1: step me ek mukhiya number 13/31 (laal) + do lagatar dino ka jodidar jo same/palat (neela): s1 21 Apr GL 13 + 81,81; s2 27 Apr DS 13 + 12,12; s3 04 May DS 31 + 13,13 (03-04 May); s4 05 May DS 31 + 76/67 (pass). Mukhiya s1-s2-s3 ke beech 6-6 line.
+- Tarika 2: har step me laal -> agli line me narangi. Narangi har baar 59/95; laal 64, 96, 91 = ek hi rashi (14). s1 26 Apr, s2 02 May (5 line), s3 06 May (4 line), narangi 07 May DS 95.
+- Tarika 3: jodidar (same/palat) aur beech me ek laal: 19..91 (81), 59..95 (58), daayein 13..13 (12). 59 aur 13 wale ek hi line duri (0,+2,+5), game alag. Step 1/2/3 kaise gine - saaf nahi, poochhna.
+  ➜ **Sujhav:** User har tarike ka niyam apne shabdon me bataye (kya same hona zaroori: number, rashi, game, duri). Phir teeno ka code, aur har din random ke muqable parakh.
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
