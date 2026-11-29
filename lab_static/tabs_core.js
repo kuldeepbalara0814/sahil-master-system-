@@ -48,6 +48,7 @@ async aaj(m){
   const pn={poora:"Poora",last3m:"3 mahine",month:"Is mahina"},pc={poora:"green",last3m:"yellow",month:"orange"};
   out.append(el("div",{class:"card"},el("h2",{},"Dost jodi ",el("span",{class:"sub"},"(kal ke aur aaj ke result ke dost)")),
    el("p",{class:"mut small"},"Har aaye number ke sabse bade dost: hara = poora 13 saal, peela = pichle 3 mahine, narangi = is mahine. Inme se jo dost 2-3 samay me dikhe wo mazboot."),
+   el("div",{class:"row",style:"margin-bottom:6px"},el("a",{href:"/api/dost_sheet.xlsx",download:""},el("button",{type:"button",class:"b sm"},"Dost sheet (Excel): kal ke 4 number, 6 mahine")),el("span",{class:"mut small"},"Sirf dekhne ke liye; test me random jaisa.")),
    el("table",{},el("thead",{},el("tr",{},["Kab/Game","Number",...Object.values(pn)].map(h=>el("th",{},h)))),
     el("tbody",{},t.dost.map(d=>el("tr",{},el("td",{},d.when+" "+GN[d.game]),el("td",{},chip(d.number,"blue")),
      Object.keys(pn).map(k=>el("td",{},d.top[k].length?el("div",{class:"row",style:"gap:4px"},d.top[k].map(f=>chip(f.n,pc[k],"sm"))):el("span",{class:"mut"},"-")))))))));

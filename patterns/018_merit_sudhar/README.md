@@ -372,6 +372,9 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 - Sheet me 28 Nov ke dost purane mahino par rang dete hai, isliye aankh ko guchhe zyada lagte hai (wo data dost banane me shamil tha).
   ➜ **Sujhav:** Dost chain ko jeetne ka niyam mat maano. Sheet dekhne ke liye rakho; chaho to alag niyam (kam dost, ek hi din, sirf kisi game) batao, pehle likhkar parkhunga.
 
+- User: "sheet sahi hai, dekhne me use hogi; border banao (mahine mix dikhte hai); push me jaye; dost me roz har number ki alag sheet, 4; dost ka niyam aur baaki kuch na badle." -> app me Dost jodi par download button (HANDOFF 89).
+  ➜ **Sujhav:** Sheet par "sirf dekhne ke liye" likha rehne do.
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).

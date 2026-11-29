@@ -36,6 +36,7 @@
 | lab/card.py | Roz ka card (patterns/017_roz_ka_card/README.md). SIRF KAGAZ ka puzzle: asli paisa, salah ya bhavishyavani nahi. |
 | lab/dana_farak.py | 005 Dana-Farak (4 Din Box): patterns/005_dana_farak_box/README.md. |
 | lab/data.py | Result data: load / validate / merge (kabhi duplicate nahi). |
+| lab/dost_sheet.py | Dost sheet (user, 29 Nov 2026): kal ki line ke 4 number, har ek ki alag sheet; pichle 6 mahine me wo number |
 | lab/ds_rule.py | 008 DS Recency: DS ke pichle number dohrate hai (paper forward test + apne aap chalne wala kagaz ka khata). |
 | lab/export_all.py | Ek pattern ke saare items ek saath download: PDF / JPG / Excel (har pattern 'Pattern 01', 'Pattern 02'...) |
 | lab/export_xlsx.py | Record ka Excel: aap ki 'ANNUAL RESULT CHART' wali sheet jaisa (har saal ka block, mahine side-by-side, FB GB GL DS). |
@@ -82,7 +83,7 @@
 
 ## API raaste
 
-`/`, `/api/active`, `/api/active/scan`, `/api/alerts`, `/api/ank`, `/api/baar`, `/api/baar/all`, `/api/band`, `/api/card`, `/api/card/<date>.jpg`, `/api/diag/site`, `/api/download/results.csv`, `/api/drift`, `/api/dsrule`, `/api/export/record.xlsx`, `/api/fetch`, `/api/friends/<int:x>`, `/api/gaps`, `/api/health`, `/api/healthz`, `/api/help`, `/api/help/request`, `/api/help/requests`, `/api/help/status`, `/api/help/unlock`, `/api/hits`, `/api/lab/delete`, `/api/lab/ideas`, `/api/lab/parse`, `/api/lab/save`, `/api/lab/test`, `/api/monitor`, `/api/overview/<period>`, `/api/paper`, `/api/paper/place`, `/api/pattern/boards`, `/api/pattern/delete`, `/api/pattern/save`, `/api/pattern/sheet`, `/api/pattern/xlsx`, `/api/patterns/index`, `/api/pockets`, `/api/pockets.xlsx`, `/api/rank`, `/api/record`, `/api/record/game`, `/api/record/game.csv`, `/api/record/game.xlsx`, `/api/result/manual`, `/api/result/manual/delete`, `/api/review`, `/api/scanner`, `/api/scanner/bulk`, `/api/scanner/month_view`, `/api/scanner/months`, `/api/scanner/play`, `/api/scanner/plays`, `/api/scanner/run`, `/api/scanner/to_board`, `/api/scanner/view`, `/api/scanner/xlsx`, `/api/status`, `/api/tick`, `/api/today`, `/api/window`, `/api/window/pdf`, `/api/yaad`, `/mcp/<key>`
+`/`, `/api/active`, `/api/active/scan`, `/api/alerts`, `/api/ank`, `/api/baar`, `/api/baar/all`, `/api/band`, `/api/card`, `/api/card/<date>.jpg`, `/api/diag/site`, `/api/dost_sheet.xlsx`, `/api/download/results.csv`, `/api/drift`, `/api/dsrule`, `/api/export/record.xlsx`, `/api/fetch`, `/api/friends/<int:x>`, `/api/gaps`, `/api/health`, `/api/healthz`, `/api/help`, `/api/help/request`, `/api/help/requests`, `/api/help/status`, `/api/help/unlock`, `/api/hits`, `/api/lab/delete`, `/api/lab/ideas`, `/api/lab/parse`, `/api/lab/save`, `/api/lab/test`, `/api/monitor`, `/api/overview/<period>`, `/api/paper`, `/api/paper/place`, `/api/pattern/boards`, `/api/pattern/delete`, `/api/pattern/save`, `/api/pattern/sheet`, `/api/pattern/xlsx`, `/api/patterns/index`, `/api/pockets`, `/api/pockets.xlsx`, `/api/rank`, `/api/record`, `/api/record/game`, `/api/record/game.csv`, `/api/record/game.xlsx`, `/api/result/manual`, `/api/result/manual/delete`, `/api/review`, `/api/scanner`, `/api/scanner/bulk`, `/api/scanner/month_view`, `/api/scanner/months`, `/api/scanner/play`, `/api/scanner/plays`, `/api/scanner/run`, `/api/scanner/to_board`, `/api/scanner/view`, `/api/scanner/xlsx`, `/api/status`, `/api/tick`, `/api/today`, `/api/window`, `/api/window/pdf`, `/api/yaad`, `/mcp/<key>`
 
 ## Data files (app GitHub se sync karti hai)
 
@@ -98,14 +99,13 @@
 - `tests/test_core.py`: 6 test
 - `tests/test_fetcher.py`: 5 test
 - `tests/test_hafta.py`: 6 test
-- `tests/test_lab.py`: 170 test
+- `tests/test_lab.py`: 171 test
 - `tests/test_mcp.py`: 13 test
 - `tests/test_paper.py`: 7 test
 - `tests/test_server.py`: 8 test
 
-## HANDOFF ke aakhri faisle (kul 88)
+## HANDOFF ke aakhri faisle (kul 89)
 
-- 77. Claude connector (MCP), 28 Nov 2026 (user ka patch, jaanch kar lagaya, user ki haan se push):
 - 78. Connector ke 9 aur sirf-padhne wale tool (user, 28 Nov 2026):
 - 79. Roz ka card (user, 28 Nov 2026: "same card same design roj app banaye, DS ka result aane ke baad, kal ke old par nahi"):
 - 80. Roz ke card ka pocket + duet ka request box (user, 28 Nov 2026):
@@ -117,3 +117,4 @@
 - 86. Hafta jaanch (user, 29 Nov 2026: "tracker har week dekhe kuch badal to nahi raha"):
 - 87. Haal wali 30 pocket (user haan, 29 Nov):
 - 88. Dana-Farak chhuti bug theek (29 Nov, Sonnet agent ne pakda, verify kiya):
+- 89. Dost sheet (user, 29 Nov: "dost wale me roz har number ki alag sheet, 4; month ke beech border; baaki dost ka niyam same"):

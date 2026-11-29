@@ -2141,6 +2141,33 @@ class AutoPocketTests(unittest.TestCase):
         self.assertEqual(c.get("/api/pockets.xlsx").status_code, 200)
 
 
+class DostSheetTests(unittest.TestCase):
+    """29 Nov 2026: kal ke 4 number ki alag sheet, mahino ke beech mota border; dost ka niyam app jaisa."""
+
+    def test_four_sheets_month_borders_and_app_dost(self):
+        import lab_server
+        from lab import dost_sheet
+        rows, fr = lab_server.state()
+        c = lab_server.app.test_client()
+        res = c.get("/api/dost_sheet.xlsx")
+        self.assertEqual(res.status_code, 200)
+        wb = load_workbook(io.BytesIO(res.data))
+        self.assertEqual(wb.sheetnames, [f"{g} {n:02d}" for g, n in zip(data.GAMES, rows[-1][1])])
+        ws = wb[wb.sheetnames[0]]
+        for m in range(dost_sheet.MONTHS):
+            self.assertEqual(ws.cell(10, 2 + m * 4).border.left.style, "thick")
+            self.assertEqual(ws.cell(10, 5 + m * 4).border.right.style, "thick")
+        app = c.get("/api/today").get_json()["dost"][0]
+        for per, nm in dost_sheet.PERIODS:
+            nums = " ".join(f"{f['n']:02d}" for f in app["top"][per])
+            self.assertIn(f"{nm}: {nums}", [ws.cell(2, col).value for col in range(2, 22)])
+        last = rows[-1]
+        col = 2 + (dost_sheet.MONTHS - 1) * 4
+        cell = ws.cell(5 + last[0].day, col)
+        self.assertEqual(cell.value, f"{last[1][0]:02d}")
+        self.assertTrue(str(cell.fill.fgColor.rgb).endswith(dost_sheet.COLOUR["self"]))
+
+
 class DroppedDesignAndHolidayTests(unittest.TestCase):
     """27 Nov 2026: list se hata 007 design hamesha 'aaj' na rahe; mahine ke aakhri din (chhutti) par '?' nahi."""
 

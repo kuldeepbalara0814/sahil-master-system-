@@ -27,7 +27,7 @@ os.environ["LAB_DATA_FILE"] = os.path.join(DATA_DIR, "results.csv")
 from flask import Flask, Response, jsonify, request, send_file, send_from_directory   # noqa: E402
 from werkzeug.exceptions import HTTPException                              # noqa: E402
 
-from lab import active, card, mcp_endpoint, mcp_tools, reqbox, alerts, pockets, fetcher, ank_chal, help_bot, partial, tick, yaad, window, backtest, baar, band, data, ds_rule, export_all, export_xlsx, friends, gamefiles, gapchain, gh, hits, idea, monitor, paper, picks, rank, scan_view, scanner, update            # noqa: E402
+from lab import active, card, mcp_endpoint, mcp_tools, reqbox, alerts, pockets, fetcher, ank_chal, help_bot, partial, tick, yaad, window, backtest, baar, band, data, dost_sheet, ds_rule, export_all, export_xlsx, friends, gamefiles, gapchain, gh, hits, idea, monitor, paper, picks, rank, scan_view, scanner, update            # noqa: E402
 
 app = Flask(__name__, static_folder=os.path.join(ROOT, "lab_static"), static_url_path="/static")
 ADMIN_PIN = os.environ.get("ADMIN_PIN", "")
@@ -1359,6 +1359,14 @@ def today_plan(rows, fr, known):
                      "top": {per: [{"n": f["n"], "together": f["together"]} for f in friends.top_friends(fr.cnt[per], n, 3)] for per in fr.cnt}}
                     for w, g, n in srcs]
     return plan
+
+
+@app.get("/api/dost_sheet.xlsx")
+def api_dost_sheet():
+    """Kal ke 4 number, har ek ki alag sheet me 6 mahine ke dost (sirf dekhne ke liye)."""
+    rows, fr = state()
+    return Response(dost_sheet.xlsx(rows, fr), mimetype="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    headers={"Content-Disposition": f'attachment; filename="Dost_sheet_{rows[-1][0].isoformat()}.xlsx"'})
 
 
 # ---------------- paper trading ----------------
