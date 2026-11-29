@@ -1,0 +1,17 @@
+agla 1 mahina  | pichle 6 mahine 31.6% se UPAR   : 133 baar | aage ausat 33.2% | aage bhi 31.6 se upar 66%
+agla 1 mahina  | pichle 6 mahine 31.6% se NEECHE :  28 baar | aage ausat 33.0% | aage bhi 31.6 se upar 64%
+               rishta (pichla -> agla): +0.06  (+1 = bilkul chalta rehta, 0 = koi rishta nahi)
+agle 6 mahine  | pichle 6 mahine 31.6% se UPAR   : 128 baar | aage ausat 33.2% | aage bhi 31.6 se upar 84%
+agle 6 mahine  | pichle 6 mahine 31.6% se NEECHE :  28 baar | aage ausat 32.6% | aage bhi 31.6 se upar 71%
+               rishta (pichla -> agla): +0.38  (+1 = bilkul chalta rehta, 0 = koi rishta nahi)
+
+KAUNSE GAME (haal wali 30, 95 guna, hit par ruk)
+  chaaron   13 saal   pass 79.3% | 2+ fail 156 baar | lamba fail 6 | ek fail din -2100 | ROI +2.6%
+  chaaron   1 saal    pass 77.6% | 2+ fail   9 baar | lamba fail 3 | ek fail din -2100 | ROI -0.9%
+  chaaron   6 mahine  pass 79.2% | 2+ fail   3 baar | lamba fail 2 | ek fail din -2100 | ROI +3.2%
+  GB,GL,DS  13 saal   pass 70.0% | 2+ fail 288 baar | lamba fail 7 | ek fail din -1350 | ROI +4.6%
+  GB,GL,DS  1 saal    pass 70.0% | 2+ fail  17 baar | lamba fail 4 | ek fail din -1350 | ROI +4.9%
+  GB,GL,DS  6 mahine  pass 68.0% | 2+ fail  11 baar | lamba fail 4 | ek fail din -1350 | ROI +0.4%
+  GB,GL     13 saal   pass 54.6% | 2+ fail 544 baar | lamba fail 10 | ek fail din -750 | ROI +3.3%
+  GB,GL     1 saal    pass 56.9% | 2+ fail  34 baar | lamba fail 9 | ek fail din -750 | ROI +8.9%
+  GB,GL     6 mahine  pass 56.7% | 2+ fail  19 baar | lamba fail 9 | ek fail din -750 | ROI +8.4%

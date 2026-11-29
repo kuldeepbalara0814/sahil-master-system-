@@ -102,6 +102,23 @@ Naksha 0.92 (+/-0.16) 41% 7/10 | 2b 1.02 (+/-0.02) 100% 705/0 | Family 1.02 43% 
 - Lagatar fail ke baad "koi badhat nahi dikhi"; +10% tak ka chhupa asar is data se nakara nahi ja sakta.
 - research/merit_sudhar ke script repo se seedha nahi chalenge (raw files scratchpad me).
 
+### N. Vichar jo RAKHE hai, faisla NAHI (user, 29 Nov: "abhi readme me rakho, fensa nahi")
+- Murda / haal wali 30; sirf GB+GL; GB+GL+DS (FD chhod ke); Dana farak banaam gap; 95 guna push; alag pocket.
+- User ki soch: 13 saal me 2-3 saal kamjor rahe (manta hu); jo pichle 6 mahine - 1 saal se chal raha hai (jaise murda zyada aana) use tab tak maano jab tak fail/pattern badal na jaye; hafte me ek baar jaanch.
+- Haal wali 30, game ke tarike (ROI / pass / lamba fail / ek fail din):
+  | Khel | 13 saal | 1 saal | 6 mahine | lamba fail | ek fail din |
+  |---|---|---|---|---|---|
+  | chaaron | +2.6% pass 79% | -0.9% | +3.2% | 6 | -2100 |
+  | GB,GL,DS | +4.6% pass 70% | +4.9% | +0.4% | 7 | -1350 |
+  | GB,GL | +3.3% pass 55% | +8.9% | +8.4% | 10 | -750 |
+  Tarike ke beech ka ROI farak chhota/jhool wala hai.
+- "Pichle 6 mahine jaisa aage bhi?" (chalta.py): pichla -> agla mahina rishta +0.06 (lagbhag nahi); pichle 6 mahine kamzor hone par bhi agla mahina 33.0% (achhe ke baad 33.2%). -> haal ke kamzor daur par jaldi band/badlna fayda nahi deta. (6 mahine wala +0.38 overlap wale daur se badha dikhta hai.)
+
+### O. Hafta jaanch ka tracker: scripts/hafta_jaanch.py
+- Niyam script ke upar likhe (6 mahine ka haal; 8 hafte banaam pichla saal, 2.5 SE; haal badle to ishara). 0.8 sec me chalta hai.
+- 28 Nov ki pehli jaanch: haal wali 30 = 1.05 (6 mah) / 1.07 (1 saal); murda 3 din = 1.07 / 1.09; baar = 0.83 / 0.78 (lambi fail 13). Badlav ka ishara: koi nahi. Lock wali tokriyon me data kam (1 Dec se bharega).
+- Ye apne aap nahi chalta; Claude se "hafta jaanch" kehne par chalta hai. Tarika badalna ho to user ki haan; 30 jodi badli to Dec-Jan parakh dobara shuru.
+
 ## Badlav jo taiyar hai par PUSH NAHI
 - `payout-95` branch: har jagah 95 guna (40+ jodi par 90 wala hataya, "90x ROI" hataya). HANDOFF 85.
 

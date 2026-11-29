@@ -32,7 +32,7 @@ Kisi bhi AI se pattern ka code **naya mat likhwao**; farak aa jayega.
 ## Har badlav ka tareeka (engineer wale niyam)
 1. Alag branch, chhota commit, ek commit ek kaam.
 2. Code badla to **test likho/badlo**, poore test pass:
-   `python -m unittest tests.test_lab tests.test_core tests.test_fetcher tests.test_paper tests.test_server tests.test_mcp tests.test_card`
+   `python -m unittest tests.test_lab tests.test_core tests.test_fetcher tests.test_paper tests.test_server tests.test_mcp tests.test_card tests.test_hafta`
 3. Usi push me `patterns/HANDOFF.md` me naya number: kya, kyu (user ke shabd), wapas kaise. Pattern ka README bhi.
 4. `python scripts/kitab.py` (AUTO_INDEX taaza). Purani suchi = test fail. Chart / card ki dikhawat badli ho to `python scripts/photo.py` (README ki photo). Branch ka tareeka: `patterns/BRANCHES.md`.
 5. `python scripts/safeguard.py --base origin/main` (pehredaar; HANDOFF note ke bina code push rokta hai).

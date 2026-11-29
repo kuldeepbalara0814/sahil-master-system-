@@ -69,6 +69,7 @@
 | scripts/backup.py | 3-2-1 backup: ek zip jisme poori git history (sab branch), data, AI ke notes aur wapas laane ke kadam. |
 | scripts/copy_pattern_demo.py | Copy pattern (patterns/001) ko kisi bhi range par dhoondh kar Excel me rang se dikhao. |
 | scripts/fetch_ds_history.py | DS (Desawar) ka purana record 1966-2012 doosri site se uthao -> data/ds_1966_2012.csv  (ek baar chalane ka kaam). |
+| scripts/hafta_jaanch.py | Hafta jaanch: jo cheez chal rahi thi, kya wo badal rahi hai? Sirf padhta hai - app, tokri, data kuch nahi badalta. |
 | scripts/help_selftest.py | Sahil Lab Help ka ASLI jaanch (Termux me chalao). Sarvam ko ek chhota sawaal bhejta hai aur dikhata hai ki jawab aaya ya nahi. |
 | scripts/kitab.py | patterns/AUTO_INDEX.md code se apne aap banata hai (files, pattern, API, data, tools, tests). Hath se mat badlo. |
 | scripts/make_zolly.py | Zolly (animated avatar) ke app-assets banata hai: ek video (mp4) se. |
@@ -96,14 +97,14 @@
 - `tests/test_card.py`: 8 test
 - `tests/test_core.py`: 6 test
 - `tests/test_fetcher.py`: 5 test
+- `tests/test_hafta.py`: 6 test
 - `tests/test_lab.py`: 169 test
 - `tests/test_mcp.py`: 13 test
 - `tests/test_paper.py`: 7 test
 - `tests/test_server.py`: 8 test
 
-## HANDOFF ke aakhri faisle (kul 85)
+## HANDOFF ke aakhri faisle (kul 86)
 
-- 74. 3 bug (bahari jaanch, 27 Nov, maine verify ki):
 - 75. 28 Nov 2026:
 - 76. 30 jodi ki parakh ka niyam tay (user ki haan, 28 Nov 2026):
 - 77. Claude connector (MCP), 28 Nov 2026 (user ka patch, jaanch kar lagaya, user ki haan se push):
@@ -115,3 +116,4 @@
 - 83. GitHub panna + branch ka tareeka (user, 28 Nov 2026: "open source, jaise git par diya hota hai, naksha ke photo; engineer ki tarah branch"):
 - 84. first_seen backfill (bahari AI jaanch, 28 Nov 2026; maine verify ki):
 - 85. Payout hamesha 95 guna (user, 29 Nov 2026: "95 guna milta hai, 90 nahi; sab jagah 95"):
+- 86. Hafta jaanch (user, 29 Nov 2026: "tracker har week dekhe kuch badal to nahi raha"):
