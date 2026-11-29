@@ -473,6 +473,13 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 - Download/Sahil_Rang_29Nov_6pattern.pdf + .xlsx: 6 pattern, Sep-Oct-Nov side-by-side, mote border; laal = family, narangi = number, neela = aaj ka ishara, hara = aaj ki line, Step column S1, S2...
   ➜ **Sujhav:** User ko aage har cheez rang wali sheet me dikhao, shabdon ki lambi list nahi.
 
+#### AF-13: ⭐ BOUNDARY (user ke 2 screenshot 29 Nov 23:28, 23:37) - meri bhool
+- Ye niyam pehle se sikhaya hua tha (006 "NAKSHA bhi step... + BOUNDARY", 007 "Step aur boundary"): boundary = design ke pehle se aakhri cell tak line-ginti (dono samet); har step me UTNI hi; andar bana to PASS, bahar FAIL; wahi link har step me; saaf-suthra, ek link ek rang.
+- Maine tarika 2 me sirf 2-line ki har ghatna ko step ginkar rang bhar diya - isse tukka banta hai, pattern nahi.
+- User ka Oct 2026 (box 4 line): 78/87 (laal, indicator) + 24 family ke 3 number. S1 5-8 Oct (24, 87, 29, 92), S2 13-16 (87, 97, 42, 29), S3 18-21 (78, 47, 29, 47), S4 29 Oct se (78, 74, ... box abhi adhura).
+- User ka Sep 2026 (box 3 line): 37/73 (laal) + do same/palat number. S1 3-5 Sep (95, 59, 37), S2 15-17 (24, 42, 73), S3 20-22 (24, 73, 42). (Box ke andar kram badal sakta hai.)
+  ➜ **Sujhav:** Code ka dhancha: step = ek box (L line); box ke andar indicator + tay sankhya me jodidar; sab step me L aur ginti same; step overlap nahi; rang sirf box ke andar. User ki haan ke baad.
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
