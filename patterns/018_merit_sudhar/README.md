@@ -276,6 +276,10 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 - Unki sahi pakad: Dec 28/30 ka mauka 33.2% asar sach hone par bhi 4.5% (dono mahine 1.2%); tracker 1.145 hamesha-murda 1.147 se behtar nahi (Q ka "lamba tracker" koi naya fayda nahi deta, meri baat badha-chadha thi); 10/15/20/25 din ke andar paisa badhana hai jo "haar ke baad na badhao" se takrata hai; 13 pocket me koi ek kismat se aage dikh sakta hai.
   ➜ **Sujhav:** Ranking tonight bina test ke mat badlo. Dec se pehle patterns/015 me doosra paimana jodo (ek-ek hit + flat ROI banaam Random 30). Tracker ko sirf sehat-nigrani maano. Top-15/20 haal wali abhi sirf note.
 
+### X. Baar point aur dohre vote ka test (29 Nov raat; niyam natija dekhne se PEHLE likha)
+- A = app jaisi; P = Baar ke +2 hata ke; Q = ek hi type ke hu-ba-hu dohre item (wahi game + wahi jodi) ek baar; R = dono. 705 din, 30 jodi, ek-ek hit.
+- Badlav ki salah tabhi: Dec24-Aug26 me A se farak (ek hi dino par) 2 SE se zyada ho AUR Sep-Nov26 me bhi ulta na ho. Warna ranking waisi hi.
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
