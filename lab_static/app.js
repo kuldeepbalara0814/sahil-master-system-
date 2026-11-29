@@ -43,9 +43,11 @@ const ICONS={dost:"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2 M9 11a4 4 0 1 0 0-8
  active:"M13 2L4 14h7l-1 8 9-12h-7z",more:"M5 12h.01 M12 12h.01 M19 12h.01",
  rank:"M4 20V10 M10 20V4 M16 20v-8 M22 20H2",
  meri:"M3 3h18v18H3z M3 9h18 M9 9v12",
+ samajh:"M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z M12 16v-4 M12 8h.01",
+ testing:"M9 3h6 M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3",
  guide:"M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"};
-const NAMES={active:"Active",aaj:"Aaj ki List",scan:"Pattern Scan",paper:"Paper Trading",dost:"Dost Khojo",lab:"Lab",monitor:"Monitor",record:"Record",pattern:"Pattern",baar:"Din (Baar)",data:"Data",rank:"Number Rank",meri:"Meri Window",guide:"Guide"};
-const MAIN=["active","aaj","scan","paper"],MORE=["meri","dost","lab","monitor","record","pattern","baar","data","rank","guide"];
+const NAMES={active:"Active",aaj:"Aaj ki List",scan:"Pattern Scan",paper:"Paper Trading",dost:"Dost Khojo",lab:"Lab",monitor:"Monitor",record:"Record",pattern:"Pattern",baar:"Din (Baar)",data:"Data",rank:"Number Rank",meri:"Meri Window",guide:"Guide",samajh:"Samajh",testing:"Testing"};
+const MAIN=["active","aaj","scan","paper"],MORE=["samajh","testing","meri","dost","lab","monitor","record","pattern","baar","data","rank","guide"];
 function icon(k){const s=document.createElementNS("http://www.w3.org/2000/svg","svg");s.setAttribute("viewBox","0 0 24 24");const p=document.createElementNS("http://www.w3.org/2000/svg","path");p.setAttribute("d",ICONS[k]||"");s.append(p);return s}
 function sheet(open){const n=$("#nav");if(n)n.classList.toggle("open",open===undefined?!n.classList.contains("open"):open);const m=$("#nav [data-more]");if(m)m.setAttribute("aria-expanded",n.classList.contains("open"))}
 async function go(t){

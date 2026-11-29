@@ -2168,6 +2168,43 @@ class DostSheetTests(unittest.TestCase):
         self.assertTrue(str(cell.fill.fgColor.rgb).endswith(dost_sheet.COLOUR["self"]))
 
 
+class TestingWindowTests(unittest.TestCase):
+    """30 Nov 2026: naye vichar alag pocket me; aage ka data nahi; paisa ka hisaab."""
+
+    def _rows(self, n):
+        base = dt.date(2026, 11, 20)
+        return [(base + dt.timedelta(i), [(i * 4 + k) % 100 for k in range(4)], "t") for i in range(n)]
+
+    def test_no_lookahead_money_and_stop(self):
+        from lab import testing
+        rows = self._rows(11)                                                     # 20-30 Nov: abhi shuru nahi
+        self.assertEqual(testing.view(rows)["pockets"][0]["totals"]["days"], 0)
+        rows = self._rows(13)                                                     # 01, 02 Dec gine jayenge
+        v = testing.view(rows)
+        self.assertEqual([p["key"] for p in v["pockets"]], [k for k, _, _ in testing.POCKETS])
+        for p in v["pockets"]:
+            self.assertEqual(p["totals"]["days"], 2)
+            self.assertEqual(p["totals"]["pass_days"], 0)                         # sab naye number: pehle ki tokri me ho hi nahi sakte
+            self.assertTrue(p["stop"])
+            self.assertEqual(p["balance"], testing.CAPITAL + sum(x["net"] for x in p["lines"]))
+        longer = testing.view(self._rows(20))
+        for a, b in zip(v["pockets"], longer["pockets"]):                         # aage ki line se purana din nahi badalta
+            self.assertEqual(a["lines"][0], [x for x in b["lines"] if x["date"] == a["lines"][0]["date"]][0])
+        x = testing.day(testing._weighted(testing.newest(rows, 30)), [testing.newest(rows, 30)[0], 99, 99, 99], testing.CAPITAL)
+        self.assertEqual((x["spent"], x["won"], x["status"]), (335, 15 * 95, "hit"))
+        self.assertEqual(testing.day(testing._flat([1, 2]), [5, 5, 5, 5], 10)["status"], "low")
+
+    def test_api_and_tabs_wired(self):
+        import lab_server
+        c = lab_server.app.test_client()
+        j = c.get("/api/testing").get_json()
+        self.assertEqual((j["capital"], len(j["pockets"])), (15000, 4))
+        html = c.get("/").get_data(as_text=True)
+        for name in ("tabs_samajh.js", "tabs_testing.js"):
+            self.assertIn(name, html)
+            self.assertEqual(c.get("/static/" + name).status_code, 200)
+
+
 class DroppedDesignAndHolidayTests(unittest.TestCase):
     """27 Nov 2026: list se hata 007 design hamesha 'aaj' na rahe; mahine ke aakhri din (chhutti) par '?' nahi."""
 

@@ -27,7 +27,7 @@ os.environ["LAB_DATA_FILE"] = os.path.join(DATA_DIR, "results.csv")
 from flask import Flask, Response, jsonify, request, send_file, send_from_directory   # noqa: E402
 from werkzeug.exceptions import HTTPException                              # noqa: E402
 
-from lab import active, card, mcp_endpoint, mcp_tools, reqbox, alerts, pockets, fetcher, ank_chal, help_bot, partial, tick, yaad, window, backtest, baar, band, data, dost_sheet, ds_rule, export_all, export_xlsx, friends, gamefiles, gapchain, gh, hits, idea, monitor, paper, picks, rank, scan_view, scanner, update            # noqa: E402
+from lab import active, card, mcp_endpoint, mcp_tools, reqbox, alerts, pockets, fetcher, ank_chal, help_bot, partial, tick, yaad, window, backtest, baar, band, data, dost_sheet, ds_rule, testing, export_all, export_xlsx, friends, gamefiles, gapchain, gh, hits, idea, monitor, paper, picks, rank, scan_view, scanner, update            # noqa: E402
 
 app = Flask(__name__, static_folder=os.path.join(ROOT, "lab_static"), static_url_path="/static")
 ADMIN_PIN = os.environ.get("ADMIN_PIN", "")
@@ -1020,6 +1020,12 @@ def api_pockets():
     """Auto paper pockets: har list ka apna Rs 15,000 ka kagaz ka hisaab (patterns/015_auto_pockets/README.md)."""
     scan_today(state()[0])                                       # aaj ki tokri lock ho jaye (agar scan purana ho)
     return jsonify(pockets.view(*_pocket_data()))
+
+
+@app.get("/api/testing")
+def api_testing():
+    """Testing window: naye vichar alag kagaz pocket me (kuch likhta nahi)."""
+    return jsonify(testing.view(state()[0]))
 
 
 @app.get("/api/pockets.xlsx")
