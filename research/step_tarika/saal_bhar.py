@@ -84,10 +84,10 @@ for name, ind, L, k in DESIGNS:
     top.append([name, n, one, round(eone, 1), full, round(efull, 1), half])
     print(f"{name}: bana {n} | kam se kam 1: {one} (random {eone:.1f}) | poori ginti: {full} (random {efull:.1f}) | sirf cross: {half}")
     ws = wb.create_sheet(name.split(" (")[0].replace(" + ", " "))
-    ws.append(["Har baar: S1, S2 (pehle ke do poore box), S3 = hint wala box. Laal = indicator, narangi = family, halka = cross (half)."])
+    ws.append(["Har baar: S1, S2 (pehle ke do poore box), S3 = hint wala box. Laal = indicator, narangi = family, PEELA = box ke andar par hint se pehle aaya (khel nahi sakte the), halka = cross (half)."])
     for no, (a, b, h, g, got, half_c, _) in enumerate(ev, 1):
         ws.append([])
-        ws.append([f"Baar {no}: hint {D[h]:%d %b %Y} -> PLAY 24 family till {D[h + L - 1]:%d %b} | came {len(got)}" + ("" if got else " (expired)")])
+        ws.append([f"Baar {no}: hint {D[h]:%d %b %Y} -> PLAY 24 family till {D[h + L - 1]:%d %b} | hint ke baad {len(got)}, hint se pehle usi line me {sum(V[h][j] in fam24 for j in range(g))}" + ("" if got else " (hint ke baad kuch nahi)")])
         ws.cell(ws.max_row, 1).font = Font(bold=True)
         ws.append(["Date", *GAMES, "Step"])
         for c in ws[ws.max_row]:
@@ -105,10 +105,12 @@ for name, ind, L, k in DESIGNS:
                     v = V[x][j]
                     if v in ind and not red_done and (si < 3 or (x, j) == (h, g)):
                         c.fill, red_done = PatternFill("solid", fgColor="FF0000"), True
-                    elif v in fam24 and (si < 3 or (x, j) > (h, g)):
-                        c.fill = PatternFill("solid", fgColor="FF9900")
-                    elif v in cross(fam24) and (si < 3 or (x, j) > (h, g)):
-                        c.fill = PatternFill("solid", fgColor="FFE0B2")
+                    elif v in fam24:                            # box ke andar ka HAR family number rangna (user, 30 Nov: 19 Apr ka 79 chhuta tha)
+                        before = si == 3 and (x, j) < (h, g)
+                        c.fill = PatternFill("solid", fgColor="FFFF00" if before else "FF9900")
+                        c.font = Font(bold=True, color="000000")
+                    elif v in cross(fam24):
+                        c.fill, c.font = PatternFill("solid", fgColor="FFE0B2"), Font(color="000000")
     ws.column_dimensions["A"].width = 8
 for k_, w in zip("ABCDEFG", (32, 22, 18, 18, 14, 14, 16)):
     top.column_dimensions[k_].width = w
@@ -128,3 +130,14 @@ for L, k in ((4, 3), (3, 2)):
     print(f"SAB jode box {L}/{k}: bana {n} ({n / days:.1f} roz) | kam se kam 1: {100 * one / n:.1f}% (random {100 * eone / n:.1f}%) | poori ginti: {100 * full / n:.1f}% (random {100 * efull / n:.1f}%)")
     top.append([f"SAB indicator x family (box {L}, {k} number)", n, one, round(eone), full, round(efull), half])
 wb.save(sys.argv[1])
+from openpyxl import load_workbook                      # khud-jaanch: kisi box me family/cross number bina rang na rahe
+chk, boxes = load_workbook(sys.argv[1]), 0
+for ws in chk.worksheets[1:]:
+    for r in ws.iter_rows(min_row=2):
+        for c in r[1:5]:
+            if c.border.left.style or c.border.right.style or c.border.top.style == "thick":
+                v = str(c.value)
+                if v.isdigit() and int(v) in fam24 | cross(fam24):
+                    boxes += 1
+                    assert c.fill.fill_type == "solid", (ws.title, c.coordinate, v)
+print("khud-jaanch: box ke andar family/cross cell", boxes, "- sab range hue")

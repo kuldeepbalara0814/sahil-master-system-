@@ -503,6 +503,11 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 
 > ⭐⭐ User (30 Nov ~00:18): "chalo ye dalo (push). Step pattern ADHA samjha hai - highlight karo; current 1-3 mahine se resume." Dekho patterns/019 ke upar. B (doosra paimana) aur C (haal30 balance shart) par faisla abhi baaki - push me nahi.
 
+> PUSH HO GAYA (30 Nov 00:32, main 7910ef3; CI test+browser pass; Render live 00:35).
+> User ne 1 saal wali Excel me pakda: 19 Apr ka 79 (box ke andar) bina rang. Wajah: code sirf hint (DS 87) ke BAAD ke khane rangta tha. Theek: ab box ka har family number rangta hai; hint se pehle wala peela; khud-jaanch 234/234. File Sahil_3Month_1Saal_v2_30Nov.xlsx.
+> Kal (user): ek-ek cheez ki agent se jaanch.
+  ➜ **Sujhav:** Agent ko do kaam: (1) live app ke har tab/list ko data se milana, (2) har Excel banane wale code me khud-jaanch.
+
 ## Badlav jo 30 Nov raat push hue (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
