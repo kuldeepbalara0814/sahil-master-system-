@@ -391,6 +391,14 @@ Poori rai: research/reviews/2026-11-29_sarvam_AZ.txt, ..._muse_AZ.txt. Gemini ba
 - Tarika 3: jodidar (same/palat) aur beech me ek laal: 19..91 (81), 59..95 (58), daayein 13..13 (12). 59 aur 13 wale ek hi line duri (0,+2,+5), game alag. Step 1/2/3 kaise gine - saaf nahi, poochhna.
   ➜ **Sujhav:** User har tarike ka niyam apne shabdon me bataye (kya same hona zaroori: number, rashi, game, duri). Phir teeno ka code, aur har din random ke muqable parakh.
 
+#### AF-1: User ne tarika 1 samjhaya (29 Nov ~22:00)
+- Laal 13/31 = INDICATOR. Neela = "cross" me aane wali jodi: 81 phir 81 (18 bhi valid). Step 1 akela = abhi pattern pata nahi.
+- Step 2: indicator 13, phir 12 aur 12 (repeat) = ab pattern ban gaya (step 1 ka mirror/tulna).
+- Aage (seedha): indicator aa gaya + step 2 saamne hai -> jodi ka pehla number (76) pehle se pata nahi; aate hi uska repeat agle din (76/67).
+- Ulta (reverse): agar jodi pehle aa jaye (76, 76), to repeat ke baad indicator 13/31 ka intezar - step poora karne ke liye.
+- Meri nazar: unki sheet ka step 3 khud ulta kram hai (13 GB 03 May, 13 FD 04 May, phir 31 DS 04 May).
+  ➜ **Sujhav:** Dono disha ko alag-alag ginna (seedha / ulta), har ek random ke muqable; niyam user ki haan ke baad hi code me.
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
