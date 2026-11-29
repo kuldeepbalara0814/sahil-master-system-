@@ -231,6 +231,10 @@ Naksha 0.92 (+/-0.16) 41% 7/10 | 2b 1.02 (+/-0.02) 100% 705/0 | Family 1.02 43% 
 - Highlight baatein README me waisi hi; sudhar karwake baad me push.
   ➜ **Sujhav:** Push aaj raat 5 baje se pehle; uske baad kal subah live app, tokri lock aur hafta report main jaanchun.
 
+### U. Naye kaam jo user note karwa raha hai (29 Nov dopahar baad; abhi sirf note, test user ke kehne par)
+1. User: "jo pattern naksha me sikhaya, wo apne aap aage apne dimaag se (naye) banane ki kshamta rakhta hai ya nahi - test karenge, main bataunga".
+  ➜ **Sujhav:** Test se pehle teen baatein tay karein: (a) naya naksha kis niyam se bane, (b) purane data par chunkar sirf BAAD ke an-dekhe data par jaancho, (c) utne hi random niyam se tulna. Warna hazaaron me kuch kismat se achhe dikhenge.
+
 ## Badlav jo taiyar hai par PUSH NAHI (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
