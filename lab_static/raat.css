@@ -1,0 +1,316 @@
+/* ============================================================================
+   Sahil Lab — "RAAT" theme  (design 2)
+   ----------------------------------------------------------------------------
+   Kya hai : sirf rang, roop aur halka glass look. Data, logic, layout, naap
+             (spacing) — kuch nahi badalta. Koi HTML/JS change nahi.
+   Kaise   : index.html me theme.css ke BAAAD ye ek line add karo:
+                 <link rel="stylesheet" href="/static/raat.css">
+             (raat.css aakhir me load hota hai, isliye purane rang upar se
+              likh jaate hain. Purana theme.css file waisa hi rehta hai.)
+   Wapas   : us ek line ko hata do — RuFlo (magenta/peacock) wapas.
+   Rang    : base #070b16, card glass, accent mint #5eead4 + violet #a5b4fc.
+   ========================================================================== */
+
+/* ---------------------------------------------------------------------------
+   1. PALETTE — app ke purane variable naam wahi hain, sirf rang naye.
+      (--mg = pehle magenta tha, ab mint. --cy = pehle cyan tha, ab violet.)
+   ------------------------------------------------------------------------- */
+:root{
+  --mg:#5eead4;              /* mukhya accent (mint) */
+  --cy:#a5b4fc;              /* doosra accent (violet) */
+  --mgd:#14b8a6;             /* button ka gahra rang */
+  --bg:#070b16; --bg2:#0d1424; --card:#0f1728; --card2:#141d31;
+  --line:rgba(255,255,255,.09); --tx:#eef2ff; --mut:#93a0bb;
+  --ac:var(--mg); --acb:var(--mgd); --acx:#04121a; --ac2:var(--cy);
+  --g:#34d399; --y:#fcd34d; --o:#fb923c; --r:#fb7185; --b:#60a5fa;
+  --glow-mg:0 0 14px rgba(94,234,212,.45);
+  --glow-cy:0 0 14px rgba(165,180,252,.45);
+  --shadow:inset 0 1px 0 rgba(255,255,255,.05), 0 18px 40px -30px #000;
+  --rad:20px; --rad2:12px;
+}
+/* phone par light mode ho to bhi Raat hi rahe (raat ka theme hai) */
+@media (prefers-color-scheme: light){
+  :root{--bg:#070b16; --bg2:#0d1424; --card:#0f1728; --card2:#141d31;
+        --line:rgba(255,255,255,.09); --tx:#eef2ff; --mut:#93a0bb;
+        --ac:var(--mg); --acb:var(--mgd); --ac2:var(--cy);
+        --shadow:inset 0 1px 0 rgba(255,255,255,.05), 0 18px 40px -30px #000}
+}
+html{color-scheme:dark}
+
+/* ---------------------------------------------------------------------------
+   2. PARCHHAI (background) — do halke glow: baayein violet, daayein mint
+   ------------------------------------------------------------------------- */
+body{
+  background:var(--bg);
+  background-image:
+    radial-gradient(900px 500px at 12% -8%, rgba(99,102,241,.28), transparent 60%),
+    radial-gradient(700px 420px at 88% 4%, rgba(45,212,191,.18), transparent 62%);
+  background-attachment:fixed;
+}
+
+/* ---------------------------------------------------------------------------
+   3. HEADER + LOGO
+   ------------------------------------------------------------------------- */
+header{
+  background:color-mix(in srgb,var(--bg) 78%,transparent);
+  border-bottom:1px solid var(--line);
+  border-image:none;
+  box-shadow:0 8px 30px -22px rgba(94,234,212,.5);
+}
+.logo{background:linear-gradient(135deg,#6366f1,#2dd4bf); box-shadow:0 0 22px rgba(94,234,212,.35)}
+.logo svg{stroke:#04121a}
+.brand b{
+  background:none; -webkit-text-fill-color:currentColor; color:var(--tx);
+  filter:none; font-weight:750; letter-spacing:-.2px;
+}
+.pill{
+  background:rgba(94,234,212,.13); color:var(--mg);
+  border-color:rgba(94,234,212,.28); box-shadow:none;
+}
+
+/* ---------------------------------------------------------------------------
+   4. NEECHE KA NAV (bar) + "More" sheet
+   ------------------------------------------------------------------------- */
+.bar{
+  background:color-mix(in srgb,var(--bg) 82%,transparent);
+  border-top:1px solid var(--line); border-image:none;
+  box-shadow:0 -8px 26px -20px #000;
+}
+.bar button{color:var(--mut)}
+.bar button.on{
+  color:var(--mg); text-shadow:none; font-weight:700;
+}
+.bar button.on svg{stroke-width:2.3; filter:none}
+.sheetm{
+  background:var(--card2); border:1px solid var(--line);
+  box-shadow:0 -10px 30px rgba(0,0,0,.45);
+}
+.sgrid button{background:rgba(255,255,255,.04); border-color:var(--line); color:var(--tx)}
+.sgrid button.on{
+  border-color:rgba(94,234,212,.5); color:var(--mg); box-shadow:var(--glow-mg);
+  background:rgba(94,234,212,.10);
+}
+
+/* ---------------------------------------------------------------------------
+   5. CARD — halka glass
+   ------------------------------------------------------------------------- */
+.card{
+  background:rgba(255,255,255,.045);
+  border:1px solid var(--line);
+  border-radius:var(--rad);
+  backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
+  box-shadow:var(--shadow);
+}
+.card.flat{background:rgba(255,255,255,.03); border-color:var(--line); box-shadow:none}
+h2{text-shadow:none; letter-spacing:-.1px}
+h3{letter-spacing:-.05px}
+
+/* ---------------------------------------------------------------------------
+   6. TEXT, NOTE, WARN, INPUT
+   ------------------------------------------------------------------------- */
+.note{background:rgba(94,234,212,.08); border:1px dashed rgba(94,234,212,.30)}
+.warn{background:rgba(252,211,77,.10); border:1px solid rgba(252,211,77,.45)}
+input,select,textarea{background:rgba(255,255,255,.04); border-color:var(--line); color:var(--tx)}
+input:focus,select:focus,textarea:focus{
+  outline:2px solid rgba(94,234,212,.55); border-color:var(--mg); box-shadow:var(--glow-mg);
+}
+input[type=checkbox],input[type=radio]{accent-color:var(--mg)}
+
+/* ---------------------------------------------------------------------------
+   7. BUTTON
+   ------------------------------------------------------------------------- */
+button.b{
+  background:linear-gradient(135deg,#5eead4,#a5b4fc); color:#04121a;
+  font-weight:750; box-shadow:0 6px 20px -10px rgba(94,234,212,.8);
+}
+button.b.g{
+  background:rgba(255,255,255,.05); color:var(--tx);
+  border-color:var(--line); box-shadow:none; font-weight:600;
+}
+button.b.r{background:linear-gradient(135deg,#fb7185,#fda4af); color:#1a0006}
+.b.on{outline:2px solid var(--mg)}
+.act-seg button.on,.rk-seg button.on{
+  background:linear-gradient(135deg,#5eead4,#a5b4fc); color:#04121a; box-shadow:var(--glow-mg);
+}
+.seenbtn.on{background:var(--g); color:#04251a; border-color:var(--g)}
+
+/* ---------------------------------------------------------------------------
+   8. NUMBER CHIP + TAG + STATUS (hara / peela / laal) — halka rang, gehra text
+   ------------------------------------------------------------------------- */
+.chip{
+  background:rgba(255,255,255,.06); color:#dbe4f7;
+  border:1px solid var(--line); box-shadow:none; font-weight:750;
+}
+.chip.green {background:rgba(94,234,212,.14); color:#5eead4; border-color:rgba(94,234,212,.30)}
+.chip.yellow{background:rgba(252,211,77,.14); color:#fcd34d; border-color:rgba(252,211,77,.30)}
+.chip.orange{background:rgba(251,113,133,.14); color:#fda4af; border-color:rgba(251,113,133,.30)}
+.chip.blue,
+.chip.teal  {background:rgba(165,180,252,.14); color:#a5b4fc; border-color:rgba(165,180,252,.30)}
+.chip.grey  {background:rgba(255,255,255,.06); color:var(--mut); border-color:var(--line)}
+
+.tag{background:rgba(255,255,255,.06); border:1px solid var(--line); color:#c7d2e8}
+.tag.up  {background:rgba(94,234,212,.16); color:#5eead4; border-color:rgba(94,234,212,.30)}
+.tag.down{background:rgba(251,113,133,.16); color:#fda4af; border-color:rgba(251,113,133,.30)}
+.tag.new {background:rgba(165,180,252,.16); color:#a5b4fc; border-color:rgba(165,180,252,.30)}
+.tag.few {background:rgba(252,211,77,.16); color:#fcd34d; border-color:rgba(252,211,77,.30)}
+
+.st.hara {background:rgba(52,211,153,.16); color:#34d399}
+.st.peela{background:rgba(252,211,77,.16); color:#fcd34d}
+.st.laal {background:rgba(251,113,133,.16); color:#fb7185}
+.st.kam  {background:rgba(255,255,255,.08); color:var(--mut)}
+
+.ok{color:var(--g)} .bad{color:var(--r)}
+.pill.o{background:rgba(251,146,60,.16); color:#fb923c}
+.pill.g{background:rgba(52,211,153,.16); color:#34d399}
+.pill.r{background:rgba(251,113,133,.16); color:#fb7185}
+.pill.y{background:rgba(252,211,77,.16); color:#fcd34d}
+.pill.m{background:rgba(255,255,255,.08); color:var(--mut)}
+
+/* ---------------------------------------------------------------------------
+   9. TABLE
+   ------------------------------------------------------------------------- */
+th{
+  color:var(--mut); font-size:12px; font-weight:650;
+  letter-spacing:.08em; text-transform:uppercase;
+}
+td,th{border-color:var(--line)}
+
+/* ---------------------------------------------------------------------------
+   10. METER (rate vs break-even)
+   ------------------------------------------------------------------------- */
+.meter .track{background:rgba(255,255,255,.08)}
+.meter .fill{
+  background:linear-gradient(90deg,#5eead4,#a5b4fc);
+  box-shadow:0 0 12px rgba(94,234,212,.45);
+}
+.meter .tick{background:#eef2ff; box-shadow:0 0 6px rgba(255,255,255,.6)}
+
+/* ---------------------------------------------------------------------------
+   11. HERO / BADE NUMBER / BADGE / TILE
+   ------------------------------------------------------------------------- */
+.hero{
+  background:linear-gradient(var(--card2),var(--card2)) padding-box,
+             linear-gradient(135deg,rgba(94,234,212,.8),rgba(165,180,252,.8)) border-box;
+  box-shadow:0 0 26px -12px rgba(94,234,212,.6), 0 0 30px -16px rgba(165,180,252,.5);
+}
+.hero .eyebrow{color:var(--mg)}
+.bignum{color:var(--mg); text-shadow:0 0 14px rgba(94,234,212,.45)}
+.bignum.mg{color:var(--cy); text-shadow:0 0 14px rgba(165,180,252,.45)}
+.badge.up {color:#34d399; border-color:rgba(52,211,153,.5); background:rgba(52,211,153,.10); box-shadow:none}
+.badge.mid{color:#fcd34d; border-color:rgba(252,211,77,.5); background:rgba(252,211,77,.10)}
+.badge.low{color:#fb7185; border-color:rgba(251,113,133,.5); background:rgba(251,113,133,.10)}
+.tile{background:rgba(255,255,255,.04); border-color:var(--line)}
+.tile .v{color:var(--tx)}
+.mini3 .t{background:rgba(255,255,255,.04); border-color:var(--line)}
+.quote{border-left-color:rgba(94,234,212,.6)}
+.b008{background:linear-gradient(135deg,#5eead4,#a5b4fc); color:#04121a}
+
+/* ---------------------------------------------------------------------------
+   12. VERDICT / EXPLAIN / LIST-ROW
+   ------------------------------------------------------------------------- */
+.verdict.hara {background:rgba(52,211,153,.10); border-color:rgba(52,211,153,.45)}
+.verdict.peela{background:rgba(252,211,77,.10); border-color:rgba(252,211,77,.45)}
+.verdict.laal {background:rgba(251,113,133,.10); border-color:rgba(251,113,133,.45)}
+.verdict.kam  {background:rgba(255,255,255,.05); border-color:var(--line)}
+.explain{border-left-color:var(--mg); background:rgba(255,255,255,.03)}
+details.fx summary,.spin{color:var(--mg); border-top-color:var(--mg)}
+.ex{background:rgba(255,255,255,.04); border-color:var(--line); color:var(--mut)}
+.ex:hover{color:var(--tx); border-color:var(--mg)}
+.idxrow{background:rgba(255,255,255,.04); border-color:var(--line)}
+.idxrow.on{border-color:var(--mg); box-shadow:var(--glow-mg)}
+.act-card{background:rgba(255,255,255,.04); border-color:var(--line)}
+.act-card.now{border-left-color:var(--mg)}
+.act-card.pass{border-left-color:var(--g)}
+.act-bar i{background:linear-gradient(90deg,#5eead4,#a5b4fc)}
+.act-grp{color:var(--mg)}
+.rk-link{border-left-color:var(--mg); background:linear-gradient(90deg,rgba(94,234,212,.10),transparent)}
+.palbox,.tgtcard{border-color:var(--line)}
+.tgtcard{border-left-color:#fb923c}
+.tgt{background:rgba(251,146,60,.18); border-color:#fb923c}
+
+/* ---------------------------------------------------------------------------
+   13. TOAST / PRE / README
+   ------------------------------------------------------------------------- */
+#toast{
+  background:var(--card2); color:var(--tx);
+  border:1px solid rgba(94,234,212,.35); box-shadow:0 8px 24px rgba(0,0,0,.5);
+}
+pre,.readme{background:#0a1120; color:#dbe4f7; border-color:var(--line)}
+
+/* ---------------------------------------------------------------------------
+   14. HELP BOT (Zolly wala chat) — mint/violet
+   ------------------------------------------------------------------------- */
+.hb-fab{
+  background:linear-gradient(135deg,#5eead4,#a5b4fc); color:#04121a;
+  box-shadow:0 0 18px rgba(94,234,212,.55), 0 0 26px rgba(165,180,252,.35);
+}
+.hb-fab svg{stroke:#04121a}
+.hb-fab.on{box-shadow:0 0 22px rgba(94,234,212,.7), 0 0 30px rgba(165,180,252,.45)}
+.hb-panel{
+  background:linear-gradient(var(--card2),var(--card2)) padding-box,
+             linear-gradient(135deg,rgba(94,234,212,.8),rgba(165,180,252,.8)) border-box;
+  box-shadow:0 0 28px -10px rgba(94,234,212,.55);
+}
+.hb-head{background:linear-gradient(90deg,rgba(94,234,212,.14),rgba(165,180,252,.10))}
+.hb-head b{
+  background:linear-gradient(90deg,#5eead4,#a5b4fc);
+  -webkit-background-clip:text; background-clip:text;
+  color:transparent; -webkit-text-fill-color:transparent;
+}
+.hb-msg.bot{background:rgba(255,255,255,.05); border-color:var(--line)}
+.hb-msg.user{
+  background:linear-gradient(135deg,rgba(165,180,252,.26),rgba(165,180,252,.12));
+  border-color:rgba(165,180,252,.45);
+}
+.hb-via{color:var(--mg)}
+.hb-again{border-color:rgba(94,234,212,.5); color:var(--mg)}
+.hb-again:active{background:rgba(94,234,212,.15)}
+.hb-ava{box-shadow:0 0 0 2px var(--mg), 0 0 10px rgba(94,234,212,.45)}
+.hb-helloava,.hb-lockava{box-shadow:0 0 0 2px var(--mg), 0 0 18px rgba(94,234,212,.5)}
+.hb-msg.bot::before{box-shadow:0 0 0 1.5px var(--mg)}
+.logo.zl{background:linear-gradient(135deg,#5eead4,#a5b4fc)}
+.zl-hero{box-shadow:0 0 0 2px rgba(94,234,212,.6), 0 0 22px rgba(165,180,252,.45)}
+@keyframes zFab{
+  0%  {box-shadow:0 0 18px rgba(94,234,212,.55), 0 0 0 0 rgba(165,180,252,.5)}
+  70% {box-shadow:0 0 18px rgba(94,234,212,.55), 0 0 0 14px rgba(165,180,252,0)}
+  100%{box-shadow:0 0 18px rgba(94,234,212,.55), 0 0 0 0 rgba(165,180,252,0)}
+}
+.spin{box-shadow:0 0 0 1.5px var(--mg)}
+
+/* ---------------------------------------------------------------------------
+   15. ALERT BAR (upar ki khabar)
+   ------------------------------------------------------------------------- */
+#alert-bar .al-card{
+  background:rgba(94,234,212,.10); border:1px solid rgba(94,234,212,.45);
+}
+#alert-bar .al-part{color:var(--mg)}
+
+/* ---------------------------------------------------------------------------
+   16. CHHOTE SUDHAAR — jagah aur padhne ki safai
+   ------------------------------------------------------------------------- */
+.row{gap:10px}
+.fr{border-color:var(--line)}
+.load{color:var(--mut)}
+.wn-line{stroke:var(--mg)}
+.wn-dot{fill:var(--cy)}
+.sw.on{box-shadow:0 0 0 2px var(--mg)}
+
+
+/* ---------------------------------------------------------------------------
+   17. ZIGZAG LINE (animations.css me magenta tha) — ab mint
+       Do jagah: header ke neeche (.zigzag-bar) aur hero ke neeche (.hero::after)
+   ------------------------------------------------------------------------- */
+.zigzag-bar,
+.hero::after{
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='60' height='14' viewBox='0 0 60 14'><path d='M0 12 L10 2 L20 12 L30 2 L40 12 L50 2 L60 12' fill='none' stroke='%235eead4' stroke-width='2' stroke-dasharray='6 4' stroke-linejoin='round' stroke-linecap='round'/></svg>");
+  filter:drop-shadow(0 0 4px rgba(94,234,212,.55));
+}
+
+/* logo ki halki saans — magenta ki jagah mint/violet */
+@keyframes logoGlow{
+  0%,100%{box-shadow:0 0 14px rgba(94,234,212,.45)}
+  50%    {box-shadow:0 0 18px rgba(94,234,212,.75), 0 0 26px rgba(165,180,252,.35)}
+}
+
+/* Sahil Lab: app ke text me "narangi" likha hai (dost/legend), isliye orange chip narangi hi rahe (theme me gulabi thi). */
+.chip.orange{background:rgba(251,146,60,.16); color:#fdba74; border-color:rgba(251,146,60,.40)}

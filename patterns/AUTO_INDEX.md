@@ -105,9 +105,8 @@
 - `tests/test_paper.py`: 7 test
 - `tests/test_server.py`: 8 test
 
-## HANDOFF ke aakhri faisle (kul 95)
+## HANDOFF ke aakhri faisle (kul 96)
 
-- 84. first_seen backfill (bahari AI jaanch, 28 Nov 2026; maine verify ki):
 - 85. Payout hamesha 95 guna (user, 29 Nov 2026: "95 guna milta hai, 90 nahi; sab jagah 95"):
 - 86. Hafta jaanch (user, 29 Nov 2026: "tracker har week dekhe kuch badal to nahi raha"):
 - 87. Haal wali 30 pocket (user haan, 29 Nov):
@@ -119,3 +118,4 @@
 - 93. Samajh aur Testing tab (user, 30 Nov):
 - 94. Samajh tab me budget ke 3 unit, 10 lakh banaam 500 roz, hadd, aur vichar ke source (user haan, 30 Nov din).
 - 95. Test theek (30 Nov):
+- 96. Naya roop "Raat" (user ki di hui raat.css, 30 Nov):
