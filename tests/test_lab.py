@@ -244,6 +244,24 @@ class MonthEndOpeningTests(unittest.TestCase):
         self.assertEqual([c.value for c in old[2] if c.value], ["Date", "Nov-26"])     # purani range me aage ka mahina nahi
 
 
+class GapHolidayLineTests(unittest.TestCase):
+    """User (30 Nov 2026): jaise 04 ke data se 05 banta hai, waise mahine ke aakhri khel din se agli 01; chhutti ginti me nahi."""
+
+    def test_gap_counts_playing_days_across_month_end(self):
+        from lab import gapchain
+        self.assertEqual(gapchain.shift(dt.date(2026, 11, 29), 1), dt.date(2026, 12, 1))
+        self.assertEqual(gapchain.shift(dt.date(2026, 11, 23), 7), dt.date(2026, 12, 1))
+        self.assertEqual(gapchain.shift(dt.date(2026, 12, 1), -1), dt.date(2026, 11, 29))
+        rows = []
+        for d in range(1, 30):
+            v = [11, 22, 33, 44]
+            if d in (16, 23):
+                v = [25, 22, 33, 44]
+            rows.append((dt.date(2026, 11, d), v, "t"))
+        c = [x for x in gapchain.find(rows, gaps=(7,), days=30)["chains"] if x["cls"] == [25, 52]]
+        self.assertEqual([(x["status"], x["due"]) for x in c], [("aane", "2026-12-01")])
+
+
 class BandTests(unittest.TestCase):
     def test_rashi_families_match_user(self):
         fam = {k: sorted(v) for k, v in band.RASHIS.items()}

@@ -2,6 +2,7 @@
 
 Ek 'class' = number ya uska palat (28 aur 82 ek hi). Class kisi bhi game me aaye to us din ka 'step' hai.
 Chain = d, d+g, d+2g ... (har step par class aaya). 2 step ban gaye to 3rd step d+2g par 'aane wala' hai;
+Gap KHEL WALE DIN (line) se ginte hai: mahine ke aakhri din ki chhutti ki line hoti hi nahi (user, Excel ke box jaisa; closing se agle mahine ki opening).
 aa gaya to 'pass', nahi aaya to 'nahi aaya'. Sirf paas ka data dekhta hai (aage ka kuch nahi).
 """
 import datetime as dt
@@ -10,11 +11,21 @@ from lab import data
 
 GAME_NAMES = ("FB", "GB", "GL", "DS")
 GAP_COLORS = {1: "FFD740", 2: "FF5252", 3: "FF9800", 4: "E040FB", 5: "1DE9B6", 6: "40C4FF", 7: "C6FF00", 8: "7C4DFF", 9: "FF80AB", 10: "B0BEC5"}   # har gap ka apna rang
-STATUS = {"aane": "aane wala", "pass": "pass", "miss": "nahi aaya", "chhuti": "chhuti"}
+STATUS = {"aane": "aane wala", "pass": "pass", "miss": "nahi aaya"}
 
 
 def cls(n):
     return min(n, (n % 10) * 10 + n // 10)
+
+
+def shift(d, k):
+    """d se k khel wale din aage (k<0 to peeche); mahine ke aakhri din (chhutti) nahi ginte."""
+    one = dt.timedelta(days=1 if k >= 0 else -1)
+    for _ in range(abs(k)):
+        d += one
+        if data.is_last_day(d):
+            d += one
+    return d
 
 
 def find(rows, gaps=(3, 4, 5, 6, 7), days=15, end=None, show="all"):
@@ -28,7 +39,7 @@ def find(rows, gaps=(3, 4, 5, 6, 7), days=15, end=None, show="all"):
     for d, v in by.items():
         for g, n in enumerate(v):
             where.setdefault(cls(n), {}).setdefault(d, []).append({"game": GAME_NAMES[g], "g": g, "n": int(n)})
-    td = lambda d, k: d + dt.timedelta(days=k)
+    td = shift
     chains = []
     for c, dates in where.items():
         for g in gaps:
@@ -46,14 +57,12 @@ def find(rows, gaps=(3, 4, 5, 6, 7), days=15, end=None, show="all"):
                 elif due > end:
                     status, nxt = "aane", None
                 else:
-                    status, nxt = ("chhuti" if data.is_last_day(due) else "miss"), None
-                if status == "aane" and data.is_last_day(due):
-                    status = "chhuti"
+                    status, nxt = "miss", None
                 chains.append({"cls": [c, (c % 10) * 10 + c // 10], "gap": g, "len": len(run), "status": status,
-                               "due": due.isoformat() if status in ("aane", "chhuti") else None,
+                               "due": due.isoformat() if status == "aane" else None,
                                "next_due": nxt.isoformat() if nxt else None,
                                "steps": [{"date": x.isoformat(), "hits": dates[x]} for x in run]})
-    order = {"aane": 0, "pass": 1, "miss": 2, "chhuti": 3}
+    order = {"aane": 0, "pass": 1, "miss": 2}
     chains.sort(key=lambda x: (order[x["status"]], x["due"] or "9", x["steps"][-1]["date"], x["cls"][0], x["gap"]))
     if show in order:
         chains = [x for x in chains if x["status"] == show]

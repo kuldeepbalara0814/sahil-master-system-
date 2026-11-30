@@ -100,14 +100,13 @@
 - `tests/test_core.py`: 6 test
 - `tests/test_fetcher.py`: 5 test
 - `tests/test_hafta.py`: 6 test
-- `tests/test_lab.py`: 174 test
+- `tests/test_lab.py`: 175 test
 - `tests/test_mcp.py`: 13 test
 - `tests/test_paper.py`: 7 test
 - `tests/test_server.py`: 8 test
 
-## HANDOFF ke aakhri faisle (kul 97)
+## HANDOFF ke aakhri faisle (kul 98)
 
-- 86. Hafta jaanch (user, 29 Nov 2026: "tracker har week dekhe kuch badal to nahi raha"):
 - 87. Haal wali 30 pocket (user haan, 29 Nov):
 - 88. Dana-Farak chhuti bug theek (29 Nov, Sonnet agent ne pakda, verify kiya):
 - 89. Dost sheet (user, 29 Nov: "dost wale me roz har number ki alag sheet, 4; month ke beech border; baaki dost ka niyam same"):
@@ -119,3 +118,4 @@
 - 95. Test theek (30 Nov):
 - 96. Naya roop "Raat" (user ki di hui raat.css, 30 Nov):
 - 97. Mahine ke aakhir me agle mahine ke "?" (user, 30 Nov: "closing ka data agle din opening me use hoga"):
+- 98. Gap filter ab khel wale din se (user, 30 Nov):

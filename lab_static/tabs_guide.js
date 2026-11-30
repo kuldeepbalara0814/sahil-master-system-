@@ -59,11 +59,11 @@ tabs.record=async function(m){
      el("td",{class:"b"},pr(ch.cls)),el("td",{},`${ch.gap} din`),
      el("td",{class:"small"},ch.steps.map(st=>`${dm(st.date)} ${st.hits.map(h=>h.game+" "+p2(h.n)).join("/")}`).join(" → ")),
      el("td",{},ch.due?dm(ch.due):(ch.next_due?"agla "+dm(ch.next_due):(ch.len>=3?dm(ch.steps[2].date):"-"))),
-     el("td",{},el("span",{class:"pill "+({aane:"o",pass:"g",miss:"r",chhuti:"m"}[ch.status])},ch.status_text))))))):el("p",{class:"mut"},"Is range me koi chain nahi bani."));
+     el("td",{},el("span",{class:"pill "+({aane:"o",pass:"g",miss:"r"}[ch.status])},ch.status_text))))))):el("p",{class:"mut"},"Is range me koi chain nahi bani."));
   }catch(e){gtab.replaceChildren(el("div",{class:"warn"},e.message));gres=null}
   show();dl.href=`/api/export/record.xlsx?from=${from.value}&to=${to.value}&${gq()}`}
  const gcard=el("div",{class:"card"},el("h2",{},"Gap Filter ",el("span",{class:"sub"},"(ek jaise gap se bane step)")),
-  el("p",{class:"mut"},"Ek number (ya uska palat) kisi bhi game me aaye aur wahi ek jitne din ke gap par dobara aaye to 2 step bane. 3rd step ab us tarikh par aane wala hai. Chart me narangi (ya alag rang) se mark hoga, 3rd step ki tarikh par 'NN?' likha aayega. Aa gaya to 'pass', nahi aaya to 'nahi aaya'."),
+  el("p",{class:"mut"},"Ek number (ya uska palat) kisi bhi game me aaye aur wahi ek jitne din ke gap par dobara aaye to 2 step bane. 3rd step ab us tarikh par aane wala hai. Din = khel wale din (line): mahine ke aakhri din ki chhutti nahi ginte, isliye mahine ke aakhir ka step agle mahine me padta hai. Chart me narangi (ya alag rang) se mark hoga, 3rd step ki tarikh par 'NN?' likha aayega. Aa gaya to 'pass', nahi aaya to 'nahi aaya'."),
   el("div",{class:"row"},el("span",{},"Gap (din):"),GAPS.map(g=>{const cb=el("input",{type:"checkbox",checked:gset.has(g),on:{change:()=>{cb.checked?gset.add(g):gset.delete(g);gload()}}});return el("label",{class:"chk"},cb,String(g))})),
   el("div",{class:"row"},el("span",{},"Pichle kitne din me step bane:"),gdays_in,QDAYS.map(n=>el("button",{class:"b g sm",on:{click:()=>{gdays=n;gdays_in.value=n;gload()}}},`${n}`))),
   el("div",{class:"row"},el("span",{},"Dikhao:"),el("select",{on:{change:e=>{gshow=e.target.value;gload()}}},[["all","Sab"],["aane","Sirf aane wale"],["pass","Sirf pass"],["miss","Sirf nahi aaya"]].map(([v,t])=>el("option",{value:v},t)))),
