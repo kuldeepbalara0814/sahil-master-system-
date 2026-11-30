@@ -573,6 +573,12 @@ User: AI review ke in sawalon (research/reviews/2026-11-29_sawal_jawab.txt: 1-20
 - Chhota: mahine ke pehle din Dost ki "is mahina" list khali (purana).
   ➜ **Sujhav:** Agla kram: hafta report app me; Naksha label; guide aap ke saath.
 
+### AL. Puzzle-Steps (007) ki khidki - user (30 Nov ~15:45), meri samajh; "haan" baaki, code nahi badla
+- Tarika wahi. 3 mahine me koi bhi 2 step (S1, S2; copy aur boundary same) mil jayein to S3, S4... aage usi mahine ya agle mahine, expiry tak.
+- S1/S2 Nov me -> S3, S4, S5, S6 Dec me bhi. S1/S2 Dec me -> S3/S4 Dec me.
+- Dec shuru = Sep gaya; Sep wale pattern ka koi kaam nahi.
+- Aaj ka code: S1 = pichhle se pichhla mahina, S2 = pichhla, S3 = aakhri data wala mahina; purane khule design 8 tak saath. Vote (30 jodi) me ginta hai.
+
 ## Badlav jo 30 Nov raat push hue (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
