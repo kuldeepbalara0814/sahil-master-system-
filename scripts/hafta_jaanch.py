@@ -18,7 +18,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
-from lab import baar, data, pockets  # noqa: E402
+from lab import baar, data, pockets, window  # noqa: E402
 
 HAAL_DIN, NAYE_DIN, PURANE_DIN, MIN_HAAL, ALARM_Z = 182, 56, 365, 60, 2.5
 
@@ -54,8 +54,11 @@ def locked(rows, window_log, state):
         if d in res and nums:
             out.setdefault(name, []).append((d, set(nums), res[d]))
 
-    for day, v in sorted(window_log.get("days", {}).items()):
-        add("lock: 30 jodi", day, [x["n"] for x in v.get("top30", [])])
+    # 30 jodi: window_log (150 din tak) + pockets.json (kabhi kaata nahi jata); result ke baad bani (late / 25 Nov se pehle) tokri nahi ginti
+    top = {day: [x["n"] for x in v.get("top30", [])] for day, v in window_log.get("days", {}).items() if day >= window.START.isoformat() and not v.get("late")}
+    top.update({day: v["lists"]["top30"] for day, v in state.get("days", {}).items() if not v.get("late") and v.get("lists", {}).get("top30")})
+    for day in sorted(top):
+        add("lock: 30 jodi", day, top[day])
     for day, v in sorted(state.get("days", {}).items()):
         if v.get("late"):
             continue

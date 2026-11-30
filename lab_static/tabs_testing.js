@@ -11,7 +11,7 @@ function pocket(p,j){
   el("h3",{style:"margin:0 0 6px"},p.naam),
   p.stop?el("div",{class:"warn"},"2 din lagatar fail - niyam: ruko"):null,
   el("p",{class:"small",style:"margin:4px 0"},`Balance ${rs(p.balance)} (`,el("span",{class:net>0?"ok":net<0?"bad":"mut"},rs(net)),`) | pass din ${t.pass_days}/${t.days} (random ${t.expected_pass}) | result hit ${t.hits}/${t.results} (random ${t.expected_hits}) | sabse lambi fail ${t.fail_max}`),
-  el("div",{class:"small"},el("b",{},`${j.started?"Aaj":"Abhi ke data se"} (${p.today.length}): `),p.today.map(p2n).join(" ")),
+  el("div",{class:"small"},el("b",{},`${j.started?"Agle khel ("+d2(j.play_date)+")":"Abhi ke data se"} (${p.today.length}): `),p.today.map(p2n).join(" ")),
   p.weeks.length?table(["Hafta (se)","Din","Pass","Fayda/Nuksan"],p.weeks.map(w=>el("tr",{},el("td",{},d2(w.week)),el("td",{},w.days),el("td",{},w.pass_days),el("td",{class:w.net>=0?"ok":"bad"},rs(w.net))))):null)}
 tabs.testing=async function(m){
  const j=await api("GET","/testing");

@@ -77,7 +77,8 @@ def statement(state, rows, manual, key):
     """Ek pocket ka poora hisaab: din-wise line, mahine-wise opening/closing, aur random se kitne hit din ki ummeed thi."""
     by = {d.isoformat(): v for d, v, _ in rows}
     bal, lines, months = CAPITAL, [], {}
-    tot = {"days": 0, "hit_days": 0, "expected_hit_days": 0.0, "spent": 0, "won": 0, "net": 0, "skipped": 0, "by_game": {g: 0 for g in GAMES}}
+    tot = {"days": 0, "hit_days": 0, "expected_hit_days": 0.0, "spent": 0, "won": 0, "net": 0, "skipped": 0, "by_game": {g: 0 for g in GAMES},
+           "res_hits": 0, "res_n": 0, "res_expected": 0.0, "pass_now": 0, "pass_max": 0, "fail_now": 0, "fail_max": 0}
     for date in sorted(state.get("days", {})):
         day = state["days"][date]
         if date < START.isoformat() or day.get("late"):
@@ -89,25 +90,38 @@ def statement(state, rows, manual, key):
         bal += ld["net"]
         spent = ld.get("spent", 0)
         won = spent + ld["net"]
+        # PASS DIN paise se alag (patterns/015): list ka koi number kisi bhi game me aaya; paisa kam wala din bhi ginta hai
+        first = next((g for g in GAMES if g in res and res[g] in set(nums)), None)
+        complete = all(g in res for g in GAMES)
+        passed = None if not nums else True if first else False if complete else None
         lines.append({"date": date, "count": len(nums), "numbers": nums, "results": res, "status": ld["status"], "hit": ld["hit"], "stop": ld["stop"],
-                      "spent": spent, "won": won, "net": ld["net"], "opening": opening, "balance": bal})
+                      "pass": passed, "spent": spent, "won": won, "net": ld["net"], "opening": opening, "balance": bal})
         m = months.setdefault(date[:7], {"month": date[:7], "opening": opening, "closing": bal, "net": 0, "hit_days": 0, "days": 0})
         m["closing"] = bal
         m["net"] += ld["net"]
-        if ld["status"] in ("hit", "no_hit"):
+        tot["spent"] += spent
+        tot["won"] += won
+        tot["net"] += ld["net"]
+        tot["skipped"] += ld["status"] == "low"
+        if passed is not None:
             m["days"] += 1
             tot["days"] += 1
-            tot["spent"] += spent
-            tot["won"] += won
-            tot["net"] += ld["net"]
             tot["expected_hit_days"] += 1 - (1 - len(nums) / 100) ** 4
-            if ld["status"] == "hit":
-                m["hit_days"] += 1
-                tot["hit_days"] += 1
-                tot["by_game"][ld["stop"]] += 1
-        elif ld["status"] == "low":
-            tot["skipped"] += 1
+            m["hit_days"] += passed
+            tot["hit_days"] += passed
+            if first:
+                tot["by_game"][first] += 1
+            run, other = ("pass", "fail") if passed else ("fail", "pass")
+            tot[run + "_now"] += 1
+            tot[other + "_now"] = 0
+            tot[run + "_max"] = max(tot[run + "_max"], tot[run + "_now"])
+        if complete and nums:                       # doosra paimana: ek-ek result hit % (015)
+            tot["res_hits"] += sum(res[g] in set(nums) for g in GAMES)
+            tot["res_n"] += 4
+            tot["res_expected"] += 4 * len(nums) / 100
     tot["expected_hit_days"] = round(tot["expected_hit_days"], 1)
+    tot["res_expected"] = round(tot["res_expected"], 1)
+    tot["res_pct"] = round(100 * tot["res_hits"] / tot["res_n"], 1) if tot["res_n"] else None
     return {"key": key, "naam": dict(LISTS)[key], "capital": CAPITAL, "balance": bal, "totals": tot, "months": list(months.values()), "lines": lines}
 
 
@@ -144,11 +158,11 @@ def xlsx(state, rows, manual=None):
     ix = wb.active
     ix.title = "Index"
     ix.append([f"Sahil Lab - Auto paper pockets (sirf kagaz ka hisaab). Shuru {START:%d-%b-%Y}, har pocket Rs {CAPITAL}."])
-    head(ix, ["Pocket", "Balance", "Fayda/Nuksan", "Din", "Hit din", "Random me ummeed (hit din)", "Kharcha", "Mila", "FB hit", "GB hit", "GL hit", "DS hit", "Paisa kam (din chhoota)"],
-         [30, 11, 13, 6, 8, 16, 10, 10, 7, 7, 7, 7, 12])
+    head(ix, ["Pocket", "Balance", "Fayda/Nuksan", "Din", "Hit din", "Random me ummeed (hit din)", "Kharcha", "Mila", "FB pehla", "GB pehla", "GL pehla", "DS pehla", "Paisa kam wale din", "Ek-ek result hit %", "Random %", "Lamba pass", "Lamba fail"],
+         [30, 11, 13, 6, 8, 16, 10, 10, 7, 7, 7, 7, 12, 14, 9, 9, 9])
     for s in all_s:
         t = s["totals"]
-        ix.append([s["naam"], s["balance"], s["balance"] - CAPITAL, t["days"], t["hit_days"], t["expected_hit_days"], t["spent"], t["won"]] + [t["by_game"][g] for g in GAMES] + [t["skipped"]])
+        ix.append([s["naam"], s["balance"], s["balance"] - CAPITAL, t["days"], t["hit_days"], t["expected_hit_days"], t["spent"], t["won"]] + [t["by_game"][g] for g in GAMES] + [t["skipped"], t["res_pct"], round(100 * t["res_expected"] / t["res_n"], 1) if t["res_n"] else None, t["pass_max"], t["fail_max"]])
     mh = wb.create_sheet("Mahine")
     head(mh, ["Pocket", "Mahina", "Opening", "Fayda/Nuksan", "Closing", "Din", "Hit din"], [30, 10, 11, 13, 11, 6, 8])
     for s in all_s:

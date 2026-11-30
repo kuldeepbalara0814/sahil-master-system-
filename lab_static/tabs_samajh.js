@@ -26,8 +26,8 @@ function niyam(){
 
 function onePocket(p,capital,compare){
  const net=p.balance-capital,t=p.totals;
- const done=p.lines.filter(x=>x.status==="hit"||x.status==="no_hit");
- const stop=!compare&&done.length>1&&done[0].status==="no_hit"&&done[1].status==="no_hit";
+ const done=p.lines.filter(x=>x.pass===true||x.pass===false);
+ const stop=!compare&&done.length>1&&!done[0].pass&&!done[1].pass;
  return sub(p.naam+(compare?" (sirf tulna)":""),
   el("p",{class:"small",style:"margin:4px 0"},"Balance "+rs(p.balance)+" | Fayda/Nuksan ",
    el("b",{class:net>0?"ok":net<0?"bad":"mut"},sign(net))),
@@ -122,7 +122,7 @@ function samajhPaisa(){
    el("p",{class:"mut small",style:"margin:4px 0"},"Elizabeth Warren aur Amelia Warren Tyagi, kitab \"All Your Worth\". Ye mota niyam hai; mehange sheher me zarurat 50% se upar ja sakti hai.")),
   sub("Unit 5: Mauka keemat (opportunity cost)",
    para("Jo paisa ya samay yahan laga, wo kahin aur kya deta?"),
-   para("Mahine me Rs 63,000 lagane par ausat ghata lagbhag Rs 3,150, yaani saal ka Rs 37,800. Itne me ghar ka koi zaruri kaam ho sakta tha.")),
+   para("30 jodi, pass par rukne wali seedhi me random khel me roz ausat lagbhag Rs 1,166 lagta hai, yaani mahine ka lagbhag Rs 35,000. Ausat ghata lagbhag Rs 1,750 mahina, saal ka Rs 21,000. Har din poora fail ho (Rs 2,100 roz) to isse zyada. Itne me ghar ka koi zaruri kaam ho sakta tha.")),
   sub("Unit 6: Emergency fund",
    para("Bimari, naukri ya koi aafat ke liye alag rakha paisa. Aam salah: 3 se 6 mahine ka kharch."),
    para("Mahine ka kharch Rs 20,000 ho to Rs 60,000 se 1,20,000. Pehle ye, baaki baad me.")))}
@@ -136,7 +136,7 @@ function sawaalLakh(){
   para("Pehle poochho: kab tak milega, aur pakka hai?"))}
 
 function hadd(){
- return fold("Hadd: paisa aur samay (khud bharo)",list([
+ return fold("Hadd: paisa aur samay (apni copy me likh lo)",list([
   "Mahine ki hadd mahine se PEHLE likho. Hadd khatam to us mahine band.",
   "Samay ki bhi hadd: roz app par kitne minute (udaharan: 15 minute).",
   "2 din lagatar fail par ruko aur thanda samay do; kitne ghante, khud tay karke likho.",

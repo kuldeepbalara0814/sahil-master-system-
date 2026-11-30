@@ -8,7 +8,8 @@ function table(head,rows){return el("div",{style:"overflow-x:auto"},el("table",{
 function detail(p){
  return el("div",{class:"card flat pk-detail"},
   el("h3",{style:"margin:0 0 6px"},p.naam),
-  el("p",{class:"small",style:"margin:0 0 6px"},`Balance ${rs(p.balance)} | hit ${p.totals.hit_days}/${p.totals.days} din (random me ummeed ${p.totals.expected_hit_days}) | FB ${p.totals.by_game.FB}, GB ${p.totals.by_game.GB}, GL ${p.totals.by_game.GL}, DS ${p.totals.by_game.DS}`),
+  el("p",{class:"small",style:"margin:0 0 6px"},`Balance ${rs(p.balance)} | pass ${p.totals.hit_days}/${p.totals.days} din (random me ummeed ${p.totals.expected_hit_days}) | pehli baar FB ${p.totals.by_game.FB}, GB ${p.totals.by_game.GB}, GL ${p.totals.by_game.GL}, DS ${p.totals.by_game.DS}`),
+  el("p",{class:"small",style:"margin:0 0 6px"},`Ek-ek result hit: ${p.totals.res_pct===null?"-":p.totals.res_pct+"%"} (${p.totals.res_hits}/${p.totals.res_n}; random ${p.totals.res_expected}) | lagatar pass abhi ${p.totals.pass_now}, lamba ${p.totals.pass_max} | lagatar fail abhi ${p.totals.fail_now}, lamba ${p.totals.fail_max}`),
   el("div",{class:"small"},el("b",{},`Aaj ki tokri (${p.today.length}): `),p.today.map(n=>String(n).padStart(2,"0")).join(" ")||"-"),
   p.months.length?table(["Mahina","Opening","Fayda/Nuksan","Closing"],p.months.map(m=>el("tr",{},el("td",{},m.month),el("td",{},rs(m.opening)),el("td",{class:m.net>=0?"ok":"bad"},rs(m.net)),el("td",{},rs(m.closing))))):null,
   p.lines.length?table(["Tarikh","Jodi","Haal","Kahan","Kharcha","Fayda/Nuksan","Balance"],p.lines.map(x=>el("tr",{},el("td",{},d2(x.date)),el("td",{},x.count),el("td",{class:x.status==="hit"?"ok":x.status==="no_hit"?"bad":"mut"},WORD[x.status]||x.status),

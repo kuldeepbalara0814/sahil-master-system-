@@ -12,6 +12,7 @@ from . import data, friends
 
 MONTHS = 6
 PERIODS = (("poora", "poora"), ("last3m", "3 mahine"), ("month", "is mahina"))
+LABEL = {"FD": "FB"}                                    # sheet me user ka shabd: FB
 COLOUR = {"self": "29B6F6", "poora": "1DE9B6", "last3m": "FFC107", "month": "FF9800"}
 
 
@@ -53,8 +54,8 @@ def xlsx(rows, fr=None):
     for game, x in zip(data.GAMES, rows[-1][1]):
         dost = {per: [f["n"] for f in friends.top_friends(fr.cnt[per], x, 3)] for per, _ in PERIODS}
         col = colours(x, dost)
-        ws = wb.create_sheet(f"{game} {x:02d}")
-        ws["A1"] = f"{game} ka {x:02d} ({last.isoformat()}) aur uske dost - sirf dekhne ke liye; test me random jaisa"
+        ws = wb.create_sheet(f"{LABEL.get(game, game)} {x:02d}")
+        ws["A1"] = f"{LABEL.get(game, game)} ka {x:02d} ({last.isoformat()}) aur uske dost - sirf dekhne ke liye; test me random jaisa"
         ws["A1"].font = bold
         names = [("self", f"{x:02d} / palat")] + [(per, nm + ": " + " ".join(f"{n:02d}" for n in dost[per])) for per, nm in PERIODS]
         for i, (key, text) in enumerate(names):
@@ -70,7 +71,7 @@ def xlsx(rows, fr=None):
             for g in range(4):
                 c = ws.cell(4, c0 + g)
                 c.border, c.fill = edge(g, top=True), head
-                c = ws.cell(5, c0 + g, data.GAMES[g])
+                c = ws.cell(5, c0 + g, LABEL.get(data.GAMES[g], data.GAMES[g]))
                 c.border, c.fill, c.font, c.alignment = edge(g, bottom=True), head, bold, mid
             c = ws.cell(4, c0, first.strftime("%b-%y"))
             c.font, c.alignment = bold, mid

@@ -566,6 +566,13 @@ User: AI review ke in sawalon (research/reviews/2026-11-29_sawal_jawab.txt: 1-20
 - Tulna: koi bhi 20 number 12 result me 93.1%; 2000 random set ka ausat 92.8% (44% itne ya behtar); yahi set kisi bhi 3 line me 92.3%.
   ➜ **Sujhav:** Baat sach hai (har baar lagbhag aata hai), par itna koi bhi 20 number karte hai; ise alag niyam mat maano.
 
+### AK. Agent ki ek-ek point jaanch (30 Nov dopahar) - kya hua
+- AG table purani ho gayi thi: O4 (balance shart) HO GAYA; O5 (paisa kam din) ab HO GAYA; 16/18 Samajh me ho gaye (calculator nahi); doosra paimana ki GINTI pehle bani hi nahi thi (sirf niyam), ab bani.
+- Theek kiya: HANDOFF 101.
+- BAAKI: nayi Guide (aap ke idea wali); paisa-samajh me calculator; hadd bharne ki jagah; Naksha par app me "random jaisa" label aur shuffle test; puzzle_pattern.py purani; Current 3 Month Pattern (app me tab nahi, chunne ki shart, family hint, tarika 3); "anubhav diary"; hafta report app me dikhti nahi; step-pattern ke research scripts me khud-jaanch.
+- Chhota: mahine ke pehle din Dost ki "is mahina" list khali (purana).
+  ➜ **Sujhav:** Agla kram: hafta report app me; Naksha label; guide aap ke saath.
+
 ## Badlav jo 30 Nov raat push hue (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).

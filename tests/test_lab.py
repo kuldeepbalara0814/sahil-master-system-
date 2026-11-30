@@ -281,6 +281,25 @@ class PatternIndexTests(unittest.TestCase):
                 self.assertEqual(c.get(u, query_string={"id": it["id"]}).status_code, 200, it["id"])
 
 
+class PocketLowDayTests(unittest.TestCase):
+    """30 Nov 2026: paisa kam wala din bhi pass/fail me ginta hai (015); ek-ek result hit % banta hai."""
+
+    def test_low_money_days_still_count_and_second_measure(self):
+        from lab import pockets
+        nums = list(range(30))
+        days = [dt.date(2026, 12, d) for d in range(1, 11)]
+        rows = [(d, [90, 91, 92, 93], "t") for d in days[:8]] + [(days[8], [90, 5, 92, 93], "t"), (days[9], [90, 91, 92, 93], "t")]
+        state = {"days": {d.isoformat(): {"lists": {"top30": nums}} for d in days}}
+        s = pockets.statement(state, rows, {}, "top30")
+        t = s["totals"]
+        self.assertEqual((t["days"], t["hit_days"]), (10, 1))
+        self.assertGreater(t["skipped"], 0)
+        self.assertEqual(t["net"], s["balance"] - pockets.CAPITAL)
+        self.assertEqual((t["res_hits"], t["res_n"], t["res_pct"]), (1, 40, 2.5))
+        self.assertEqual((t["fail_max"], t["fail_now"], t["pass_max"]), (8, 1, 1))
+        self.assertTrue(pockets.xlsx(state, rows, {}))
+
+
 class BandTests(unittest.TestCase):
     def test_rashi_families_match_user(self):
         fam = {k: sorted(v) for k, v in band.RASHIS.items()}
@@ -2212,7 +2231,7 @@ class DostSheetTests(unittest.TestCase):
         res = c.get("/api/dost_sheet.xlsx")
         self.assertEqual(res.status_code, 200)
         wb = load_workbook(io.BytesIO(res.data))
-        self.assertEqual(wb.sheetnames, [f"{g} {n:02d}" for g, n in zip(data.GAMES, rows[-1][1])])
+        self.assertEqual(wb.sheetnames, [f"{g} {n:02d}" for g, n in zip(("FB", "GB", "GL", "DS"), rows[-1][1])])
         ws = wb[wb.sheetnames[0]]
         for m in range(dost_sheet.MONTHS):
             self.assertEqual(ws.cell(10, 2 + m * 4).border.left.style, "thick")

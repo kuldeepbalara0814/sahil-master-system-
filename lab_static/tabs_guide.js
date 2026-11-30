@@ -144,7 +144,8 @@ tabs.guide=async function(m){
   "AAJ KI LIST: roz ka single jodi (kal ka GB number, FB+GL+DS par) aur har game ki 10 number ki list. Aaj ke result daalo to baad ke game ki list badal jaati hai.",
   "LAB: apna idea apni bhasha me likho, computer 13 saal ke result par test karta hai (neeche dekho).",
   "PAPER TRADING: kalpnik paisa se bet lagti hai, result aate hi jeet/haar apne aap, aur Monitor batata hai ki asar chal raha hai ya ghat gaya.",
-  "RECORD: kab se kab tak ka chahiye chuno, chart dekho aur Excel download karo (aap ki sheet jaisa)."]));
+  "RECORD: kab se kab tak ka chahiye chuno, chart dekho aur Excel download karo (aap ki sheet jaisa).",
+  "AUTO POCKET (Monitor tab): har list ka apna Rs 15,000 kagaz pocket, 01 Dec 2026 se. SAB PATTERN: saare pattern ek jagah. SAMAJH: niyam, budget, hisaab aur sawal-jawab. TESTING: naye vichar alag pocket me parakh me. Chaaron 'Aur' menu me."]));
  m.append(sec("Lab kaise use karein",[
   "Idea apni bhasha me likho, jaise: 'kal GB me jo aaya wahi aaj FB me lagao', 'kal GB ka palat aaj GL me', 'FB me 30 ke top 5 dost lagao', 'pichle 30 din me sabse zyada aaye wo 10 number GB me'.",
   "'Samjho' dabao. Computer likhega 'maine ye samjha'. Galat ho to 'Galat samjha?' kholkar dropdown se theek karo.",
@@ -153,7 +154,7 @@ tabs.guide=async function(m){
   "Sabse zaroori: 'Pehle ka hissa' aur 'Baad ka hissa' alag dekho. Purane saal me chala idea aaj nahi chalta to bharosa mat karo.",
   "Mumkin cheezein: kal/parso/N din pehle ka kisi bhi game ka number, wahi/palat/+1/-1/family/dost, number fix (30 aaye to...), hot/cold number, din (Somvar...) ka filter."]));
  m.append(sec("Roz ka routine",[
-  "Subah 7 baje: GitHub Action kal ki poori line lata hai (DS subah 5:30 ko khulta hai). Paper bet settle hoti hai aur aaj ki nayi bet lagti hai.",
+  "Din me kai baar app nayi line dekhti hai; subah DS ke baad kal ki poori line aati hai (DS subah 5:30 ko khulta hai). Paper bet settle hoti hai aur aaj ki nayi bet lagti hai.",
   "Aap: 'Aaj ki List' dekho, chaho to apni paper bet lagao. Shaam ko FB/GB/GL ke result upar likhkar agle game ki list dekho.",
   "Mahine me ek baar 'Monitor' dekho: hit % break-even (1.05%) se upar hai ya nahi."]));
  m.append(sec("Padhne ka tareeka",[
