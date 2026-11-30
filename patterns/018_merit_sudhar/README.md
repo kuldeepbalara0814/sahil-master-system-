@@ -561,6 +561,11 @@ User: AI review ke in sawalon (research/reviews/2026-11-29_sawal_jawab.txt: 1-20
 8. (user "haan, kal jod dena") Samajh tab me jodo: 50-30-20; mauka keemat; emergency fund; Rs 10 lakh banaam Rs 500 roz wala udaharan; samay aur mahine ki hadd; har niyam kis kitab ka vichar hai - jaanch kar likhna.
   ➜ **Sujhav:** Pehle 1, phir 2; naya kaam tab tak nahi.
 
+### AJ. User ka sawal (30 Nov): 02 04 06 08 24 26 28 46 48 68 palat samet (20 number) - tarikh 01-03 (DS tak) me ek aata hai?
+- 2013 - Nov 2026, 167 mahine: aaya 156 (93.4%); fail 11 mahine; lagatar fail sabse lamba 3; abhi 32 lagatar pass. Pehli baar 1 tarikh 99, 2 tarikh 40, 3 tarikh 17.
+- Tulna: koi bhi 20 number 12 result me 93.1%; 2000 random set ka ausat 92.8% (44% itne ya behtar); yahi set kisi bhi 3 line me 92.3%.
+  ➜ **Sujhav:** Baat sach hai (har baar lagbhag aata hai), par itna koi bhi 20 number karte hai; ise alag niyam mat maano.
+
 ## Badlav jo 30 Nov raat push hue (branch payout-95)
 - 95 guna har jagah (HANDOFF 85); hafta jaanch tracker (86); Haal wali 30 pocket (87); Dana chhuti bug (88).
   ➜ **Sujhav:** Chaaron push karo (kagaz hi hai, 223 tests pass).
