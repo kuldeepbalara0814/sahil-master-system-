@@ -187,28 +187,34 @@ def _windows(rows):
     return D, vals, i2, i1, i0
 
 
-def _search(vals, D, N, rem, ym, Ls, only, part):
-    """Ek window (Step 1/2/3 = ym ke pichle se pichla, pichla, ym) ke saare design: {(L, x, y): (score, r)}."""
-    i2, i1, i0 = _months(D, ym)
-    if len(i2) < 12 or len(i1) < 12 or len(i0) < 1:
-        return {}
+def window_start(D):
+    """Khidki (user, 30 Nov 2026): khelne wale din ka mahina + pichhle 2. December aate hi September gaya."""
+    play = data.play_date([(D[-1], None, None)])
+    m = _prev_ym(_prev_ym((play.year, play.month)))
+    return dt.date(m[0], m[1], 1)
+
+
+def _search(vals, D, N, rem, Ls, only, part):
+    """Khidki ke andar S1 aur S2 KAHIN BHI (ek mahine me bhi, bina ek dusre par chadhe); S3 unke baad, box abhi khula.
+    S1 wala mahina khidki se bahar gaya to design khatam (Oct ka S1 Dec ke ant tak, Nov ka Jan tak). -> {(L, x, y): (score, r)}"""
+    first = window_start(D)
+    w0 = next((i for i, d in enumerate(D) if d >= first), N)
     best = {}
     for L in Ls:
         if only and only[0] != L:
             continue
-        A = [x for x in range(i2[0], i2[-1] - L + 2)]
-        B = [x for x in range(i1[0], i1[-1] - L + 2)]
-        lk_b = {y: _keyed(vals, y, L) for y in B}
-        for x in A:
-            lx = _keyed(vals, x, L)
-            if len(lx) < 2:
+        starts = range(w0, N - L + 1)
+        keys = {x: _keyed(vals, x, L) for x in starts}
+        for x in starts:
+            lx = keys[x]
+            if len(lx) < 2 or (only and only[1] != x):
                 continue
-            for y in B:
-                if only and (only[1], only[2]) != (x, y):
+            for y in range(x + L, N - L + 1):
+                if only and only[2] != y:
                     continue
-                if len(set(lx) & set(lk_b[y])) < 2:
+                if len(set(lx) & set(keys[y])) < 2:
                     continue
-                for c in range(i0[0], i0[-1] + 1):                       # Step 3 ki shuruat usi window ke 'current' mahine ke andar
+                for c in range(max(y + L, N - L), N):              # S3: S2 ke baad, box me aaj / aage ka din bacha ho
                     if c + L - 1 < N - 1 or c + L - 1 > N - 1 + len(rem):
                         continue
                     r = analyse(vals, D, x, y, c, L, part)
@@ -234,19 +240,13 @@ def _pick(best, top, only):
     return out
 
 
-CARRY = 8           # mahina badalne par purani window ke (abhi khule) design jo naye mahine me chal rahe hain (top jitne, taaki beech me gayab na hon)
-
-
 def find(rows, Ls=LS, top=8, only=None, part=False):
-    """-> list of analyse() dict (sabse achhe). Current window ke `top` design + purani window (pichhla mahina 'current' tha) ke wo design
-    jinki Step 3 boundary abhi khuli hai aur naye mahine me chal rahi hai (CARRY tak) - taaki PASS/FAIL ka pata lagta rahe."""
-    D, vals, i2, i1, i0 = _windows(rows)
+    """-> list of analyse() dict (sabse achhe `top`). Khidki: khelne wala mahina + pichhle 2 (window_start); usse purana design nahi."""
+    D = [r[0] for r in rows]
+    vals = [list(r[1]) for r in rows]
     N = len(vals)
     rem = _fut(D[-1])
-    cur = (D[-1].year, D[-1].month)
-    out = _pick(_search(vals, D, N, rem, cur, Ls, only, part), top, only)
-    if not (only and out):
-        out = out + _pick(_search(vals, D, N, rem, _prev_ym(cur), Ls, only, part), CARRY, only)
+    out = _pick(_search(vals, D, N, rem, Ls, only, part), top, only)
     for r in out:
         r["copies"] = extra_copies(vals, r)
     return out
@@ -329,7 +329,7 @@ def scan(rows, asof, partial=None):
     items = [item(r, rows2, today, bool(prow)) for r in res]
     live = sum(1 for i in items if i["status"] == "aaj")
     extra = f" Aadhi line judi hai ({', '.join(part['results'])} aa chuke)." if part else ""
-    summary = (f"3 mahine ek sheet par step 1 (pichle se pichla mahina), step 2 (pichla mahina), step 3 (current): {len(items)} design mile, {live} abhi chal rahe. "
+    summary = (f"3 mahine ki khidki (khelne wala mahina + pichhle 2): S1, S2 kahin bhi, S3 unke baad: {len(items)} design mile, {live} abhi chal rahe. "
                "Ye khoj hai; random data me bhi aise milan aate hai, isliye pass/fail se parkho." + extra)
     return {"summary": summary, "items": items}
 

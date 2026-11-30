@@ -105,9 +105,8 @@
 - `tests/test_paper.py`: 7 test
 - `tests/test_server.py`: 8 test
 
-## HANDOFF ke aakhri faisle (kul 101)
+## HANDOFF ke aakhri faisle (kul 102)
 
-- 90. Current 3 Month Pattern (user, 30 Nov: "lock kar do, is naam se push"):
 - 91. User ke faisle A5 aur E5 (30 Nov raat):
 - 92. User (30 Nov ~01:05):
 - 93. Samajh aur Testing tab (user, 30 Nov):
@@ -119,3 +118,4 @@
 - 99. Dana-Farak box khel wale din se (user, 30 Nov):
 - 100. Sab Pattern index aur number wala box (user, 30 Nov):
 - 101. Agent jaanch ke bug theek (30 Nov):
+- 102. Puzzle-Steps (007) ki khidki (user, 30 Nov; BRANCH khidki-007, live "haan" par):
