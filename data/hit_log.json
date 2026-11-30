@@ -18770,12 +18770,61 @@
      }
     },
     {
+     "id": "dana:gap:2026-11-27-0:2026-11-27-1",
+     "name": "Dana-gap-27Nov",
+     "title": "09 dana-farak | 27 Nov se",
+     "lines": [
+      "Pair: 27 Nov FB 98 + 27 Nov GB 19 (beech ka number gayab).",
+      "Khelo: 09 90 (01 Dec ke DS tak, 14 game baaki)."
+     ],
+     "targets": [
+      {
+       "game": "ALL",
+       "numbers": [
+        9,
+        90
+       ]
+      }
+     ],
+     "pattern": {
+      "id": "005",
+      "key": "dana",
+      "naam": "Dana-Farak"
+     }
+    },
+    {
+     "id": "dana:farak:2026-11-27-2:2026-11-28-2",
+     "name": "Dana-farak-27Nov",
+     "title": "78 dana-farak | 27 Nov se",
+     "lines": [
+      "Pair: 27 Nov GL 79 + 28 Nov GL 87 (dana 10/01 ka farak).",
+      "Khelo: 78 79 87 97 (01 Dec ke DS tak, 9 game baaki).",
+      "Part 2 spot (series): 08 77 80 (khelna aap ki marzi)"
+     ],
+     "targets": [
+      {
+       "game": "ALL",
+       "numbers": [
+        78,
+        79,
+        87,
+        97
+       ]
+      }
+     ],
+     "pattern": {
+      "id": "005",
+      "key": "dana",
+      "naam": "Dana-Farak"
+     }
+    },
+    {
      "id": "dana:farak:2026-11-28-1:2026-11-28-3",
      "name": "Dana-farak-28Nov",
      "title": "47 dana-farak | 28 Nov se",
      "lines": [
       "Pair: 28 Nov GB 84 + 28 Nov DS 47 (dana 10/01 ka farak).",
-      "Khelo: 47 48 74 84 (01 Dec ke DS tak, 8 game baaki).",
+      "Khelo: 47 48 74 84 (02 Dec ke DS tak, 12 game baaki).",
       "Part 2 spot (series): 46 49 64 94 (khelna aap ki marzi)"
      ],
      "targets": [
@@ -18801,7 +18850,7 @@
      "title": "07 dana-farak | 29 Nov se",
      "lines": [
       "Pair: 29 Nov FB 69 + 29 Nov DS 70 (dana 10/01 ka farak).",
-      "Khelo: 07 69 70 96 (02 Dec ke DS tak, 8 game baaki).",
+      "Khelo: 07 69 70 96 (03 Dec ke DS tak, 12 game baaki).",
       "Part 2 spot (series): 17 68 71 86 (khelna aap ki marzi)"
      ],
      "targets": [
@@ -18822,12 +18871,136 @@
      }
     },
     {
+     "id": "dana:gap:2026-11-27-0:2026-11-28-2",
+     "name": "Dana-gap-27Nov",
+     "title": "88 dana-farak | 27 Nov se | confusion",
+     "lines": [
+      "Pair: 27 Nov FB 98 + 28 Nov GL 87 (beech ka number gayab).",
+      "Khelo: 88 (01 Dec ke DS tak, 9 game baaki).",
+      "Is box me ek se zyada pair ban gaye, game saaf nahi bana, confusion hai. Khelne se pehle apne anubhav se soch-vichar karo. Skip karna uchit ho sakta hai."
+     ],
+     "targets": [
+      {
+       "game": "ALL",
+       "numbers": [
+        88
+       ]
+      }
+     ],
+     "pattern": {
+      "id": "005",
+      "key": "dana",
+      "naam": "Dana-Farak"
+     }
+    },
+    {
+     "id": "dana:gap:2026-11-27-3:2026-11-28-3",
+     "name": "Dana-gap-27Nov",
+     "title": "46 dana-farak | 27 Nov se | confusion",
+     "lines": [
+      "Pair: 27 Nov DS 54 + 28 Nov DS 47 (beech ka number gayab).",
+      "Khelo: 46 64 (01 Dec ke DS tak, 8 game baaki).",
+      "Is box me ek se zyada pair ban gaye, game saaf nahi bana, confusion hai. Khelne se pehle apne anubhav se soch-vichar karo. Skip karna uchit ho sakta hai."
+     ],
+     "targets": [
+      {
+       "game": "ALL",
+       "numbers": [
+        46,
+        64
+       ]
+      }
+     ],
+     "pattern": {
+      "id": "005",
+      "key": "dana",
+      "naam": "Dana-Farak"
+     }
+    },
+    {
+     "id": "dana:gap:2026-11-27-0:2026-11-29-0",
+     "name": "Dana-gap-27Nov",
+     "title": "79 dana-farak | 27 Nov se | confusion",
+     "lines": [
+      "Pair: 27 Nov FB 98 + 29 Nov FB 69 (beech ka number gayab).",
+      "Khelo: 79 97 (01 Dec ke DS tak, 7 game baaki).",
+      "Is box me ek se zyada pair ban gaye, game saaf nahi bana, confusion hai. Khelne se pehle apne anubhav se soch-vichar karo. Skip karna uchit ho sakta hai."
+     ],
+     "targets": [
+      {
+       "game": "ALL",
+       "numbers": [
+        79,
+        97
+       ]
+      }
+     ],
+     "pattern": {
+      "id": "005",
+      "key": "dana",
+      "naam": "Dana-Farak"
+     }
+    },
+    {
+     "id": "dana:farak:2026-11-27-2:2026-11-29-0",
+     "name": "Dana-farak-27Nov",
+     "title": "69 dana-farak | 27 Nov se | confusion",
+     "lines": [
+      "Pair: 27 Nov GL 79 + 29 Nov FB 69 (dana 10/01 ka farak).",
+      "Khelo: 69 79 96 97 (01 Dec ke DS tak, 7 game baaki).",
+      "Part 2 spot (series): 59 89 95 98 (khelna aap ki marzi)",
+      "Is box me ek se zyada pair ban gaye, game saaf nahi bana, confusion hai. Khelne se pehle apne anubhav se soch-vichar karo. Skip karna uchit ho sakta hai."
+     ],
+     "targets": [
+      {
+       "game": "ALL",
+       "numbers": [
+        69,
+        79,
+        96,
+        97
+       ]
+      }
+     ],
+     "pattern": {
+      "id": "005",
+      "key": "dana",
+      "naam": "Dana-Farak"
+     }
+    },
+    {
+     "id": "dana:farak:2026-11-27-3:2026-11-29-1",
+     "name": "Dana-farak-27Nov",
+     "title": "45 dana-farak | 27 Nov se | confusion",
+     "lines": [
+      "Pair: 27 Nov DS 54 + 29 Nov GB 55 (dana 10/01 ka farak).",
+      "Khelo: 45 54 55 (01 Dec ke DS tak, 6 game baaki).",
+      "Part 2 spot (series): 35 53 56 65 (khelna aap ki marzi)",
+      "Is box me ek se zyada pair ban gaye, game saaf nahi bana, confusion hai. Khelne se pehle apne anubhav se soch-vichar karo. Skip karna uchit ho sakta hai."
+     ],
+     "targets": [
+      {
+       "game": "ALL",
+       "numbers": [
+        45,
+        54,
+        55
+       ]
+      }
+     ],
+     "pattern": {
+      "id": "005",
+      "key": "dana",
+      "naam": "Dana-Farak"
+     }
+    },
+    {
      "id": "dana:farak:2026-11-28-0:2026-11-29-3",
      "name": "Dana-farak-28Nov",
      "title": "06 dana-farak | 28 Nov se | confusion",
      "lines": [
       "Pair: 28 Nov FB 60 + 29 Nov DS 70 (dana 10/01 ka farak).",
-      "Khelo: 06 07 60 70 (01 Dec ke DS tak, 4 game baaki).",
+      "Khelo: 06 07 60 70 (02 Dec ke DS tak, 8 game baaki).",
       "Part 2 spot (series): 05 08 50 80 (khelna aap ki marzi)",
       "Is box me ek se zyada pair ban gaye, game saaf nahi bana, confusion hai. Khelne se pehle apne anubhav se soch-vichar karo. Skip karna uchit ho sakta hai."
      ],

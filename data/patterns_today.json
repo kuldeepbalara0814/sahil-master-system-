@@ -1,8 +1,8 @@
 {
- "schema": 6,
+ "schema": 7,
  "asof": "2026-11-29",
  "play_date": "2026-12-01",
- "time": "2026-11-30T06:32:31+05:30",
+ "time": "2026-11-30T15:46:52+05:30",
  "patterns": [
   {
    "id": "001",
@@ -6224,9 +6224,90 @@
    "about": "4 din ke box me do number jinme dana 10/01 ka farak (palat samet). Pair banne ke baad box ke aakhri DS tak pair ke number khelte hain; series ke agle/pichle number spot. Ek se zyada pair ho to confusion note.",
    "items": [
     {
-     "id": "dana:farak:2026-11-28-1:2026-11-28-3",
+     "id": "dana:gap:2026-11-27-0:2026-11-27-1",
      "kind": "dana",
      "end": "2026-12-01",
+     "name": "Dana-gap-27Nov",
+     "status": "aaj",
+     "strength": "info",
+     "ambiguous": false,
+     "loc": [],
+     "title": "09 dana-farak | 27 Nov se",
+     "lines": [
+      "Pair: 27 Nov FB 98 + 27 Nov GB 19 (beech ka number gayab).",
+      "Khelo: 09 90 (01 Dec ke DS tak, 14 game baaki)."
+     ],
+     "target": {
+      "date": "2026-12-01",
+      "games": "baaki game, 01 Dec DS tak",
+      "numbers": [
+       9,
+       90
+      ]
+     },
+     "targets": [
+      {
+       "game": "ALL",
+       "numbers": [
+        9,
+        90
+       ]
+      }
+     ],
+     "pattern": {
+      "id": "005",
+      "key": "dana",
+      "naam": "Dana-Farak"
+     },
+     "new": false
+    },
+    {
+     "id": "dana:farak:2026-11-27-2:2026-11-28-2",
+     "kind": "dana",
+     "end": "2026-12-01",
+     "name": "Dana-farak-27Nov",
+     "status": "aaj",
+     "strength": "info",
+     "ambiguous": false,
+     "loc": [],
+     "title": "78 dana-farak | 27 Nov se",
+     "lines": [
+      "Pair: 27 Nov GL 79 + 28 Nov GL 87 (dana 10/01 ka farak).",
+      "Khelo: 78 79 87 97 (01 Dec ke DS tak, 9 game baaki).",
+      "Part 2 spot (series): 08 77 80 (khelna aap ki marzi)"
+     ],
+     "target": {
+      "date": "2026-12-01",
+      "games": "baaki game, 01 Dec DS tak",
+      "numbers": [
+       78,
+       79,
+       87,
+       97
+      ]
+     },
+     "targets": [
+      {
+       "game": "ALL",
+       "numbers": [
+        78,
+        79,
+        87,
+        97
+       ]
+      }
+     ],
+     "pattern": {
+      "id": "005",
+      "key": "dana",
+      "naam": "Dana-Farak"
+     },
+     "new": false
+    },
+    {
+     "id": "dana:farak:2026-11-28-1:2026-11-28-3",
+     "kind": "dana",
+     "end": "2026-12-02",
      "name": "Dana-farak-28Nov",
      "status": "aaj",
      "strength": "info",
@@ -6235,12 +6316,12 @@
      "title": "47 dana-farak | 28 Nov se",
      "lines": [
       "Pair: 28 Nov GB 84 + 28 Nov DS 47 (dana 10/01 ka farak).",
-      "Khelo: 47 48 74 84 (01 Dec ke DS tak, 8 game baaki).",
+      "Khelo: 47 48 74 84 (02 Dec ke DS tak, 12 game baaki).",
       "Part 2 spot (series): 46 49 64 94 (khelna aap ki marzi)"
      ],
      "target": {
       "date": "2026-12-01",
-      "games": "baaki game, 01 Dec DS tak",
+      "games": "baaki game, 02 Dec DS tak",
       "numbers": [
        47,
        48,
@@ -6269,7 +6350,7 @@
     {
      "id": "dana:farak:2026-11-29-0:2026-11-29-3",
      "kind": "dana",
-     "end": "2026-12-02",
+     "end": "2026-12-03",
      "name": "Dana-farak-29Nov",
      "status": "aaj",
      "strength": "info",
@@ -6278,12 +6359,12 @@
      "title": "07 dana-farak | 29 Nov se",
      "lines": [
       "Pair: 29 Nov FB 69 + 29 Nov DS 70 (dana 10/01 ka farak).",
-      "Khelo: 07 69 70 96 (02 Dec ke DS tak, 8 game baaki).",
+      "Khelo: 07 69 70 96 (03 Dec ke DS tak, 12 game baaki).",
       "Part 2 spot (series): 17 68 71 86 (khelna aap ki marzi)"
      ],
      "target": {
       "date": "2026-12-01",
-      "games": "baaki game, 02 Dec DS tak",
+      "games": "baaki game, 03 Dec DS tak",
       "numbers": [
        7,
        69,
@@ -6310,9 +6391,210 @@
      "new": true
     },
     {
-     "id": "dana:farak:2026-11-28-0:2026-11-29-3",
+     "id": "dana:gap:2026-11-27-0:2026-11-28-2",
      "kind": "dana",
      "end": "2026-12-01",
+     "name": "Dana-gap-27Nov",
+     "status": "aaj",
+     "strength": "info",
+     "ambiguous": true,
+     "loc": [],
+     "title": "88 dana-farak | 27 Nov se | confusion",
+     "lines": [
+      "Pair: 27 Nov FB 98 + 28 Nov GL 87 (beech ka number gayab).",
+      "Khelo: 88 (01 Dec ke DS tak, 9 game baaki).",
+      "Is box me ek se zyada pair ban gaye, game saaf nahi bana, confusion hai. Khelne se pehle apne anubhav se soch-vichar karo. Skip karna uchit ho sakta hai."
+     ],
+     "target": {
+      "date": "2026-12-01",
+      "games": "baaki game, 01 Dec DS tak",
+      "numbers": [
+       88
+      ]
+     },
+     "targets": [
+      {
+       "game": "ALL",
+       "numbers": [
+        88
+       ]
+      }
+     ],
+     "pattern": {
+      "id": "005",
+      "key": "dana",
+      "naam": "Dana-Farak"
+     },
+     "new": false
+    },
+    {
+     "id": "dana:gap:2026-11-27-3:2026-11-28-3",
+     "kind": "dana",
+     "end": "2026-12-01",
+     "name": "Dana-gap-27Nov",
+     "status": "aaj",
+     "strength": "info",
+     "ambiguous": true,
+     "loc": [],
+     "title": "46 dana-farak | 27 Nov se | confusion",
+     "lines": [
+      "Pair: 27 Nov DS 54 + 28 Nov DS 47 (beech ka number gayab).",
+      "Khelo: 46 64 (01 Dec ke DS tak, 8 game baaki).",
+      "Is box me ek se zyada pair ban gaye, game saaf nahi bana, confusion hai. Khelne se pehle apne anubhav se soch-vichar karo. Skip karna uchit ho sakta hai."
+     ],
+     "target": {
+      "date": "2026-12-01",
+      "games": "baaki game, 01 Dec DS tak",
+      "numbers": [
+       46,
+       64
+      ]
+     },
+     "targets": [
+      {
+       "game": "ALL",
+       "numbers": [
+        46,
+        64
+       ]
+      }
+     ],
+     "pattern": {
+      "id": "005",
+      "key": "dana",
+      "naam": "Dana-Farak"
+     },
+     "new": false
+    },
+    {
+     "id": "dana:gap:2026-11-27-0:2026-11-29-0",
+     "kind": "dana",
+     "end": "2026-12-01",
+     "name": "Dana-gap-27Nov",
+     "status": "aaj",
+     "strength": "info",
+     "ambiguous": true,
+     "loc": [],
+     "title": "79 dana-farak | 27 Nov se | confusion",
+     "lines": [
+      "Pair: 27 Nov FB 98 + 29 Nov FB 69 (beech ka number gayab).",
+      "Khelo: 79 97 (01 Dec ke DS tak, 7 game baaki).",
+      "Is box me ek se zyada pair ban gaye, game saaf nahi bana, confusion hai. Khelne se pehle apne anubhav se soch-vichar karo. Skip karna uchit ho sakta hai."
+     ],
+     "target": {
+      "date": "2026-12-01",
+      "games": "baaki game, 01 Dec DS tak",
+      "numbers": [
+       79,
+       97
+      ]
+     },
+     "targets": [
+      {
+       "game": "ALL",
+       "numbers": [
+        79,
+        97
+       ]
+      }
+     ],
+     "pattern": {
+      "id": "005",
+      "key": "dana",
+      "naam": "Dana-Farak"
+     },
+     "new": true
+    },
+    {
+     "id": "dana:farak:2026-11-27-2:2026-11-29-0",
+     "kind": "dana",
+     "end": "2026-12-01",
+     "name": "Dana-farak-27Nov",
+     "status": "aaj",
+     "strength": "info",
+     "ambiguous": true,
+     "loc": [],
+     "title": "69 dana-farak | 27 Nov se | confusion",
+     "lines": [
+      "Pair: 27 Nov GL 79 + 29 Nov FB 69 (dana 10/01 ka farak).",
+      "Khelo: 69 79 96 97 (01 Dec ke DS tak, 7 game baaki).",
+      "Part 2 spot (series): 59 89 95 98 (khelna aap ki marzi)",
+      "Is box me ek se zyada pair ban gaye, game saaf nahi bana, confusion hai. Khelne se pehle apne anubhav se soch-vichar karo. Skip karna uchit ho sakta hai."
+     ],
+     "target": {
+      "date": "2026-12-01",
+      "games": "baaki game, 01 Dec DS tak",
+      "numbers": [
+       69,
+       79,
+       96,
+       97
+      ]
+     },
+     "targets": [
+      {
+       "game": "ALL",
+       "numbers": [
+        69,
+        79,
+        96,
+        97
+       ]
+      }
+     ],
+     "pattern": {
+      "id": "005",
+      "key": "dana",
+      "naam": "Dana-Farak"
+     },
+     "new": true
+    },
+    {
+     "id": "dana:farak:2026-11-27-3:2026-11-29-1",
+     "kind": "dana",
+     "end": "2026-12-01",
+     "name": "Dana-farak-27Nov",
+     "status": "aaj",
+     "strength": "info",
+     "ambiguous": true,
+     "loc": [],
+     "title": "45 dana-farak | 27 Nov se | confusion",
+     "lines": [
+      "Pair: 27 Nov DS 54 + 29 Nov GB 55 (dana 10/01 ka farak).",
+      "Khelo: 45 54 55 (01 Dec ke DS tak, 6 game baaki).",
+      "Part 2 spot (series): 35 53 56 65 (khelna aap ki marzi)",
+      "Is box me ek se zyada pair ban gaye, game saaf nahi bana, confusion hai. Khelne se pehle apne anubhav se soch-vichar karo. Skip karna uchit ho sakta hai."
+     ],
+     "target": {
+      "date": "2026-12-01",
+      "games": "baaki game, 01 Dec DS tak",
+      "numbers": [
+       45,
+       54,
+       55
+      ]
+     },
+     "targets": [
+      {
+       "game": "ALL",
+       "numbers": [
+        45,
+        54,
+        55
+       ]
+      }
+     ],
+     "pattern": {
+      "id": "005",
+      "key": "dana",
+      "naam": "Dana-Farak"
+     },
+     "new": true
+    },
+    {
+     "id": "dana:farak:2026-11-28-0:2026-11-29-3",
+     "kind": "dana",
+     "end": "2026-12-02",
      "name": "Dana-farak-28Nov",
      "status": "aaj",
      "strength": "info",
@@ -6321,13 +6603,13 @@
      "title": "06 dana-farak | 28 Nov se | confusion",
      "lines": [
       "Pair: 28 Nov FB 60 + 29 Nov DS 70 (dana 10/01 ka farak).",
-      "Khelo: 06 07 60 70 (01 Dec ke DS tak, 4 game baaki).",
+      "Khelo: 06 07 60 70 (02 Dec ke DS tak, 8 game baaki).",
       "Part 2 spot (series): 05 08 50 80 (khelna aap ki marzi)",
       "Is box me ek se zyada pair ban gaye, game saaf nahi bana, confusion hai. Khelne se pehle apne anubhav se soch-vichar karo. Skip karna uchit ho sakta hai."
      ],
      "target": {
       "date": "2026-12-01",
-      "games": "baaki game, 01 Dec DS tak",
+      "games": "baaki game, 02 Dec DS tak",
       "numbers": [
        6,
        7,
@@ -6939,30 +7221,6 @@
      "new": false
     },
     {
-     "id": "dana:gap:2026-11-27-0:2026-11-27-1",
-     "kind": "dana",
-     "end": "2026-11-30",
-     "name": "Dana-gap-27Nov",
-     "status": "fail",
-     "strength": "info",
-     "ambiguous": false,
-     "loc": [],
-     "title": "09 dana-farak | 27 Nov se",
-     "lines": [
-      "Pair: 27 Nov FB 98 + 27 Nov GB 19 (beech ka number gayab).",
-      "Khelo: 09 90 (30 Nov ke DS tak, 10 game baaki).",
-      "FAIL: box poora, koi number nahi aaya"
-     ],
-     "target": null,
-     "targets": [],
-     "pattern": {
-      "id": "005",
-      "key": "dana",
-      "naam": "Dana-Farak"
-     },
-     "new": false
-    },
-    {
      "id": "dana:farak:2026-11-27-0:2026-11-27-2",
      "kind": "dana",
      "end": "2026-11-29",
@@ -6974,7 +7232,7 @@
      "title": "79 dana-farak | 27 Nov se",
      "lines": [
       "Pair: 27 Nov FB 98 + 27 Nov GL 79 (dana 10/01 ka farak).",
-      "Khelo: 79 89 97 98 (30 Nov ke DS tak, 9 game baaki).",
+      "Khelo: 79 89 97 98 (01 Dec ke DS tak, 13 game baaki).",
       "Part 2 spot (series): 69 96 99 (khelna aap ki marzi)",
       "Series ka number aaya: 29 Nov FB 69 (part 2 pass)"
      ],
@@ -6986,163 +7244,11 @@
       "naam": "Dana-Farak"
      },
      "new": false
-    },
-    {
-     "id": "dana:gap:2026-11-27-0:2026-11-28-2",
-     "kind": "dana",
-     "end": "2026-11-30",
-     "name": "Dana-gap-27Nov",
-     "status": "fail",
-     "strength": "info",
-     "ambiguous": true,
-     "loc": [],
-     "title": "88 dana-farak | 27 Nov se | confusion",
-     "lines": [
-      "Pair: 27 Nov FB 98 + 28 Nov GL 87 (beech ka number gayab).",
-      "Khelo: 88 (30 Nov ke DS tak, 5 game baaki).",
-      "Is box me ek se zyada pair ban gaye, game saaf nahi bana, confusion hai. Khelne se pehle apne anubhav se soch-vichar karo. Skip karna uchit ho sakta hai.",
-      "FAIL: box poora, koi number nahi aaya"
-     ],
-     "target": null,
-     "targets": [],
-     "pattern": {
-      "id": "005",
-      "key": "dana",
-      "naam": "Dana-Farak"
-     },
-     "new": false
-    },
-    {
-     "id": "dana:gap:2026-11-27-0:2026-11-29-0",
-     "kind": "dana",
-     "end": "2026-11-30",
-     "name": "Dana-gap-27Nov",
-     "status": "fail",
-     "strength": "info",
-     "ambiguous": true,
-     "loc": [],
-     "title": "79 dana-farak | 27 Nov se | confusion",
-     "lines": [
-      "Pair: 27 Nov FB 98 + 29 Nov FB 69 (beech ka number gayab).",
-      "Khelo: 79 97 (30 Nov ke DS tak, 3 game baaki).",
-      "Is box me ek se zyada pair ban gaye, game saaf nahi bana, confusion hai. Khelne se pehle apne anubhav se soch-vichar karo. Skip karna uchit ho sakta hai.",
-      "FAIL: box poora, koi number nahi aaya"
-     ],
-     "target": null,
-     "targets": [],
-     "pattern": {
-      "id": "005",
-      "key": "dana",
-      "naam": "Dana-Farak"
-     },
-     "new": true
-    },
-    {
-     "id": "dana:farak:2026-11-27-2:2026-11-28-2",
-     "kind": "dana",
-     "end": "2026-11-30",
-     "name": "Dana-farak-27Nov",
-     "status": "fail",
-     "strength": "info",
-     "ambiguous": false,
-     "loc": [],
-     "title": "78 dana-farak | 27 Nov se",
-     "lines": [
-      "Pair: 27 Nov GL 79 + 28 Nov GL 87 (dana 10/01 ka farak).",
-      "Khelo: 78 79 87 97 (30 Nov ke DS tak, 5 game baaki).",
-      "Part 2 spot (series): 08 77 80 (khelna aap ki marzi)",
-      "FAIL: box poora, koi number nahi aaya"
-     ],
-     "target": null,
-     "targets": [],
-     "pattern": {
-      "id": "005",
-      "key": "dana",
-      "naam": "Dana-Farak"
-     },
-     "new": false
-    },
-    {
-     "id": "dana:farak:2026-11-27-2:2026-11-29-0",
-     "kind": "dana",
-     "end": "2026-11-30",
-     "name": "Dana-farak-27Nov",
-     "status": "fail",
-     "strength": "info",
-     "ambiguous": true,
-     "loc": [],
-     "title": "69 dana-farak | 27 Nov se | confusion",
-     "lines": [
-      "Pair: 27 Nov GL 79 + 29 Nov FB 69 (dana 10/01 ka farak).",
-      "Khelo: 69 79 96 97 (30 Nov ke DS tak, 3 game baaki).",
-      "Part 2 spot (series): 59 89 95 98 (khelna aap ki marzi)",
-      "Is box me ek se zyada pair ban gaye, game saaf nahi bana, confusion hai. Khelne se pehle apne anubhav se soch-vichar karo. Skip karna uchit ho sakta hai.",
-      "FAIL: box poora, koi number nahi aaya"
-     ],
-     "target": null,
-     "targets": [],
-     "pattern": {
-      "id": "005",
-      "key": "dana",
-      "naam": "Dana-Farak"
-     },
-     "new": true
-    },
-    {
-     "id": "dana:gap:2026-11-27-3:2026-11-28-3",
-     "kind": "dana",
-     "end": "2026-11-30",
-     "name": "Dana-gap-27Nov",
-     "status": "fail",
-     "strength": "info",
-     "ambiguous": true,
-     "loc": [],
-     "title": "46 dana-farak | 27 Nov se | confusion",
-     "lines": [
-      "Pair: 27 Nov DS 54 + 28 Nov DS 47 (beech ka number gayab).",
-      "Khelo: 46 64 (30 Nov ke DS tak, 4 game baaki).",
-      "Is box me ek se zyada pair ban gaye, game saaf nahi bana, confusion hai. Khelne se pehle apne anubhav se soch-vichar karo. Skip karna uchit ho sakta hai.",
-      "FAIL: box poora, koi number nahi aaya"
-     ],
-     "target": null,
-     "targets": [],
-     "pattern": {
-      "id": "005",
-      "key": "dana",
-      "naam": "Dana-Farak"
-     },
-     "new": false
-    },
-    {
-     "id": "dana:farak:2026-11-27-3:2026-11-29-1",
-     "kind": "dana",
-     "end": "2026-11-30",
-     "name": "Dana-farak-27Nov",
-     "status": "fail",
-     "strength": "info",
-     "ambiguous": true,
-     "loc": [],
-     "title": "45 dana-farak | 27 Nov se | confusion",
-     "lines": [
-      "Pair: 27 Nov DS 54 + 29 Nov GB 55 (dana 10/01 ka farak).",
-      "Khelo: 45 54 55 (30 Nov ke DS tak, 2 game baaki).",
-      "Part 2 spot (series): 35 53 56 65 (khelna aap ki marzi)",
-      "Is box me ek se zyada pair ban gaye, game saaf nahi bana, confusion hai. Khelne se pehle apne anubhav se soch-vichar karo. Skip karna uchit ho sakta hai.",
-      "FAIL: box poora, koi number nahi aaya"
-     ],
-     "target": null,
-     "targets": [],
-     "pattern": {
-      "id": "005",
-      "key": "dana",
-      "naam": "Dana-Farak"
-     },
-     "new": true
     }
    ],
-   "summary": "Pichle 6 mahine (same + farak pair): saaf box 91/236 pass (random ~89), confusion box 108/551 (random ~106). Abhi 3 box chalu."
+   "summary": "Pichle 6 mahine (same + farak pair): saaf box 94/235 pass (random ~91), confusion box 122/572 (random ~112). Abhi 10 box chalu."
   }
  ],
  "errors": [],
- "seconds": 1.2
+ "seconds": 0.8
 }
