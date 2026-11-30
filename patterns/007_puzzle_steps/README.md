@@ -3,6 +3,11 @@
 Ye ek **puzzle-logic R&D** hai: number ke chart me design (copy) kaise banta hai aur wo aage kaise chalta hai. **Sirf paper trading, asli paisa kabhi nahi.**
 Ye pattern user ne **kai baatein** alag-alag samjhayi (006 README me poori sikhaai); yaha unka **ek jagah, kaam karne wala roop** hai.
 
+## KHIDKI (user, 30 Nov 2026) - neeche ke purane "mahine" wale niyam par bhaari
+- Khidki = khelne wala mahina + pichhle 2. Naya mahina aate hi sabse purana gaya, uske design bhi.
+- Step 1 aur Step 2 khidki ke 3 mahino me kahin bhi (ek mahine me bhi), ek dusre par chadhe bina; Step 3.. unke baad, box abhi khula.
+- Link, rang, box ka tarika neeche jaisa hi.
+
 ## Sheet kaise banti hai (Excel me)
 - **Ek lambi sheet:** 3 mahine ek ke neeche: **sabse upar (current mahina - 2), beech me (current - 1), sabse neeche current mahina.** (Jaise Sep, Oct, Nov.)
 - Har row = ek tarikh, 4 column: **FB GB GL DS**. Mahine ke aakhri din ki row hoti hi nahi (chhuti). **Duri hamesha Excel ke box (row) se ginte hai.**

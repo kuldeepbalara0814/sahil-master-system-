@@ -49,3 +49,4 @@ Upar wala niyam (Dec 28/30, Jan 26/30, Random se aage) waisa hi hai. Saath me ye
 
 ## Badlav ka note (30 Nov 2026, December ke pehle result se pehle)
 Dana-Farak box ab khel wale din se ginta hai (user ka niyam; HANDOFF 99). Dana 30 jodi me vote deta hai. 01 Dec ki lock tokri purane niyam se bani thi aur waisi hi rahegi; 02 Dec se tokri naye niyam se. December ki parakh me ye ek hi badlav hai; iske baad 30 jodi ka tarika jama.
+- (30 Nov shaam) Puzzle-Steps (007) ki khidki bhi badli (user ka niyam; HANDOFF 102). 007 30 jodi me vote deta hai. 01 Dec ki lock tokri purani; 02 Dec se nayi. Ye aur Dana wala badlav December ke pehle result se PEHLE ke hai; iske baad tarika jama.
