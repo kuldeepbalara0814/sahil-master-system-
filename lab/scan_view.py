@@ -146,7 +146,7 @@ def view(rows, pid, partial=None):
         e = ev[0]
         byd = {r[0]: r[1] for r in rows}
         out = []
-        for k in range(4):
+        for k in range((e["end"] - d1).days + 1):          # chhutti beech me ho to uski line alag likhi, ginti me nahi
             d = d1 + dt.timedelta(days=k)
             if d in byd:
                 c, kd = [None] * 4, [None] * 4

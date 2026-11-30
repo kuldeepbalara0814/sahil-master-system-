@@ -1357,15 +1357,20 @@ if __name__ == "__main__":
 
 
 class DanaFarakTests(unittest.TestCase):
-    def test_box_ending_on_month_holiday_is_not_running_next_day(self):
+    def test_box_counts_playing_days_across_month_holiday(self):
+        """User (30 Nov 2026): 29 seedha 01 se juda; 27 ka box = 27, 28, 29, 01 (30 chhutti nahi ginti)."""
         from lab import dana_farak as df
-        base = dt.date(2026, 11, 27)                             # box 27 -> 30 Nov (chhuti), play date 1 Dec
+        base = dt.date(2026, 11, 27)
         rows = [(base + dt.timedelta(days=i), [10 + 20 * i, 3, 47, 69], "t") for i in range(3)]
         self.assertEqual(data.play_date(rows), dt.date(2026, 12, 1))
+        self.assertEqual(df.box_end(base), dt.date(2026, 12, 1))
+        self.assertEqual(df.box_end(dt.date(2026, 3, 2)), dt.date(2026, 3, 5))
         ev = df.events(rows, base, base)
         self.assertTrue(ev)
-        self.assertNotIn("chalu", {e["status"] for e in ev})
-        self.assertIn("chalu", {e["status"] for e in df.events(rows[:2], base, base)})     # 29 Nov abhi baaki: box chalu
+        self.assertEqual({e["end"] for e in ev}, {dt.date(2026, 12, 1)})
+        self.assertIn("chalu", {e["status"] for e in ev})                                  # 1 Dec abhi baaki
+        done = rows + [(dt.date(2026, 12, 1), [99, 99, 99, 99], "t")]
+        self.assertNotIn("chalu", {e["status"] for e in df.events(done, base, base)})      # 1 Dec ke baad box poora
 
     def test_numbers(self):
         from lab import dana_farak as df

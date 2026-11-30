@@ -9,6 +9,7 @@ Disha (badha/ghata) ka farak nahi: 10->20 ya 20->10 same pattern.
 
 ## 4 Din Box
 - Box = din 1 se din 4. Din 1 = pehle number ki tarikh. Box ki aakhri line din 4 ka DS.
+- **Din = khel wale din (user, 30 Nov 2026):** mahine ke aakhri din ki chhutti nahi ginti; 29 seedha 01 se juda hai. Jo 02 ko aana tha wo 01 ko aa sakta hai. Ye ginti Dana box ke liye (baaki pattern is badlav se nahi chhede).
 - Box ke andar kisi bhi din, kisi bhi game me do number aaye jinme dana ka farak ho (sidha ya palat) = pair ban gaya. Ek hi din me bhi ban sakta hai.
 - Khelna pair banne ke baad wale game se (GL me bana to DS tak) -- din 4 ke DS tak. Location nahi.
 - Pass: khelne ke number me se koi bhi ek aaye (dobara aana bhi pass). Nahi aaya to fail.

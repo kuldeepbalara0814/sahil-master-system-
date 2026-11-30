@@ -71,6 +71,16 @@ def _cells(rows):
     return [(d, g, int(n)) for d, v, _ in rows for g, n in enumerate(v)]
 
 
+def box_end(d1):
+    """Din 1 se 4 KHEL wale din: mahine ke aakhri din ki chhutti nahi ginti (user, 30 Nov: 29 seedha 01 se juda)."""
+    d = d1
+    for _ in range(3):
+        d += dt.timedelta(days=1)
+        if data.is_last_day(d):
+            d += dt.timedelta(days=1)
+    return d
+
+
 def _remaining(c2, end):
     """c2 ke baad ke game box ke aakhri DS tak (chhuti ke din ke game nahi)."""
     n, d = 0, c2[0]
@@ -90,7 +100,7 @@ def events(rows, d_from, d_to):
     for i, c1 in enumerate(cells):
         if not (d_from <= c1[0] <= d_to):
             continue
-        end = c1[0] + dt.timedelta(days=3)
+        end = box_end(c1[0])
         span = []
         for c in cells[i:]:
             if c[0] > end:

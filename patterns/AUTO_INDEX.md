@@ -105,9 +105,8 @@
 - `tests/test_paper.py`: 7 test
 - `tests/test_server.py`: 8 test
 
-## HANDOFF ke aakhri faisle (kul 98)
+## HANDOFF ke aakhri faisle (kul 99)
 
-- 87. Haal wali 30 pocket (user haan, 29 Nov):
 - 88. Dana-Farak chhuti bug theek (29 Nov, Sonnet agent ne pakda, verify kiya):
 - 89. Dost sheet (user, 29 Nov: "dost wale me roz har number ki alag sheet, 4; month ke beech border; baaki dost ka niyam same"):
 - 90. Current 3 Month Pattern (user, 30 Nov: "lock kar do, is naam se push"):
@@ -119,3 +118,4 @@
 - 96. Naya roop "Raat" (user ki di hui raat.css, 30 Nov):
 - 97. Mahine ke aakhir me agle mahine ke "?" (user, 30 Nov: "closing ka data agle din opening me use hoga"):
 - 98. Gap filter ab khel wale din se (user, 30 Nov):
+- 99. Dana-Farak box khel wale din se (user, 30 Nov):

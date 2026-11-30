@@ -47,3 +47,5 @@ Upar wala niyam (Dec 28/30, Jan 26/30, Random se aage) waisa hi hai. Saath me ye
 ## Rukne ka niyam (user, 30 Nov 2026)
 **2 din lagatar fail ho to ruko.** Ye khelne/dekhne wale ke liye likha niyam aur app me chetavni hai. Kagaz ke pocket ginti ke liye chalte rehte hai (beech me rok dene se December ki parakh adhuri ho jati).
 
+## Badlav ka note (30 Nov 2026, December ke pehle result se pehle)
+Dana-Farak box ab khel wale din se ginta hai (user ka niyam; HANDOFF 99). Dana 30 jodi me vote deta hai. 01 Dec ki lock tokri purane niyam se bani thi aur waisi hi rahegi; 02 Dec se tokri naye niyam se. December ki parakh me ye ek hi badlav hai; iske baad 30 jodi ka tarika jama.
