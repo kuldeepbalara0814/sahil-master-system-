@@ -105,9 +105,8 @@
 - `tests/test_paper.py`: 7 test
 - `tests/test_server.py`: 8 test
 
-## HANDOFF ke aakhri faisle (kul 93)
+## HANDOFF ke aakhri faisle (kul 94)
 
-- 82. "Koi bhi AI bina bataye samajh sake" + 3-2-1 backup (user, 28 Nov 2026: "itni mehnat se app bani, kal kuch ho to sab suru se batana possible nahi"):
 - 83. GitHub panna + branch ka tareeka (user, 28 Nov 2026: "open source, jaise git par diya hota hai, naksha ke photo; engineer ki tarah branch"):
 - 84. first_seen backfill (bahari AI jaanch, 28 Nov 2026; maine verify ki):
 - 85. Payout hamesha 95 guna (user, 29 Nov 2026: "95 guna milta hai, 90 nahi; sab jagah 95"):
@@ -119,3 +118,4 @@
 - 91. User ke faisle A5 aur E5 (30 Nov raat):
 - 92. User (30 Nov ~01:05):
 - 93. Samajh aur Testing tab (user, 30 Nov):
+- 94. Samajh tab me budget ke 3 unit, 10 lakh banaam 500 roz, hadd, aur vichar ke source (user haan, 30 Nov din).

@@ -17,3 +17,8 @@ User: "naye vichar (AI ke sujhav) alag testing window me; purana disturb na ho; 
 
 ## Samajh tab
 `lab_static/tabs_samajh.js`: aaj ka niyam, pocket ka haal, jodi-paisa-unit, percent profit, ganit, dimaag ke jaal, paisa samajh, app guide, sawal-jawab.
+
+## 30 Nov: Samajh tab me joda (user haan)
+50-30-20, mauka keemat, emergency fund, Rs 10 lakh banaam Rs 500 roz, paisa-samay ki hadd, aur har dimaag ke jaal ke saath kiska vichar.
+Naam web se milaye gaye: Kahneman-Tversky 1979; Tversky-Kahneman 1971; Arkes-Blumer 1985; Langer 1975; Clark aur saathi 2009; Kelly 1956; Warren-Tyagi "All Your Worth". Kitabe poori padhkar nahi milayi. Jinka source nahi jaancha unpar "aam samajh" likha.
+

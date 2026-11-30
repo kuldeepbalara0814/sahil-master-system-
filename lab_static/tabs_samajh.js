@@ -82,12 +82,22 @@ const JAAL=[
  ["Sirf pass yaad rakhna","Jeet yaad rehti, haar bhool jati.","\"Kal to aaya tha\" par poore mahine ka hisaab gayab.","Pocket ka balance dekho, yaadon ko nahi."],
  ["\"Itna samay lagaya, ab kaise chhodu\"","Lagi mehnat ke karan galat cheez pakde rehna.","Pattern fail hai phir bhi chalate rehna.","Poochho: aaj naya shuru karta to bhi chunta?"]];
 
+const KISNE={"Lalach":"aam samajh",
+ "Nuksan ka darr":"Kahneman aur Tversky, 1979 (Prospect theory)",
+ "Haar wapas paane ki zid":"aam samajh",
+ "\"Ab to aana chahiye\"":"Tversky aur Kahneman, 1971 (thode data se bada nateeja nikalna)",
+ "\"Bas thoda se chook gaya\"":"Clark aur saathi, 2009 (near-miss)",
+ "\"Sab mere control me hai\"":"Ellen Langer, 1975 (illusion of control; baad ke shodh me bahas bhi hai)",
+ "Sirf pass yaad rakhna":"aam samajh",
+ "\"Itna samay lagaya, ab kaise chhodu\"":"Arkes aur Blumer, 1985 (sunk cost)"};
+
 function jaal(){
  return fold("6. Dimaag ke jaal",
   JAAL.map(([naam,matlab,udaharan,bachao])=>sub(naam,
    el("p",{class:"small",style:"margin:4px 0"},"Matlab: "+matlab),
    el("p",{class:"small",style:"margin:4px 0"},"Apne khel me: "+udaharan),
-   el("p",{class:"small ok",style:"margin:4px 0"},"Bachao: "+bachao))),
+   el("p",{class:"small ok",style:"margin:4px 0"},"Bachao: "+bachao),
+   el("p",{class:"mut small",style:"margin:4px 0"},"Kiska vichar: "+KISNE[naam]))),
   el("b",{},"Padhne layak kitabein"),list([
    "Daniel Kahneman - Thinking, Fast and Slow",
    "Morgan Housel - The Psychology of Money",
@@ -95,7 +105,7 @@ function jaal(){
    "Nassim Taleb - Fooled by Randomness"]))}
 
 function samajhPaisa(){
- return fold("7. Paisa samajh (3 unit)",
+ return fold("7. Paisa samajh (6 unit)",
   sub("Unit 1: Umeed ka hisaab (expected value)",
    para("Har nateeje ka paisa x uska chance, sab jodo. Yahi lambe samay ka ausat hai."),
    para("Ek jodi Rs 100: 1/100 chance par 9500 milte, yaani ausat 95 wapas. Umeed = -5.")),
@@ -103,7 +113,35 @@ function samajhPaisa(){
    para("Poora fail din 2100 ka. 15,000 me 7 aise din ke baad poori seedhi ka paisa nahi bachta."),
    para("Fail din lagatar bhi aa sakte hain. Umeed ghate ki ho to lamba khelne par khatra badhta jata hai.")),
   sub("Unit 3: Kelly ka niyam",
-   para("Kelly batata hai kitna daanv sahi hai. Jab umeed ghate ki ho, to sahi daanv = ZERO.")))}
+   para("Kelly batata hai kitna daanv sahi hai. Jab umeed ghate ki ho, to sahi daanv = ZERO."),
+   el("p",{class:"mut small",style:"margin:4px 0"},"J. L. Kelly, 1956.")),
+  sub("Unit 4: 50-30-20 (ghar ka budget)",
+   para("Haath me aane wali kamai ke teen hisse: 50% zarurat, 30% shauk, 20% bachat ya karz chukana."),
+   table(["Kamai","Zarurat","Shauk","Bachat"],[["Rs 20,000","10,000","6,000","4,000"]]),
+   para("Kisi khel ka paisa zarurat ya bachat wale hisse se kabhi nahi."),
+   el("p",{class:"mut small",style:"margin:4px 0"},"Elizabeth Warren aur Amelia Warren Tyagi, kitab \"All Your Worth\". Ye mota niyam hai; mehange sheher me zarurat 50% se upar ja sakti hai.")),
+  sub("Unit 5: Mauka keemat (opportunity cost)",
+   para("Jo paisa ya samay yahan laga, wo kahin aur kya deta?"),
+   para("Mahine me Rs 63,000 lagane par ausat ghata lagbhag Rs 3,150, yaani saal ka Rs 37,800. Itne me ghar ka koi zaruri kaam ho sakta tha.")),
+  sub("Unit 6: Emergency fund",
+   para("Bimari, naukri ya koi aafat ke liye alag rakha paisa. Aam salah: 3 se 6 mahine ka kharch."),
+   para("Mahine ka kharch Rs 20,000 ho to Rs 60,000 se 1,20,000. Pehle ye, baaki baad me.")))}
+
+function sawaalLakh(){
+ return fold("Socho: Rs 10 lakh ek baar, ya Rs 500 roz?",
+  para("Rs 500 roz = Rs 15,000 mahina. 7% saalana byaaj maanein (sirf udaharan) to Rs 500 roz ki AAJ ki keemat:"),
+  table(["Kitne saal mile","Aaj ki keemat","Behtar"],[
+   ["5","Rs 7.58 lakh","10 lakh"],["7","Rs 9.94 lakh","lagbhag barabar"],["10","Rs 12.92 lakh","500 roz"],["Zindagi bhar","lagbhag Rs 26 lakh","500 roz"]]),
+  para("Lalach wala pehlu: 10 lakh haath me ho to ek galat faisle me sab ja sakta hai; roz wale me ek din me sirf 500. Ise khud par rok kehte hain."),
+  para("Pehle poochho: kab tak milega, aur pakka hai?"))}
+
+function hadd(){
+ return fold("Hadd: paisa aur samay (khud bharo)",list([
+  "Mahine ki hadd mahine se PEHLE likho. Hadd khatam to us mahine band.",
+  "Samay ki bhi hadd: roz app par kitne minute (udaharan: 15 minute).",
+  "2 din lagatar fail par ruko aur thanda samay do; kitne ghante, khud tay karke likho.",
+  "Udhaar ya ghar kharch ka paisa kabhi nahi.",
+  "Kul fayda-nuksan kabhi mita kar shuru se mat gino."]))}
 
 function appKaise(){
  return fold("8. App kaise chalti hai",
@@ -127,6 +165,6 @@ const SAWAL=[
 tabs.samajh=async function(m){
  m.append(
   el("div",{class:"warn",style:"margin-bottom:12px"},el("b",{},"Kagaz ka khel hai. Asli paisa kabhi nahi. Ye salah ya bhavishyavani nahi.")),
-  niyam(),pocketCard(),unit(),percent(),ganit(),jaal(),samajhPaisa(),appKaise(),
+  niyam(),hadd(),pocketCard(),unit(),percent(),ganit(),jaal(),samajhPaisa(),sawaalLakh(),appKaise(),
   fold("9. Zaruri sawal-jawab",SAWAL.map(([q,a])=>sub(q,el("p",{class:"small",style:"margin:4px 0 0"},a)))))};
 })();
