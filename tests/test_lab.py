@@ -223,7 +223,9 @@ class GapFilterTests(unittest.TestCase):
         ws = wb["Record"]
         filled = [cell for row in ws.iter_rows() for cell in row if cell.fill.fgColor.rgb in ("00FF9800", "FFFF9800", "00E040FB", "FFE040FB")]
         self.assertTrue(filled)
-        self.assertTrue(any(isinstance(cell.value, str) and cell.value.endswith("?") for row in ws.iter_rows() for cell in row))
+        last = data.load()[-1][0].isoformat()
+        aage = [m for m in g["marks"] if m["kind"] == "due" and m["date"] > last and m["date"][:7] == last[:7]]     # mahine ke aakhir me (30 Nov chhutti) is mahine me aage koi khana nahi
+        self.assertEqual(any(isinstance(cell.value, str) and cell.value.endswith("?") for row in ws.iter_rows() for cell in row), bool(aage))
 
 
 class BandTests(unittest.TestCase):
