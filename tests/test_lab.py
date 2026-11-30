@@ -224,8 +224,24 @@ class GapFilterTests(unittest.TestCase):
         filled = [cell for row in ws.iter_rows() for cell in row if cell.fill.fgColor.rgb in ("00FF9800", "FFFF9800", "00E040FB", "FFE040FB")]
         self.assertTrue(filled)
         last = data.load()[-1][0].isoformat()
-        aage = [m for m in g["marks"] if m["kind"] == "due" and m["date"] > last and m["date"][:7] == last[:7]]     # mahine ke aakhir me (30 Nov chhutti) is mahine me aage koi khana nahi
+        aage = [m for m in g["marks"] if m["kind"] == "due" and m["date"] > last]       # agle mahine ke bhi (uska column banta hai)
         self.assertEqual(any(isinstance(cell.value, str) and cell.value.endswith("?") for row in ws.iter_rows() for cell in row), bool(aage))
+
+
+class MonthEndOpeningTests(unittest.TestCase):
+    """User (30 Nov 2026): mahine ke aakhri data ke '?' agle mahine ke column me dikhen."""
+
+    def test_next_month_question_marks_get_a_column(self):
+        from lab import export_xlsx
+        rows = [(dt.date(2026, 11, d), [d, d + 1, d + 2, d + 3], "t") for d in range(20, 30)]
+        gap = {"chains": [{"cls": [7, 70], "gap": 4, "len": 2, "status": "aane", "status_text": "aane wala", "color": "FF9800",
+                           "due": "2026-12-03", "next_due": None, "steps": [{"date": "2026-11-29", "hits": [{"g": 0, "game": "FD", "n": 7}]}]}]}
+        ws = load_workbook(io.BytesIO(export_xlsx.build(rows, None, None, gap)))["Record"]
+        heads = [c.value for c in ws[2] if c.value]
+        self.assertEqual(heads, ["Date", "Nov-26", "Dec-26"])
+        self.assertEqual(ws.cell(3 + 3, 6).value, "07?")                       # 3 Dec, pehla khana
+        old = load_workbook(io.BytesIO(export_xlsx.build(rows, None, dt.date(2026, 11, 25), gap)))["Record"]
+        self.assertEqual([c.value for c in old[2] if c.value], ["Date", "Nov-26"])     # purani range me aage ka mahina nahi
 
 
 class BandTests(unittest.TestCase):

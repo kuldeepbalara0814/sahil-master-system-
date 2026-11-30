@@ -10,7 +10,10 @@ const MAXM=12;                                             // preview me max itn
 function sheet(rows,marks){
  const by=new Map(rows.map(r=>[r[0],r.slice(1)]));
  const mk=new Map();for(const m of marks||[]){const k=m.date+"|"+m.g;(mk.get(k)||mk.set(k,[]).get(k)).push(m)}
- const ym=[...new Set(rows.map(r=>r[0].slice(0,7)))].sort();
+ const last=rows.length?rows[rows.length-1][0]:"";
+ // chart aakhri data tak ho to aage ke mahine ke "?" bhi dikhen (mahine ka closing = agle ki opening)
+ const aage=ST&&last===ST.last_date?(marks||[]).filter(m=>m.kind==="due"&&m.date>last).map(m=>m.date.slice(0,7)):[];
+ const ym=[...new Set([...rows.map(r=>r[0].slice(0,7)),...aage])].sort();
  const shown=ym.slice(-MAXM),years=[...new Set(shown.map(k=>k.slice(0,4)))];
  const out=el("div");
  for(const y of years){

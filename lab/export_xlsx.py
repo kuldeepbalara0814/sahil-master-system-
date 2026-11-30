@@ -83,10 +83,17 @@ def build(rows, d_from=None, d_to=None, gap=None):
     ws = wb.active
     ws.title = "Record"
     by = {r[0]: r[1] for r in sel}
-    years = sorted({d.year for d in by})
+    ym = {(d.year, d.month) for d in by}
+    if gap and sel and sel[-1][0] == rows[-1][0]:      # chart aakhri data tak ho to aage ke mahine ke '?' bhi dikhen (mahine ka closing = agle ki opening)
+        from lab import gapchain
+        for m in gapchain.marks(gap):
+            d = dt.date.fromisoformat(m["date"])
+            if m["kind"] == "due" and d > rows[-1][0]:
+                ym.add((d.year, d.month))
+    years = sorted({y for y, _ in ym})
     r0 = 1
     for y in years:
-        months = sorted({d.month for d in by if d.year == y})
+        months = sorted(m for yy, m in ym if yy == y)
         ncol = 1 + 4 * len(months)
         ws.merge_cells(start_row=r0, start_column=1, end_row=r0, end_column=ncol)
         c = ws.cell(r0, 1, f"YEAR {y} — ANNUAL RESULT CHART ({' | '.join(LABELS)})")
