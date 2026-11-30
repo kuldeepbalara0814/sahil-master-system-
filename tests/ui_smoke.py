@@ -13,7 +13,7 @@ from playwright.sync_api import sync_playwright
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PORT = 5088
 BASE = f"http://127.0.0.1:{PORT}"
-TABS = ["active", "aaj", "scan", "paper", "meri", "rank", "dost", "record", "data", "guide", "samajh", "testing"]
+TABS = ["active", "aaj", "scan", "paper", "meri", "rank", "dost", "record", "data", "guide", "samajh", "testing", "index"]
 
 
 def main():

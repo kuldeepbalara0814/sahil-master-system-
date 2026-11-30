@@ -70,7 +70,8 @@ function pocketCard(key,pk,plan,names,tdy){
 const KINDS=[["naksha","Naksha"],["naksha2","Naksha-Rashi"],["steps","Puzzle-Steps"],["family","Family"],["copy","Copy"],["dana","Dana-Farak"]];
 const NAAM2KEY={"Naksha-Rashi":"naksha2","Puzzle-Steps":"steps","Family":"family","Jodi-Copy":"copy","Dana-Farak":"dana"};
 const STX={aaj:["o","aaj ka andaza"],pass:["g","PASS"],fail:["r","FAIL"],dekho:["m","dekho"]};
-let REP=null,DETAIL=null,OPENCARD=null;
+let REP=null,DETAIL=null;
+const jaha=n=>{if(n&&n.scrollIntoView)n.scrollIntoView({behavior:"smooth",block:"start"})};      // screen khule hue chart par le jao
 const itemsOf=k=>{const p=REP&&REP.patterns.find(x=>x.key===k);return p?p.items:[]};
 const labelOf=(k,i)=>"Pattern "+p2(i+1)+(k==="naksha"?"":" ("+(KINDS.find(x=>x[0]===k)||[0,k])[1]+")");
 /* 'Pattern 04 (Puzzle-Steps)' jaisa label -> (kind, number) */
@@ -79,7 +80,10 @@ function parseLabel(s){const m=/^Pattern\s+(\d+)(?:\s*\((.+)\))?\s*$/.exec(Strin
 async function openItem(k,no){
  const list=itemsOf(k),it=list[no-1];
  if(!DETAIL)return;
- if(!it){DETAIL.replaceChildren(el("div",{class:"warn"},`${(KINDS.find(x=>x[0]===k)||[0,k])[1]} me Pattern ${p2(no)} nahi hai (1 se ${list.length} tak hain).`));return}
+ if(!it){const aur=KINDS.filter(([key])=>key!==k&&itemsOf(key)[no-1]);
+  DETAIL.replaceChildren(el("div",{class:"warn"},`${(KINDS.find(x=>x[0]===k)||[0,k])[1]} me Pattern ${p2(no)} nahi hai (${list.length?"1 se "+list.length+" tak hain":"aaj koi nahi"}).`,
+   aur.length?el("div",{class:"row",style:"gap:6px;margin-top:6px"},"Yahan hai:",aur.map(([key,l])=>el("button",{type:"button",class:"b sm",on:{click:()=>openItem(key,no)}},`${l} ${p2(no)}`))):null));
+  jaha(DETAIL);return}
  const sx=window.SCANX;if(!sx||!sx.chart){DETAIL.replaceChildren(el("div",{class:"warn"},"Chart abhi load nahi hua, page dobara kholo"));return}
  const body=el("div",{},el("p",{class:"mut"},el("span",{class:"spin"}),"Load..."));
  const st=STX[it.status]||STX.dekho,tg=(it.targets||[]);
@@ -89,9 +93,10 @@ async function openItem(k,no){
   tg.length?el("div",{},el("div",{class:"small"},el("b",{},"Aaj ke andaze (jodi): ")),tg.map(t=>el("div",{class:"row",style:"gap:6px;margin:4px 0"},el("span",{class:"small"},fb(t.game)+":"),(t.numbers||[]).map(n=>chip(n,"green","sm")),copyBtn("Copy",t.numbers||[],"g sm")))):null,
   el("div",{class:"row",style:"margin:8px 0"},el("a",{href:"/api/scanner/xlsx?id="+encodeURIComponent(it.id)},el("button",{type:"button",class:"b sm"},"Excel me dekho (download)")),
    el("button",{type:"button",class:"b g sm",on:{click:()=>DETAIL.replaceChildren()}},"Band karo")),body));
+ jaha(DETAIL);
  try{const v=it.kind==="family"?sx.famMonth(await api("GET","/scanner/month_view?id="+encodeURIComponent(it.id))):sx.chart(await api("GET","/scanner/view?id="+encodeURIComponent(it.id)));body.replaceChildren(v)}
  catch(e){body.replaceChildren(el("div",{class:"warn"},e.message))}
- if(OPENCARD&&OPENCARD.scrollIntoView)OPENCARD.scrollIntoView({behavior:"smooth",block:"start"})}
+ jaha(DETAIL)}
 function openCard(w){
  let kind="naksha",flt="aaj";
  const box=el("div"),num=el("input",{type:"text",inputmode:"numeric",placeholder:"number likho (jaise 03)",style:"width:170px","aria-label":"Pattern number"});
@@ -105,6 +110,7 @@ function openCard(w){
    el("div",{class:"row",style:"gap:6px;margin:8px 0"},KINDS.map(([k,l])=>el("button",{type:"button",class:"b sm"+(k===kind?"":" g"),on:{click:()=>{kind=k;draw()}}},`${l} ${cnt(k)}`))),
    el("div",{class:"row",style:"gap:6px;margin:6px 0"},[["aaj","Aaj ke andaze wale"],["new","Sirf naye (aaj bane)"],["all","Sab"]].map(([k,l])=>el("button",{type:"button",class:"b sm"+(k===flt?"":" g"),on:{click:()=>{flt=k;draw()}}},l))),
    el("div",{class:"row",style:"margin:8px 0"},num,el("button",{type:"button",class:"b",on:{click:goNum}},"Kholo")),
+   DETAIL,                                                    // khula chart number ke theek neeche (lambi list ke baad nahi)
    ...(shown.length?shown.map(([it,no])=>{const st=STX[it.status]||STX.dekho,tg=it.targets||[];
     return el("div",{class:"wn-pat"},el("div",{class:"act-top"},el("b",{},`No. ${p2(no)} · ${it.name||""}`),el("span",{},el("span",{class:"pill "+st[0]},st[1]),it.new?el("span",{class:"pill g",style:"margin-left:6px"},"NAYA"):null)),
      el("p",{class:"mut small",style:"margin:2px 0"},it.title||""),
@@ -113,12 +119,13 @@ function openCard(w){
       el("a",{href:"/api/scanner/xlsx?id="+encodeURIComponent(it.id)},el("button",{type:"button",class:"b g sm"},"Excel"))))})
    :[el("p",{class:"mut"},"Is filter me abhi koi pattern nahi. 'Sab' dabao ya number seedha likho.")]))};
  draw();
- OPENCARD=el("div",{class:"card wn-open"},
+ return el("div",{class:"card wn-open"},
   el("h2",{style:"margin:0 0 4px"},"Pattern number se kholo ",el("span",{class:"sub"},`(aaj ${dm(w.play_date)} ke pattern)`)),
   el("p",{class:"mut small",style:"margin:0"},"Number wahi hai jo Pattern Scan aur Number Rank me 'Pattern 03' likha dikhta hai. Pehle kind chuno (Naksha, Family...), phir number likho, ya list se 'Kholo' dabao. Rang wala chart khulega aur Excel me bhi dekh sakte ho."),
   el("p",{class:"mut small",style:"margin:4px 0 0"},"Pattern tab tak is list me rehta hai jab tak uska aakhri result nahi aa jata; uske baad apne aap hat jata hai (list roz naye scan se banti hai, purane chalte hue 'purane' bhi isi me hain)."),
-  box,DETAIL);
- return OPENCARD}
+  box)}
+/* "Sab Pattern" (tabs_index.js) yahi khulne wala tareeka istemal karta hai */
+window.PWIN={KINDS,STX,itemsOf,setRep:r=>{REP=r},openIn:(holder,k,no)=>{DETAIL=holder;return openItem(k,no)}};
 
 tabs.meri=async function(root){
  let w;try{w=await api("GET","/window")}catch(e){root.append(el("div",{class:"warn"},e.message));return}

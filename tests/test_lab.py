@@ -262,6 +262,25 @@ class GapHolidayLineTests(unittest.TestCase):
         self.assertEqual([(x["status"], x["due"]) for x in c], [("aane", "2026-12-01")])
 
 
+class PatternIndexTests(unittest.TestCase):
+    """User (30 Nov 2026): saare pattern ek index me, aasani se khulen; number wala box kaam kare (chart screen par aaye)."""
+
+    def test_index_tab_wired_and_every_listed_pattern_opens(self):
+        import lab_server
+        c = lab_server.app.test_client()
+        self.assertIn("tabs_index.js", c.get("/").get_data(as_text=True))
+        self.assertEqual(c.get("/static/tabs_index.js").status_code, 200)
+        win = c.get("/static/tabs_window.js").get_data(as_text=True)
+        self.assertIn("jaha(DETAIL)", win)                                  # screen khule chart par jaye
+        self.assertIn("window.PWIN", win)
+        for p in c.get("/api/scanner").get_json()["patterns"]:
+            if p.get("key") == "ank":
+                continue
+            for it in p.get("items", [])[:3]:
+                u = "/api/scanner/month_view" if p["key"] == "family" else "/api/scanner/view"
+                self.assertEqual(c.get(u, query_string={"id": it["id"]}).status_code, 200, it["id"])
+
+
 class BandTests(unittest.TestCase):
     def test_rashi_families_match_user(self):
         fam = {k: sorted(v) for k, v in band.RASHIS.items()}
