@@ -422,5 +422,70 @@
     "new": 54
    }
   ]
+ },
+ {
+  "asof": "2026-11-29",
+  "changes": [
+   {
+    "number": 15,
+    "period": "month",
+    "old": 47,
+    "new": 93
+   },
+   {
+    "number": 19,
+    "period": "month",
+    "old": 60,
+    "new": 66
+   },
+   {
+    "number": 60,
+    "period": "last3m",
+    "old": 61,
+    "new": 55
+   },
+   {
+    "number": 60,
+    "period": "month",
+    "old": 19,
+    "new": 70
+   },
+   {
+    "number": 70,
+    "period": "month",
+    "old": 45,
+    "new": 47
+   },
+   {
+    "number": 84,
+    "period": "last3m",
+    "old": 1,
+    "new": 70
+   },
+   {
+    "number": 84,
+    "period": "month",
+    "old": 19,
+    "new": 70
+   },
+   {
+    "number": 87,
+    "period": "last3m",
+    "old": 19,
+    "new": 22
+   },
+   {
+    "number": 87,
+    "period": "month",
+    "old": 19,
+    "new": 70
+   },
+   {
+    "number": 84,
+    "period": "poora",
+    "old": 48,
+    "new": 22
+   }
+  ]
  }
 ]
