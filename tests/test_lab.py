@@ -262,6 +262,27 @@ class GapHolidayLineTests(unittest.TestCase):
         self.assertEqual([(x["status"], x["due"]) for x in c], [("aane", "2026-12-01")])
 
 
+class OldStepsDesignOpensTests(unittest.TestCase):
+    """User (30 Nov - 2 Dec 2026): nayi khidki ke baad purana (log me rakha, beeta) Puzzle-Steps design khulna chahiye."""
+
+    def test_closed_old_design_still_opens_with_its_own_step3(self):
+        from lab import steps, scan_view
+        old = [r for r in data.load() if r[0] <= dt.date(2026, 11, 20)]
+        its = steps.scan(old, "x")["items"]
+        self.assertTrue(its)
+        full = data.load()
+        n = 0
+        for it in its[:4]:
+            d3 = steps.c_from_title(it["title"], it["id"])
+            self.assertIsNotNone(d3, it["title"])
+            v = scan_view.view(full, it["id"], None, d3)                 # window se bahar ho chuka design bhi khulta hai
+            self.assertTrue(v["blocks"])
+            self.assertIn(d3.strftime("%d %b"), v["blocks"][-1]["label"])      # aur Step 3 wahi jo tab tha
+            self.assertTrue(scan_view.view(full, it["id"]))               # c_date ke bina bhi (beeta design) khulta hai
+            n += 1
+        self.assertGreater(n, 0)
+
+
 class PatternIndexTests(unittest.TestCase):
     """User (30 Nov 2026): saare pattern ek index me, aasani se khulen; number wala box kaam kare (chart screen par aaye)."""
 
@@ -505,11 +526,11 @@ class ScannerTests(unittest.TestCase):
         self.assertEqual(len(mv["families"]), 15)
         self.assertEqual(len({f["color"] for f in mv["families"]}), 15)
         self.assertTrue(mv["sel"] and mv["timeline"] and mv["explain"])
-        days = list(mv["months"].values())[0]["days"]
-        self.assertGreaterEqual(len(days), 28)
+        self.assertGreaterEqual(len(list(mv["months"].values())[0]["days"]), 28)
+        bydate = {d: v for mo in mv["months"].values() for d, v in mo["days"]}                    # saare mahine (mahina badalne par agla bhi aata hai)
         for k, fi in mv["cellfam"].items():                                                      # har cell ki family sahi
             iso, g = k.split("|")
-            val = dict((d, v) for d, v in days)[iso][int(g)]
+            val = bydate[iso][int(g)]
             self.assertIn(val, mv["families"][fi]["numbers"])
         self.assertEqual(c.get("/api/scanner/month_view?id=naksha:10:2021-05-06").status_code, 400)
         body = {"id": it["id"], "plays": {"GB": {"numbers": [25, 57], "stake": 20}, "DS": {"numbers": [2], "stake": 10}}, "note": "test"}

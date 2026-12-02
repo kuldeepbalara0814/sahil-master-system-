@@ -25,7 +25,7 @@ def _row(date, v=None, c=None, kind=None, txt=None):
     return {"date": date, "v": v, "c": c or [None] * 4, "kind": kind or [None] * 4, "txt": txt or [None] * 4}
 
 
-def view(rows, pid, partial=None):
+def view(rows, pid, partial=None, c_date=None):
     """pid: 'naksha:L:YYYY-MM-DD' ya 'copy:shape:g:YYYY-MM-DD'."""
     parts = pid.split(":")
     D = [r[0] for r in rows]
@@ -34,7 +34,7 @@ def view(rows, pid, partial=None):
         raise ValueError("009 Ank-Chal ka rang wala chart nahi banta (ye ank ka pattern hai); iska card Active tab me hai")
     if parts[0] == "steps":
         from . import steps
-        return steps.view(rows, pid, partial)
+        return steps.view(rows, pid, partial, c_date)
     if parts[0] in ("naksha", "naksha2"):
         mode = "r" if parts[0] == "naksha2" else "n"
         L, so = int(parts[1]), D.index(dt.date.fromisoformat(parts[2]))
@@ -207,8 +207,8 @@ def fill_sheet(ws, v):
         col += 6
 
 
-def xlsx(rows, pid):
-    v = view(rows, pid)
+def xlsx(rows, pid, c_date=None):
+    v = view(rows, pid, None, c_date)
     wb = Workbook()
     ws = wb.active
     ws.title = "Pattern"

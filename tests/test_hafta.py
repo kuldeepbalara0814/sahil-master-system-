@@ -48,5 +48,20 @@ class HaftaTests(unittest.TestCase):
         self.assertEqual(out, {})
 
 
+class LockedTests(unittest.TestCase):
+    """2 Dec 2026: locked() GitHub par crash karta tha (naam takraya); ab banavti window_log + pockets.json se chalta hai."""
+
+    def test_locked_uses_window_log_and_pockets_and_skips_late(self):
+        from lab import window as w
+        rows = [(w.START + dt.timedelta(days=i), [1, 2, 3, 4], "t") for i in range(4)]
+        d = [r[0].isoformat() for r in rows]
+        wl = {"days": {d[0]: {"top30": [{"n": 1}, {"n": 50}]}, d[1]: {"top30": [{"n": 2}], "late": True},
+                       (w.START - dt.timedelta(days=1)).isoformat(): {"top30": [{"n": 9}]}}}
+        ps = {"days": {d[2]: {"lists": {"top30": [3, 60], "haal30": [4]}}, d[3]: {"late": True, "lists": {"top30": [4]}}}}
+        out = h.locked(rows, wl, ps)
+        self.assertEqual([x[0].isoformat() for x in out["lock: 30 jodi"]], [d[0], d[2]])      # late aur purani tarikh nahi
+        self.assertEqual([x[0].isoformat() for x in out["lock: haal30"]], [d[2]])
+
+
 if __name__ == "__main__":
     unittest.main()

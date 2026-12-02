@@ -14,6 +14,12 @@ on:
     - cron: "15,45 13 * * *"
     - cron: "15,45 17 * * *"
     - cron: "0,30 19 * * *"
+    # GitHub schedule der/chhod deta hai (1-2 Dec 2026: subah ka run 2.5 ghante late, ek chala hi nahi) - isliye har result ke baad zyada mauke
+    - cron: "0,30 14 * * *"
+    - cron: "0,30 17 * * *"
+    - cron: "0,30 18 * * *"
+    - cron: "0,30 20 * * *"
+    - cron: "15,45 0,1,2 * * *"
   workflow_dispatch: {}
 
 permissions:
@@ -38,7 +44,7 @@ jobs:
           HEALTHCHECK_URL: ${{ secrets.HEALTHCHECK_URL }}
         run: python -m lab.update
       - name: Hafta jaanch report (sirf padhta hai; fail ho to bhi update chale)
-        run: python scripts/hafta_jaanch.py --likho || echo "hafta jaanch nahi chali"
+        run: python scripts/hafta_jaanch.py --likho || echo "::warning::hafta jaanch nahi chali"
       - name: Data jaanch (kharab data commit na ho, purana record na badle)
         run: |
           python scripts/selfcheck.py --data --no-file

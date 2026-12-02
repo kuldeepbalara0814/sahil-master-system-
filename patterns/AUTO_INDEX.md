@@ -84,7 +84,7 @@
 
 ## API raaste
 
-`/`, `/api/active`, `/api/active/scan`, `/api/alerts`, `/api/ank`, `/api/baar`, `/api/baar/all`, `/api/band`, `/api/card`, `/api/card/<date>.jpg`, `/api/diag/site`, `/api/dost_sheet.xlsx`, `/api/download/results.csv`, `/api/drift`, `/api/dsrule`, `/api/export/record.xlsx`, `/api/fetch`, `/api/friends/<int:x>`, `/api/gaps`, `/api/health`, `/api/healthz`, `/api/help`, `/api/help/request`, `/api/help/requests`, `/api/help/status`, `/api/help/unlock`, `/api/hits`, `/api/lab/delete`, `/api/lab/ideas`, `/api/lab/parse`, `/api/lab/save`, `/api/lab/test`, `/api/monitor`, `/api/overview/<period>`, `/api/paper`, `/api/paper/place`, `/api/pattern/boards`, `/api/pattern/delete`, `/api/pattern/save`, `/api/pattern/sheet`, `/api/pattern/xlsx`, `/api/patterns/index`, `/api/pockets`, `/api/pockets.xlsx`, `/api/rank`, `/api/record`, `/api/record/game`, `/api/record/game.csv`, `/api/record/game.xlsx`, `/api/result/manual`, `/api/result/manual/delete`, `/api/review`, `/api/scanner`, `/api/scanner/bulk`, `/api/scanner/month_view`, `/api/scanner/months`, `/api/scanner/play`, `/api/scanner/plays`, `/api/scanner/run`, `/api/scanner/to_board`, `/api/scanner/view`, `/api/scanner/xlsx`, `/api/status`, `/api/testing`, `/api/tick`, `/api/today`, `/api/window`, `/api/window/pdf`, `/api/yaad`, `/mcp/<key>`
+`/`, `/api/active`, `/api/active/scan`, `/api/alerts`, `/api/ank`, `/api/baar`, `/api/baar/all`, `/api/band`, `/api/card`, `/api/card/<date>.jpg`, `/api/diag/site`, `/api/dost_sheet.xlsx`, `/api/download/results.csv`, `/api/drift`, `/api/dsrule`, `/api/export/record.xlsx`, `/api/fetch`, `/api/friends/<int:x>`, `/api/gaps`, `/api/hafta`, `/api/health`, `/api/healthz`, `/api/help`, `/api/help/request`, `/api/help/requests`, `/api/help/status`, `/api/help/unlock`, `/api/hits`, `/api/lab/delete`, `/api/lab/ideas`, `/api/lab/parse`, `/api/lab/save`, `/api/lab/test`, `/api/monitor`, `/api/overview/<period>`, `/api/paper`, `/api/paper/place`, `/api/pattern/boards`, `/api/pattern/delete`, `/api/pattern/save`, `/api/pattern/sheet`, `/api/pattern/xlsx`, `/api/patterns/index`, `/api/pockets`, `/api/pockets.xlsx`, `/api/rank`, `/api/record`, `/api/record/game`, `/api/record/game.csv`, `/api/record/game.xlsx`, `/api/result/manual`, `/api/result/manual/delete`, `/api/review`, `/api/scanner`, `/api/scanner/bulk`, `/api/scanner/month_view`, `/api/scanner/months`, `/api/scanner/play`, `/api/scanner/plays`, `/api/scanner/run`, `/api/scanner/to_board`, `/api/scanner/view`, `/api/scanner/xlsx`, `/api/status`, `/api/testing`, `/api/tick`, `/api/today`, `/api/window`, `/api/window/pdf`, `/api/yaad`, `/mcp/<key>`
 
 ## Data files (app GitHub se sync karti hai)
 
@@ -99,15 +99,14 @@
 - `tests/test_card.py`: 8 test
 - `tests/test_core.py`: 6 test
 - `tests/test_fetcher.py`: 5 test
-- `tests/test_hafta.py`: 6 test
-- `tests/test_lab.py`: 177 test
+- `tests/test_hafta.py`: 7 test
+- `tests/test_lab.py`: 178 test
 - `tests/test_mcp.py`: 13 test
 - `tests/test_paper.py`: 7 test
 - `tests/test_server.py`: 8 test
 
-## HANDOFF ke aakhri faisle (kul 102)
+## HANDOFF ke aakhri faisle (kul 103)
 
-- 91. User ke faisle A5 aur E5 (30 Nov raat):
 - 92. User (30 Nov ~01:05):
 - 93. Samajh aur Testing tab (user, 30 Nov):
 - 94. Samajh tab me budget ke 3 unit, 10 lakh banaam 500 roz, hadd, aur vichar ke source (user haan, 30 Nov din).
@@ -119,3 +118,4 @@
 - 100. Sab Pattern index aur number wala box (user, 30 Nov):
 - 101. Agent jaanch ke bug theek (30 Nov):
 - 102. Puzzle-Steps (007) ki khidki (user, 30 Nov; user "push kar do"):
+- 103. Jaanch ke bug (user, 2 Dec 2026):

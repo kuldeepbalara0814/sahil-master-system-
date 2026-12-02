@@ -15,9 +15,12 @@ function pocket(p,j){
   p.weeks.length?table(["Hafta (se)","Din","Pass","Fayda/Nuksan"],p.weeks.map(w=>el("tr",{},el("td",{},d2(w.week)),el("td",{},w.days),el("td",{},w.pass_days),el("td",{class:w.net>=0?"ok":"bad"},rs(w.net))))):null)}
 tabs.testing=async function(m){
  const j=await api("GET","/testing");
+ const hafta=await api("GET","/hafta").catch(()=>({text:""}));
  m.append(el("div",{class:"card"},el("h2",{style:"margin:0 0 6px"},"Testing (parakh me)"),
   el("div",{class:"warn"},"Kagaz ka khel hai. Ye naye vichar sirf parakhe ja rahe hai; salah ya bhavishyavani nahi."),
   el("p",{class:"small",style:"margin:6px 0 0"},`Har pocket ${rs(j.capital)}. Ginti ${d2(j.start)} se. Purane pocket aur 30 jodi isse alag hai. Hafte me ek baar neeche ka hafta-wala hisaab dekho.`),
   el("p",{class:"mut small",style:"margin:6px 0 0"},"Pass din aur result hit ko 'random' se milao: usse zyada na ho to fayda saabit nahi. 95 guna par har khel lambe samay me ghate ka hai.")),
+  el("div",{class:"card"},el("h3",{style:"margin:0 0 6px"},"Hafte ka tracker"),
+   hafta.text?[el("pre",{class:"small",style:"white-space:pre-wrap;margin:0"},hafta.text),el("p",{class:"mut small",style:"margin:6px 0 0"},"Guna 1.00 = random jaisa. Sirf dekhne ke liye; isse tarika apne aap nahi badalta. Hafte me ek baar padho.")]:el("p",{class:"mut"},"Report abhi nahi bani.")),
   ...j.pockets.map(p=>pocket(p,j)))};
 })();

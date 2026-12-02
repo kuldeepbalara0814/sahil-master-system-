@@ -194,11 +194,11 @@ def window_start(D):
     return dt.date(m[0], m[1], 1)
 
 
-def _search(vals, D, N, rem, Ls, only, part):
+def _search(vals, D, N, rem, Ls, only, part, closed=False):
     """Khidki ke andar S1 aur S2 KAHIN BHI (ek mahine me bhi, bina ek dusre par chadhe); S3 unke baad, box abhi khula.
     S1 wala mahina khidki se bahar gaya to design khatam (Oct ka S1 Dec ke ant tak, Nov ka Jan tak). -> {(L, x, y): (score, r)}"""
     first = window_start(D)
-    w0 = next((i for i, d in enumerate(D) if d >= first), N)
+    w0 = 0 if only else next((i for i, d in enumerate(D) if d >= first), N)      # kholne par (purana design bhi) poora data
     best = {}
     for L in Ls:
         if only and only[0] != L:
@@ -214,11 +214,12 @@ def _search(vals, D, N, rem, Ls, only, part):
                     continue
                 if len(set(lx) & set(keys[y])) < 2:
                     continue
-                for c in range(max(y + L, N - L), N):              # S3: S2 ke baad, box me aaj / aage ka din bacha ho
-                    if c + L - 1 < N - 1 or c + L - 1 > N - 1 + len(rem):
+                fixed = only is not None and len(only) > 3
+                for c in ([only[3]] if fixed else range(y + L if closed else max(y + L, N - L), N)):   # S3: S2 ke baad (aam taur par box me aaj / aage ka din bacha ho)
+                    if not (fixed or closed) and (c + L - 1 < N - 1 or c + L - 1 > N - 1 + len(rem)):
                         continue
                     r = analyse(vals, D, x, y, c, L, part)
-                    if not r or not (r["present"] or r["pend"] or r["pend2"]):
+                    if not r or (not only and not (r["present"] or r["pend"] or r["pend2"])):       # kholne par: sab link chhoot gaye ho tab bhi dikhao
                         continue
                     ended = c + L - 1 < N - 1 if part else c + L - 1 <= N - 1
                     sc = (len(r["common"]), not ended, len(r["present"]), len(r["present"]) + len(r["pend"]), r["ind"] is not None)
@@ -247,6 +248,8 @@ def find(rows, Ls=LS, top=8, only=None, part=False):
     N = len(vals)
     rem = _fut(D[-1])
     out = _pick(_search(vals, D, N, rem, Ls, only, part), top, only)
+    if not out and only and len(only) == 3:                  # beeta hua (box poora) design: S3 ki shuruat wahi jo sabse achhi baithe
+        out = _pick(_search(vals, D, N, rem, Ls, only, part, closed=True), top, only)
     for r in out:
         r["copies"] = extra_copies(vals, r)
     return out
@@ -335,21 +338,39 @@ def scan(rows, asof, partial=None):
 
 
 # ---------------------------------------------------------------- view (3 block + ek sheet)
-def view(rows, p, partial=None):
+def c_from_title(title, pid):
+    """Item ke title '(03 Sep / 18 Oct / 19 Nov)' se Step 3 ki shuruat ki tarikh (saal Step 2 ki tarikh se)."""
+    import re
+    m = re.search(r"\((\d{2} \w{3}) / (\d{2} \w{3}) / (\d{2} \w{3})\)", title or "")
+    if not m:
+        return None
+    b = dt.date.fromisoformat(pid.split(":")[3])
+    for y in (b.year, b.year + 1):
+        try:
+            d = dt.datetime.strptime(f"{m.group(3)} {y}", "%d %b %Y").date()
+        except ValueError:
+            continue
+        if d >= b:
+            return d
+    return None
+
+
+def view(rows, p, partial=None, c_date=None):
     from .scan_view import _row, _lt
     part = partial_mod.clean(partial, rows[-1][0]) if partial else None
     if part:
         try:
-            return _view(list(rows) + [partial_mod.as_row(part)], p, True)
+            return _view(list(rows) + [partial_mod.as_row(part)], p, True, c_date)
         except ValueError:                                       # aadhi line ke saath nahi mila: poori lines se
             pass
-    return _view(rows, p, False)
+    return _view(rows, p, False, c_date)
 
 
-def _view(rows, p, part):
+def _view(rows, p, part, c_date=None):
     from .scan_view import _row, _lt
     L, a, b = parse_pid(p, rows)
-    res = find(rows, only=(L, a, b), part=part)
+    ci = next((i for i, x in enumerate(rows) if x[0] == c_date), None) if c_date else None
+    res = find(rows, only=(L, a, b) + ((ci,) if ci is not None else ()), part=part)
     if not res:
         raise ValueError("Ye steps pattern ab nahi mila")
     r = res[0]
