@@ -27,7 +27,7 @@ os.environ["LAB_DATA_FILE"] = os.path.join(DATA_DIR, "results.csv")
 from flask import Flask, Response, jsonify, request, send_file, send_from_directory   # noqa: E402
 from werkzeug.exceptions import HTTPException                              # noqa: E402
 
-from lab import active, card, mcp_endpoint, mcp_tools, reqbox, alerts, pockets, fetcher, ank_chal, help_bot, partial, tick, yaad, window, backtest, baar, band, data, dost_sheet, ds_rule, testing, export_all, export_xlsx, friends, gamefiles, gapchain, gh, hits, idea, monitor, paper, picks, rank, scan_view, scanner, update            # noqa: E402
+from lab import active, card, mcp_endpoint, mcp_tools, reqbox, alerts, pockets, fetcher, ank_chal, help_bot, partial, tick, yaad, window, backtest, baar, band, data, dost_sheet, ds_rule, steps, testing, export_all, export_xlsx, friends, gamefiles, gapchain, gh, hits, idea, monitor, paper, picks, rank, scan_view, scanner, update            # noqa: E402
 
 app = Flask(__name__, static_folder=os.path.join(ROOT, "lab_static"), static_url_path="/static")
 ADMIN_PIN = os.environ.get("ADMIN_PIN", "")
@@ -212,6 +212,7 @@ def health_data():
 
 
 _auto = {"t": 0.0, "running": False}
+_pings = []                                    # bahar ki ghadi (cron-job.org) ke aakhri ping ka waqt (memory me; restart par khali)
 
 
 def expected_last(now):
@@ -309,10 +310,12 @@ def api_diag_site():
 def api_tick():
     """Bahar ki ghadi (jaise cron-job.org) yahan ping kare to app jaagta hai aur baaki result le aata hai. Koi PIN/data nahi;
     andar 10 minute ki rok hai, isliye zyada ping se kuch nahi hota."""
+    _pings.append(dt.datetime.now(IST).isoformat(timespec="seconds"))
+    del _pings[:-30]
     rows, _ = state()
     started = maybe_auto_fetch(rows)
     return jsonify({"started": started, "running": _auto["running"], "due": tick.due(dt.datetime.now(IST), rows, cur_partial(rows)),
-                    "last": _auto.get("last")})
+                    "last": _auto.get("last"), "pings": _pings[-5:], "pings_count": len(_pings)})
 
 
 @app.get("/api/status")
@@ -322,7 +325,7 @@ def status():
     flog = jload("fetch_log.json", [])
     return jsonify({"last_date": rows[-1][0].isoformat(), "days": len(rows), "play_date": data.play_date(rows).isoformat(),
                     "github": bool(SYNC), "can_write": bool(SYNC and SYNC.can_write) or not SYNC_ON, "pin_required": bool(ADMIN_PIN),
-                    "last_fetch": last_fetch(flog), "auto_fetching": fetching,
+                    "last_fetch": last_fetch(flog), "auto_fetching": fetching, "last_ping": _pings[-1] if _pings else None,
                     "expected_last": expected_last(dt.datetime.now(IST)).isoformat(), "behind_days": max(0, (expected_last(dt.datetime.now(IST)) - rows[-1][0]).days), "today_ist": dt.datetime.now(IST).date().isoformat()})
 
 
@@ -1028,6 +1031,16 @@ def api_testing():
     return jsonify(testing.view(state()[0]))
 
 
+@app.get("/api/hafta")
+def api_hafta():
+    """Hafte ka tracker (scripts/hafta_jaanch.py ka roz likha report). Sirf padhne ke liye."""
+    try:
+        with open(jpath("hafta_report.txt"), encoding="utf-8") as f:
+            return jsonify({"text": f.read()})
+    except OSError:
+        return jsonify({"text": ""})
+
+
 @app.get("/api/pockets.xlsx")
 def api_pockets_xlsx():
     blob = pockets.xlsx(*_pocket_data())
@@ -1178,11 +1191,20 @@ def api_scanner_play():
     return jsonify({"ok": True, "count": len(log)})
 
 
+def _steps_cdate(pid):
+    """Beeta hua (log me rakha) Puzzle-Steps design: uski Step 3 ki shuruat log ke title se, taaki purana design bhi wahi dikhe jo tab tha."""
+    if not pid.startswith("steps:"):
+        return None
+    it = ((jload("active_log.json", None) or {}).get("items") or {}).get(pid)
+    return steps.c_from_title((it or {}).get("title"), pid) if it else None
+
+
 @app.get("/api/scanner/view")
 def api_scanner_view():
     rows, _ = state()
     try:
-        return jsonify(scan_view.view(rows, request.args.get("id", "")))
+        pid = request.args.get("id", "")
+        return jsonify(scan_view.view(rows, pid, None, _steps_cdate(pid)))
     except (ValueError, IndexError) as e:
         return err(str(e) or "Pattern nahi mila")
 
@@ -1202,7 +1224,7 @@ def api_scanner_xlsx():
     rows, _ = state()
     try:
         pid = request.args.get("id", "")
-        blob, title = scan_view.family_month_xlsx(rows, pid) if pid.startswith("family:") else scan_view.xlsx(rows, pid)
+        blob, title = scan_view.family_month_xlsx(rows, pid) if pid.startswith("family:") else scan_view.xlsx(rows, pid, _steps_cdate(pid))
     except (ValueError, IndexError) as e:
         return err(str(e) or "Pattern nahi mila")
     name = "".join(ch if ch.isalnum() or ch in "-_" else "_" for ch in title)[:60] + ".xlsx"
