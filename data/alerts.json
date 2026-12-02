@@ -1,6 +1,37 @@
 {
  "items": [
   {
+   "id": "2026-12-02T18:22:15+05:30",
+   "time": "2026-12-02T18:22:15+05:30",
+   "label": "Result aaya: FB 59 (maps DS ke baad badlenge)",
+   "total": 22,
+   "groups": [
+    {
+     "key": "dana",
+     "naam": "Dana-Farak me laga",
+     "count": 1,
+     "items": [
+      {
+       "id": "dana:same:2026-11-28-0:2026-12-01-2",
+       "name": "Dana-same-28Nov",
+       "numbers": [
+        59
+       ],
+       "games": [
+        "FB"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "naksha2",
+     "naam": "Naksha-Rashi me laga",
+     "count": 21,
+     "items": []
+    }
+   ]
+  },
+  {
    "id": "2026-12-02T09:03:21+05:30",
    "time": "2026-12-02T09:03:21+05:30",
    "label": "Subah ka final scan (DS aaya, line poori): sab pattern naye sire se",
