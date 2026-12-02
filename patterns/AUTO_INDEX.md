@@ -105,9 +105,8 @@
 - `tests/test_paper.py`: 7 test
 - `tests/test_server.py`: 8 test
 
-## HANDOFF ke aakhri faisle (kul 103)
+## HANDOFF ke aakhri faisle (kul 104)
 
-- 92. User (30 Nov ~01:05):
 - 93. Samajh aur Testing tab (user, 30 Nov):
 - 94. Samajh tab me budget ke 3 unit, 10 lakh banaam 500 roz, hadd, aur vichar ke source (user haan, 30 Nov din).
 - 95. Test theek (30 Nov):
@@ -119,3 +118,4 @@
 - 101. Agent jaanch ke bug theek (30 Nov):
 - 102. Puzzle-Steps (007) ki khidki (user, 30 Nov; user "push kar do"):
 - 103. Jaanch ke bug (user, 2 Dec 2026):
+- 104. Server ka hissa (HANDOFF 103 ka baaki):
