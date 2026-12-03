@@ -25376,6 +25376,78 @@
     }
    ],
    "last_hit": "2026-12-02"
+  },
+  "naksha2:12:2019-06-12": {
+   "id": "naksha2:12:2019-06-12",
+   "name": "Naksha-Rashi-Gainda-47",
+   "title": "#12 Jun 2019 jaisa (12 line)",
+   "lines": [
+    "Naya 20 Nov se 02 Dec (12 line) ka naksha purane 12 Jun 2019 se 23 Jun 2019 me mila. 7 jode milte hain (step), z=3.7.",
+    "Random jagah par bhi best z ~5.0 aata hai (max 7.3). Isliye: kamzor.",
+    "Aaj 03 Dec ka andaza: DS me 12 / 17 / 21 / 26 / 62 / 67 / 71 / 76"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-03",
+     "game": "FB",
+     "n": 12,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-03"
+  },
+  "naksha2:15:2021-05-29": {
+   "id": "naksha2:15:2021-05-29",
+   "name": "Naksha-Rashi-Nadi-96",
+   "title": "#9 May 2021 jaisa (15 line)",
+   "lines": [
+    "Naya 17 Nov se 02 Dec (15 line) ka naksha purane 29 May 2021 se 13 Jun 2021 me mila. 9 jode milte hain (step), z=3.6.",
+    "Random jagah par bhi best z ~4.9 aata hai (max 6.2). Isliye: kamzor.",
+    "Aaj 03 Dec ka andaza: GL me 12 / 17 / 21 / 26 / 62 / 67 / 71 / 76; GB me 44 / 49 / 94 / 99; GL me 01 / 06 / 10 / 15 / 51 / 56 / 60 / 65"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-03",
+     "game": "FB",
+     "n": 12,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-03"
+  },
+  "naksha2:18:2019-06-06": {
+   "id": "naksha2:18:2019-06-06",
+   "name": "Naksha-Rashi-Sarus-18",
+   "title": "#11 Jun 2019 jaisa (18 line)",
+   "lines": [
+    "Naya 14 Nov se 02 Dec (18 line) ka naksha purane 06 Jun 2019 se 23 Jun 2019 me mila. 14 jode milte hain (step), z=3.4.",
+    "Random jagah par bhi best z ~4.5 aata hai (max 6.5). Isliye: kamzor.",
+    "Aaj 03 Dec ka andaza: GL me 13 / 18 / 31 / 36 / 63 / 68 / 81 / 86; GL me 02 / 07 / 20 / 25 / 52 / 57 / 70 / 75; DS me 12 / 17 / 21 / 26 / 62 / 67 / 71 / 76"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-03",
+     "game": "FB",
+     "n": 12,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-03"
   }
  },
  "done": {
@@ -25522,6 +25594,10 @@
   "2026-12-02:DS": {
    "n": 33,
    "src": "auto"
+  },
+  "2026-12-03:FB": {
+   "n": 12,
+   "src": "manual"
   }
  }
 }

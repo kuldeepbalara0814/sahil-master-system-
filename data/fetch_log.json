@@ -510,5 +510,13 @@
   "settled": 53,
   "new_bets": 53,
   "last_date": "2026-12-02"
+ },
+ {
+  "time": "2026-12-03T19:40:21+05:30",
+  "added": [],
+  "errors": [],
+  "settled": 0,
+  "new_bets": 0,
+  "last_date": "2026-12-02"
  }
 ]
