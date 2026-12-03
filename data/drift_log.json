@@ -786,5 +786,70 @@
     "new": 48
    }
   ]
+ },
+ {
+  "asof": "2026-12-02",
+  "changes": [
+   {
+    "number": 6,
+    "period": "last3m",
+    "old": 70,
+    "new": 59
+   },
+   {
+    "number": 19,
+    "period": "last3m",
+    "old": 66,
+    "new": 56
+   },
+   {
+    "number": 29,
+    "period": "last3m",
+    "old": 72,
+    "new": 23
+   },
+   {
+    "number": 59,
+    "period": "last3m",
+    "old": 13,
+    "new": 6
+   },
+   {
+    "number": 64,
+    "period": "last3m",
+    "old": 72,
+    "new": 23
+   },
+   {
+    "number": 65,
+    "period": "last3m",
+    "old": 18,
+    "new": 20
+   },
+   {
+    "number": 66,
+    "period": "last3m",
+    "old": 22,
+    "new": 79
+   },
+   {
+    "number": 68,
+    "period": "last3m",
+    "old": 18,
+    "new": 70
+   },
+   {
+    "number": 79,
+    "period": "last3m",
+    "old": 24,
+    "new": 66
+   },
+   {
+    "number": 98,
+    "period": "last3m",
+    "old": 48,
+    "new": 66
+   }
+  ]
  }
 ]

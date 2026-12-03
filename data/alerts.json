@@ -1,6 +1,224 @@
 {
  "items": [
   {
+   "id": "2026-12-03T09:11:11+05:30",
+   "time": "2026-12-03T09:11:11+05:30",
+   "label": "Subah ka final scan (DS aaya, line poori): sab pattern naye sire se",
+   "total": 58,
+   "groups": [
+    {
+     "key": "copy",
+     "naam": "Jodi-Copy",
+     "count": 1,
+     "items": [
+      {
+       "id": "copy:ulta:0:2026-11-29",
+       "name": "Copy-Garud-16",
+       "numbers": [
+        59,
+        69,
+        95,
+        96
+       ],
+       "games": [
+        "ALL"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "dana",
+     "naam": "Dana-Farak",
+     "count": 5,
+     "items": [
+      {
+       "id": "dana:farak:2026-12-01-2:2026-12-02-0",
+       "name": "Dana-farak-01Dec",
+       "numbers": [
+        6,
+        59,
+        60,
+        95
+       ],
+       "games": [
+        "ALL"
+       ]
+      },
+      {
+       "id": "dana:gap:2026-12-02-0:2026-12-02-1",
+       "name": "Dana-gap-02Dec",
+       "numbers": [
+        69,
+        96
+       ],
+       "games": [
+        "ALL"
+       ]
+      },
+      {
+       "id": "dana:farak:2026-12-02-1:2026-12-02-2",
+       "name": "Dana-farak-02Dec",
+       "numbers": [
+        79,
+        89,
+        97,
+        98
+       ],
+       "games": [
+        "ALL"
+       ]
+      },
+      {
+       "id": "dana:gap:2026-12-01-0:2026-12-02-1",
+       "name": "Dana-gap-01Dec",
+       "numbers": [
+        8,
+        80
+       ],
+       "games": [
+        "ALL"
+       ]
+      },
+      {
+       "id": "dana:gap:2026-11-29-0:2026-12-02-2",
+       "name": "Dana-gap-29Nov",
+       "numbers": [
+        79,
+        97
+       ],
+       "games": [
+        "ALL"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "family",
+     "naam": "Family",
+     "count": 1,
+     "items": [
+      {
+       "id": "family:22:seedha:2026-11-29",
+       "name": "Family-Tara-71",
+       "numbers": [
+        22,
+        27,
+        72,
+        77
+       ],
+       "games": [
+        "DS",
+        "GL"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "naksha",
+     "naam": "Naksha",
+     "count": 6,
+     "items": [
+      {
+       "id": "naksha:10:2026-10-16",
+       "name": "Naksha-Kabutar-95",
+       "numbers": [
+        79,
+        97
+       ],
+       "games": [
+        "FB"
+       ]
+      },
+      {
+       "id": "naksha:12:2013-08-07",
+       "name": "Naksha-Nilgai-11",
+       "numbers": [
+        66
+       ],
+       "games": [
+        "GL"
+       ]
+      },
+      {
+       "id": "naksha:15:2021-05-11",
+       "name": "Naksha-Uloo-74",
+       "numbers": [
+        47,
+        74
+       ],
+       "games": [
+        "DS"
+       ]
+      },
+      {
+       "id": "naksha:18:2021-05-08",
+       "name": "Naksha-Mor-98",
+       "numbers": [
+        47,
+        74
+       ],
+       "games": [
+        "DS"
+       ]
+      },
+      {
+       "id": "naksha:18:2013-01-18",
+       "name": "Naksha-Kabutar-86",
+       "numbers": [
+        57,
+        75
+       ],
+       "games": [
+        "GL"
+       ]
+      },
+      {
+       "id": "naksha:18:2015-10-06",
+       "name": "Naksha-Bhalu-23",
+       "numbers": [
+        45,
+        54
+       ],
+       "games": [
+        "DS"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "steps",
+     "naam": "Puzzle-Steps",
+     "count": 3,
+     "items": [
+      {
+       "id": "steps:10:2026-10-19:2026-11-03",
+       "name": "Steps-19Oct-03Nov-10box",
+       "numbers": [],
+       "games": []
+      },
+      {
+       "id": "steps:8:2026-10-08:2026-11-10",
+       "name": "Steps-08Oct-10Nov-8box",
+       "numbers": [],
+       "games": []
+      },
+      {
+       "id": "steps:10:2026-10-06:2026-11-08",
+       "name": "Steps-06Oct-08Nov-10box",
+       "numbers": [],
+       "games": []
+      }
+     ]
+    },
+    {
+     "key": "naksha2",
+     "naam": "Naksha-Rashi",
+     "count": 42,
+     "items": []
+    }
+   ]
+  },
+  {
    "id": "2026-12-02T18:22:15+05:30",
    "time": "2026-12-02T18:22:15+05:30",
    "label": "Result aaya: FB 59 (maps DS ke baad badlenge)",
