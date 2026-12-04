@@ -25660,6 +25660,54 @@
     }
    ],
    "last_hit": "2026-12-03"
+  },
+  "naksha2:12:2025-04-10": {
+   "id": "naksha2:12:2025-04-10",
+   "name": "Naksha-Rashi-Jharna-67",
+   "title": "#3 Apr 2025 jaisa (12 line)",
+   "lines": [
+    "Naya 21 Nov se 03 Dec (12 line) ka naksha purane 10 Apr 2025 se 21 Apr 2025 me mila. 12 jode milte hain (step), z=5.6.",
+    "Random jagah par bhi best z ~5.0 aata hai (max 7.3). Isliye: kamzor.",
+    "Aaj 04 Dec ka andaza: FB me 14 / 19 / 41 / 46 / 64 / 69 / 91 / 96; GL me 14 / 19 / 41 / 46 / 64 / 69 / 91 / 96; FB me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98; GL me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98; FB me 22 / 27 / 72 / 77; GL me 22 / 27 / 72 / 77; FB me 11 / 16 / 61 / 66; GL me 11 / 16 / 61 / 66"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-04",
+     "game": "FB",
+     "n": 46,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-04"
+  },
+  "naksha2:15:2025-04-07": {
+   "id": "naksha2:15:2025-04-07",
+   "name": "Naksha-Rashi-Tara-22",
+   "title": "#6 Apr 2025 jaisa (15 line)",
+   "lines": [
+    "Naya 18 Nov se 03 Dec (15 line) ka naksha purane 07 Apr 2025 se 21 Apr 2025 me mila. 13 jode milte hain (step), z=4.1.",
+    "Random jagah par bhi best z ~4.9 aata hai (max 6.2). Isliye: kamzor.",
+    "Aaj 04 Dec ka andaza: FB me 14 / 19 / 41 / 46 / 64 / 69 / 91 / 96; GL me 14 / 19 / 41 / 46 / 64 / 69 / 91 / 96; FB me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98; GL me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98; FB me 22 / 27 / 72 / 77; GL me 22 / 27 / 72 / 77; FB me 11 / 16 / 61 / 66; GL me 11 / 16 / 61 / 66"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-04",
+     "game": "FB",
+     "n": 46,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-04"
   }
  },
  "done": {
@@ -25822,6 +25870,10 @@
   "2026-12-03:DS": {
    "n": 23,
    "src": "auto"
+  },
+  "2026-12-04:FB": {
+   "n": 46,
+   "src": "manual"
   }
  }
 }
