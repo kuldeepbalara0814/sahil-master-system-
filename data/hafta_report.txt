@@ -1,52 +1,52 @@
-HAFTA JAANCH - 02 Dec 2026 tak (guna 1.00 = random; ladi pichle 6 mahine ki; sirf kagaz ka puzzle)
+HAFTA JAANCH - 03 Dec 2026 tak (guna 1.00 = random; ladi pichle 6 mahine ki; sirf kagaz ka puzzle)
 
 haal wali 30
-  din 543 | 8 hafte 1.10 | 6 mahine 1.07 | 1 saal 1.08 | random jaisa
-  lambi pass 9 | lambi fail 2 | abhi lagatar 9 pass
+  din 543 | 8 hafte 1.08 | 6 mahine 1.06 | 1 saal 1.08 | random jaisa
+  lambi pass 9 | lambi fail 2 | abhi lagatar 1 fail
 murda (3 din, palat)
-  din 543 | 8 hafte 1.08 | 6 mahine 1.06 | 1 saal 1.09 | random jaisa
-  lambi pass 7 | lambi fail 4 | abhi lagatar 1 fail
+  din 543 | 8 hafte 1.02 | 6 mahine 1.06 | 1 saal 1.08 | random jaisa
+  lambi pass 7 | lambi fail 4 | abhi lagatar 2 fail
 baar ki jodi
   din 543 | 8 hafte 0.66 | 6 mahine 0.82 | 1 saal 0.78 | random jaisa
-  lambi pass 3 | lambi fail 13 | abhi lagatar 4 fail
+  lambi pass 3 | lambi fail 13 | abhi lagatar 5 fail
 lock: 30 jodi
-  din 7 | 8 hafte 0.95 | 6 mahine 0.95 | 1 saal 0.95 | data kam
-  lambi pass 5 | lambi fail 1 | abhi lagatar 1 pass
+  din 8 | 8 hafte 0.83 | 6 mahine 0.83 | 1 saal 0.83 | data kam
+  lambi pass 5 | lambi fail 1 | abhi lagatar 1 fail
 lock: dost
-  din 4 | 8 hafte 0.62 | 6 mahine 0.62 | 1 saal 0.62 | data kam
-  lambi pass 1 | lambi fail 1 | abhi lagatar 1 pass
+  din 5 | 8 hafte 0.67 | 6 mahine 0.67 | 1 saal 0.67 | data kam
+  lambi pass 2 | lambi fail 1 | abhi lagatar 2 pass
 lock: rashi
-  din 4 | 8 hafte 0.83 | 6 mahine 0.83 | 1 saal 0.83 | data kam
-  lambi pass 2 | lambi fail 1 | abhi lagatar 1 pass
+  din 5 | 8 hafte 0.67 | 6 mahine 0.67 | 1 saal 0.67 | data kam
+  lambi pass 2 | lambi fail 1 | abhi lagatar 1 fail
 lock: family
-  din 4 | 8 hafte 0.42 | 6 mahine 0.42 | 1 saal 0.42 | data kam
-  lambi pass 1 | lambi fail 3 | abhi lagatar 3 fail
+  din 5 | 8 hafte 0.39 | 6 mahine 0.39 | 1 saal 0.39 | data kam
+  lambi pass 1 | lambi fail 4 | abhi lagatar 4 fail
 lock: dana
-  din 4 | 8 hafte 1.03 | 6 mahine 1.03 | 1 saal 1.03 | data kam
-  lambi pass 3 | lambi fail 1 | abhi lagatar 3 pass
+  din 5 | 8 hafte 0.84 | 6 mahine 0.84 | 1 saal 0.84 | data kam
+  lambi pass 3 | lambi fail 1 | abhi lagatar 1 fail
 lock: baar
-  din 4 | 8 hafte 0.00 | 6 mahine 0.00 | 1 saal 0.00 | data kam
-  lambi pass 0 | lambi fail 4 | abhi lagatar 4 fail
+  din 5 | 8 hafte 0.00 | 6 mahine 0.00 | 1 saal 0.00 | data kam
+  lambi pass 0 | lambi fail 5 | abhi lagatar 5 fail
 lock: naksha
-  din 4 | 8 hafte 0.47 | 6 mahine 0.47 | 1 saal 0.47 | data kam
-  lambi pass 1 | lambi fail 3 | abhi lagatar 3 fail
+  din 5 | 8 hafte 0.40 | 6 mahine 0.40 | 1 saal 0.40 | data kam
+  lambi pass 1 | lambi fail 4 | abhi lagatar 4 fail
 lock: naksha_sab
-  din 4 | 8 hafte 0.50 | 6 mahine 0.50 | 1 saal 0.50 | data kam
-  lambi pass 1 | lambi fail 1 | abhi lagatar 1 fail
+  din 5 | 8 hafte 0.60 | 6 mahine 0.60 | 1 saal 0.60 | data kam
+  lambi pass 1 | lambi fail 1 | abhi lagatar 1 pass
 lock: card007
   din 4 | 8 hafte 0.00 | 6 mahine 0.00 | 1 saal 0.00 | data kam
   lambi pass 0 | lambi fail 4 | abhi lagatar 4 fail
 lock: random
-  din 4 | 8 hafte 1.46 | 6 mahine 1.46 | 1 saal 1.46 | data kam
-  lambi pass 4 | lambi fail 0 | abhi lagatar 4 pass
+  din 5 | 8 hafte 1.17 | 6 mahine 1.17 | 1 saal 1.17 | data kam
+  lambi pass 4 | lambi fail 1 | abhi lagatar 1 fail
 lock: card
-  din 3 | 8 hafte 0.00 | 6 mahine 0.00 | 1 saal 0.00 | data kam
-  lambi pass 0 | lambi fail 3 | abhi lagatar 3 fail
+  din 4 | 8 hafte 0.00 | 6 mahine 0.00 | 1 saal 0.00 | data kam
+  lambi pass 0 | lambi fail 4 | abhi lagatar 4 fail
 lock: copy
-  din 1 | 8 hafte 0.00 | 6 mahine 0.00 | 1 saal 0.00 | data kam
-  lambi pass 0 | lambi fail 1 | abhi lagatar 1 fail
+  din 2 | 8 hafte 0.00 | 6 mahine 0.00 | 1 saal 0.00 | data kam
+  lambi pass 0 | lambi fail 2 | abhi lagatar 2 fail
 lock: haal30
-  din 2 | 8 hafte 1.67 | 6 mahine 1.67 | 1 saal 1.67 | data kam
-  lambi pass 2 | lambi fail 0 | abhi lagatar 2 pass
+  din 3 | 8 hafte 1.11 | 6 mahine 1.11 | 1 saal 1.11 | data kam
+  lambi pass 2 | lambi fail 1 | abhi lagatar 1 fail
 
 BADLAV KA ISHARA: koi nahi
