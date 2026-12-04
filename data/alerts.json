@@ -1,6 +1,193 @@
 {
  "items": [
   {
+   "id": "2026-12-05T05:22:46+05:30",
+   "time": "2026-12-05T05:22:46+05:30",
+   "label": "Subah ka final scan (DS aaya, line poori): sab pattern naye sire se",
+   "total": 61,
+   "groups": [
+    {
+     "key": "copy",
+     "naam": "Jodi-Copy",
+     "count": 1,
+     "items": [
+      {
+       "id": "copy:seedha:3:2026-12-02",
+       "name": "Copy-Koyal-38",
+       "numbers": [
+        23,
+        32,
+        33
+       ],
+       "games": [
+        "ALL"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "dana",
+     "naam": "Dana-Farak",
+     "count": 4,
+     "items": [
+      {
+       "id": "dana:same:2026-12-03-1:2026-12-04-1",
+       "name": "Dana-same-03Dec",
+       "numbers": [
+        6,
+        16,
+        17,
+        60,
+        61,
+        71
+       ],
+       "games": [
+        "ALL"
+       ]
+      },
+      {
+       "id": "dana:farak:2026-12-03-2:2026-12-04-2",
+       "name": "Dana-farak-03Dec",
+       "numbers": [
+        39,
+        49,
+        93,
+        94
+       ],
+       "games": [
+        "ALL"
+       ]
+      },
+      {
+       "id": "dana:gap:2026-12-03-3:2026-12-04-3",
+       "name": "Dana-gap-03Dec",
+       "numbers": [
+        24,
+        42
+       ],
+       "games": [
+        "ALL"
+       ]
+      },
+      {
+       "id": "dana:gap:2026-12-02-0:2026-12-04-2",
+       "name": "Dana-gap-02Dec",
+       "numbers": [
+        49,
+        94
+       ],
+       "games": [
+        "ALL"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "family",
+     "naam": "Family",
+     "count": 1,
+     "items": [
+      {
+       "id": "family:34:ulta:2026-12-02",
+       "name": "Family-Baaz-58",
+       "numbers": [
+        34,
+        39,
+        43,
+        48,
+        84,
+        89,
+        93,
+        98
+       ],
+       "games": [
+        "GL"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "naksha",
+     "naam": "Naksha",
+     "count": 11,
+     "items": [
+      {
+       "id": "naksha:10:2025-11-09",
+       "name": "Naksha-Pahad-88",
+       "numbers": [
+        16,
+        61
+       ],
+       "games": [
+        "GB"
+       ]
+      },
+      {
+       "id": "naksha:10:2013-05-08",
+       "name": "Naksha-Pahad-76",
+       "numbers": [
+        6,
+        60
+       ],
+       "games": [
+        "FB"
+       ]
+      },
+      {
+       "id": "naksha:12:2015-04-16",
+       "name": "Naksha-Chita-96",
+       "numbers": [
+        79,
+        97
+       ],
+       "games": [
+        "GB"
+       ]
+      },
+      {
+       "id": "naksha:15:2021-03-24",
+       "name": "Naksha-Nadi-28",
+       "numbers": [
+        47,
+        74
+       ],
+       "games": [
+        "GL"
+       ]
+      },
+      {
+       "id": "naksha:15:2018-08-26",
+       "name": "Naksha-Suraj-64",
+       "numbers": [
+        9,
+        90
+       ],
+       "games": [
+        "FB"
+       ]
+      },
+      {
+       "id": "naksha:15:2019-08-23",
+       "name": "Naksha-Bhalu-61",
+       "numbers": [
+        25,
+        52
+       ],
+       "games": [
+        "DS"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "naksha2",
+     "naam": "Naksha-Rashi",
+     "count": 44,
+     "items": []
+    }
+   ]
+  },
+  {
    "id": "2026-12-05T02:58:48+05:30",
    "time": "2026-12-05T02:58:48+05:30",
    "label": "Result aaya: GL 93 (maps DS ke baad badlenge)",
