@@ -25687,6 +25687,12 @@
      "game": "GB",
      "n": 16,
      "src": "manual"
+    },
+    {
+     "date": "2026-12-04",
+     "game": "GL",
+     "n": 93,
+     "src": "manual"
     }
    ],
    "last_hit": "2026-12-04"
@@ -25716,6 +25722,12 @@
      "date": "2026-12-04",
      "game": "GB",
      "n": 16,
+     "src": "manual"
+    },
+    {
+     "date": "2026-12-04",
+     "game": "GL",
+     "n": 93,
      "src": "manual"
     }
    ],
@@ -25789,6 +25801,12 @@
      "game": "GB",
      "n": 16,
      "src": "manual"
+    },
+    {
+     "date": "2026-12-04",
+     "game": "GL",
+     "n": 93,
+     "src": "manual"
     }
    ],
    "last_hit": "2026-12-04"
@@ -25812,6 +25830,12 @@
      "date": "2026-12-04",
      "game": "GB",
      "n": 16,
+     "src": "manual"
+    },
+    {
+     "date": "2026-12-04",
+     "game": "GL",
+     "n": 93,
      "src": "manual"
     }
    ],
@@ -25958,6 +25982,54 @@
      "date": "2026-12-04",
      "game": "GB",
      "n": 16,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-04"
+  },
+  "naksha2:10:2019-10-27": {
+   "id": "naksha2:10:2019-10-27",
+   "name": "Naksha-Rashi-Bulbul-16",
+   "title": "#9 Oct 2019 jaisa (10 line)",
+   "lines": [
+    "Naya 23 Nov se 03 Dec (10 line) ka naksha purane 27 Oct 2019 se 06 Nov 2019 me mila. 8 jode milte hain (step), z=3.8.",
+    "Random jagah par bhi best z ~5.0 aata hai (max 8.9). Isliye: kamzor.",
+    "Aaj 04 Dec ka andaza: FB me 44 / 49 / 94 / 99; DS me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98; DS me 23 / 28 / 32 / 37 / 73 / 78 / 82 / 87"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-04",
+     "game": "GL",
+     "n": 93,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-04"
+  },
+  "naksha2:10:2021-12-07": {
+   "id": "naksha2:10:2021-12-07",
+   "name": "Naksha-Rashi-Nilgai-43",
+   "title": "#10 Dec 2021 jaisa (10 line)",
+   "lines": [
+    "Naya 23 Nov se 03 Dec (10 line) ka naksha purane 07 Dec 2021 se 16 Dec 2021 me mila. 5 jode milte hain (step), z=3.8.",
+    "Random jagah par bhi best z ~5.0 aata hai (max 8.9). Isliye: kamzor.",
+    "Aaj 04 Dec ka andaza: GL me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98; DS me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-04",
+     "game": "GL",
+     "n": 93,
      "src": "manual"
     }
    ],
@@ -26131,6 +26203,10 @@
   },
   "2026-12-04:GB": {
    "n": 16,
+   "src": "manual"
+  },
+  "2026-12-04:GL": {
+   "n": 93,
    "src": "manual"
   }
  }
