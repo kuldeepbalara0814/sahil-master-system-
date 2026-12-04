@@ -1,6 +1,71 @@
 {
  "items": [
   {
+   "id": "2026-12-04T22:31:46+05:30",
+   "time": "2026-12-04T22:31:46+05:30",
+   "label": "Result aaya: GB 16 (maps DS ke baad badlenge)",
+   "total": 12,
+   "groups": [
+    {
+     "key": "dana",
+     "naam": "Dana-Farak me laga",
+     "count": 1,
+     "items": [
+      {
+       "id": "dana:farak:2026-12-01-2:2026-12-03-1",
+       "name": "Dana-farak-01Dec",
+       "numbers": [
+        16
+       ],
+       "games": [
+        "GB"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "family",
+     "naam": "Family me laga",
+     "count": 1,
+     "items": [
+      {
+       "id": "family:11:ulta:2026-12-01",
+       "name": "Family-Morni-72",
+       "numbers": [
+        16
+       ],
+       "games": [
+        "GB"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "naksha",
+     "naam": "Naksha me laga",
+     "count": 1,
+     "items": [
+      {
+       "id": "naksha:10:2013-12-19",
+       "name": "Naksha-Chita-30",
+       "numbers": [
+        16
+       ],
+       "games": [
+        "GB"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "naksha2",
+     "naam": "Naksha-Rashi me laga",
+     "count": 9,
+     "items": []
+    }
+   ]
+  },
+  {
    "id": "2026-12-04T19:02:43+05:30",
    "time": "2026-12-04T19:02:43+05:30",
    "label": "Result aaya: FB 46 (maps DS ke baad badlenge)",
