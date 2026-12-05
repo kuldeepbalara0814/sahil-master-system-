@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "2026-12-05T18:24:40+05:30",
+   "time": "2026-12-05T18:24:40+05:30",
+   "label": "Result aaya: FB 77 (maps DS ke baad badlenge)",
+   "total": 4,
+   "groups": [
+    {
+     "key": "naksha2",
+     "naam": "Naksha-Rashi me laga",
+     "count": 4,
+     "items": []
+    }
+   ]
+  },
+  {
    "id": "2026-12-05T05:22:46+05:30",
    "time": "2026-12-05T05:22:46+05:30",
    "label": "Subah ka final scan (DS aaya, line poori): sab pattern naye sire se",
