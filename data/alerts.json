@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "2026-12-06T01:57:39+05:30",
+   "time": "2026-12-06T01:57:39+05:30",
+   "label": "Result aaya: GB 26, GL 57 (maps DS ke baad badlenge)",
+   "total": 15,
+   "groups": [
+    {
+     "key": "naksha2",
+     "naam": "Naksha-Rashi me laga",
+     "count": 15,
+     "items": []
+    }
+   ]
+  },
+  {
    "id": "2026-12-05T18:24:40+05:30",
    "time": "2026-12-05T18:24:40+05:30",
    "label": "Result aaya: FB 77 (maps DS ke baad badlenge)",
