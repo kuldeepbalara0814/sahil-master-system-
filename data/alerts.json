@@ -1,6 +1,54 @@
 {
  "items": [
   {
+   "id": "2026-12-06T20:35:01+05:30",
+   "time": "2026-12-06T20:35:01+05:30",
+   "label": "Result aaya: FB 93 (maps DS ke baad badlenge)",
+   "total": 13,
+   "groups": [
+    {
+     "key": "copy",
+     "naam": "Jodi-Copy me laga",
+     "count": 1,
+     "items": [
+      {
+       "id": "copy:seedha:2:2026-12-03",
+       "name": "Copy-Titli-66",
+       "numbers": [
+        93
+       ],
+       "games": [
+        "FB"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "dana",
+     "naam": "Dana-Farak me laga",
+     "count": 1,
+     "items": [
+      {
+       "id": "dana:farak:2026-12-03-2:2026-12-04-2",
+       "name": "Dana-farak-03Dec",
+       "numbers": [
+        93
+       ],
+       "games": [
+        "FB"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "naksha2",
+     "naam": "Naksha-Rashi me laga",
+     "count": 11,
+     "items": []
+    }
+   ]
+  },
+  {
    "id": "2026-12-06T06:14:36+05:30",
    "time": "2026-12-06T06:14:36+05:30",
    "label": "Subah ka final scan (DS aaya, line poori): sab pattern naye sire se",
