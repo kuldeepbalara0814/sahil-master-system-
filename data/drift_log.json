@@ -993,5 +993,58 @@
     "new": 23
    }
   ]
+ },
+ {
+  "asof": "2026-12-05",
+  "changes": [
+   {
+    "number": 12,
+    "period": "month",
+    "old": 46,
+    "new": 23
+   },
+   {
+    "number": 26,
+    "period": "last3m",
+    "old": 34,
+    "new": 52
+   },
+   {
+    "number": 46,
+    "period": "last3m",
+    "old": 40,
+    "new": 24
+   },
+   {
+    "number": 46,
+    "period": "month",
+    "old": 23,
+    "new": 16
+   },
+   {
+    "number": 52,
+    "period": "month",
+    "old": 23,
+    "new": 16
+   },
+   {
+    "number": 77,
+    "period": "last3m",
+    "old": 61,
+    "new": 52
+   },
+   {
+    "number": 93,
+    "period": "month",
+    "old": 23,
+    "new": 16
+   },
+   {
+    "number": 26,
+    "period": "poora",
+    "old": 91,
+    "new": 46
+   }
+  ]
  }
 ]

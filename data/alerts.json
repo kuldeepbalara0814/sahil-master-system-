@@ -1,6 +1,275 @@
 {
  "items": [
   {
+   "id": "2026-12-06T06:14:36+05:30",
+   "time": "2026-12-06T06:14:36+05:30",
+   "label": "Subah ka final scan (DS aaya, line poori): sab pattern naye sire se",
+   "total": 63,
+   "groups": [
+    {
+     "key": "copy",
+     "naam": "Jodi-Copy",
+     "count": 3,
+     "items": [
+      {
+       "id": "copy:seedha:2:2026-12-03",
+       "name": "Copy-Titli-66",
+       "numbers": [
+        39,
+        49,
+        93,
+        94
+       ],
+       "games": [
+        "ALL"
+       ]
+      },
+      {
+       "id": "copy:ulta:1:2026-12-03",
+       "name": "Copy-Sagar-74",
+       "numbers": [
+        16,
+        26,
+        61,
+        62
+       ],
+       "games": [
+        "ALL"
+       ]
+      },
+      {
+       "id": "copy:ulta:3:2026-12-03",
+       "name": "Copy-Badal-74",
+       "numbers": [
+        23,
+        24,
+        32,
+        42
+       ],
+       "games": [
+        "ALL"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "dana",
+     "naam": "Dana-Farak",
+     "count": 7,
+     "items": [
+      {
+       "id": "dana:gap:2026-12-05-0:2026-12-05-2",
+       "name": "Dana-gap-05Dec",
+       "numbers": [
+        67,
+        76
+       ],
+       "games": [
+        "ALL"
+       ]
+      },
+      {
+       "id": "dana:gap:2026-12-05-1:2026-12-05-3",
+       "name": "Dana-gap-05Dec",
+       "numbers": [
+        25,
+        52
+       ],
+       "games": [
+        "ALL"
+       ]
+      },
+      {
+       "id": "dana:farak:2026-12-03-1:2026-12-05-1",
+       "name": "Dana-farak-03Dec",
+       "numbers": [
+        16,
+        26,
+        61,
+        62
+       ],
+       "games": [
+        "ALL"
+       ]
+      },
+      {
+       "id": "dana:gap:2026-12-04-0:2026-12-05-1",
+       "name": "Dana-gap-04Dec",
+       "numbers": [
+        36,
+        63
+       ],
+       "games": [
+        "ALL"
+       ]
+      },
+      {
+       "id": "dana:farak:2026-12-04-1:2026-12-05-1",
+       "name": "Dana-farak-04Dec",
+       "numbers": [
+        16,
+        26,
+        61,
+        62
+       ],
+       "games": [
+        "ALL"
+       ]
+      },
+      {
+       "id": "dana:farak:2026-12-03-3:2026-12-05-3",
+       "name": "Dana-farak-03Dec",
+       "numbers": [
+        23,
+        24,
+        32,
+        42
+       ],
+       "games": [
+        "ALL"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "family",
+     "naam": "Family",
+     "count": 2,
+     "items": [
+      {
+       "id": "family:11:seedha:2026-12-03",
+       "name": "Family-Koyal-26",
+       "numbers": [
+        11,
+        16,
+        61,
+        66
+       ],
+       "games": [
+        "GB"
+       ]
+      },
+      {
+       "id": "family:12:ulta:2026-12-03",
+       "name": "Family-Sher-24",
+       "numbers": [
+        12,
+        17,
+        21,
+        26,
+        62,
+        67,
+        71,
+        76
+       ],
+       "games": [
+        "FB",
+        "GB"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "naksha",
+     "naam": "Naksha",
+     "count": 7,
+     "items": [
+      {
+       "id": "naksha:10:2018-09-29",
+       "name": "Naksha-Bijli-33",
+       "numbers": [
+        16,
+        61
+       ],
+       "games": [
+        "GL"
+       ]
+      },
+      {
+       "id": "naksha:10:2023-02-08",
+       "name": "Naksha-Panda-29",
+       "numbers": [
+        25,
+        52
+       ],
+       "games": [
+        "DS"
+       ]
+      },
+      {
+       "id": "naksha:10:2025-01-04",
+       "name": "Naksha-Koyal-25",
+       "numbers": [
+        79,
+        97
+       ],
+       "games": [
+        "DS"
+       ]
+      },
+      {
+       "id": "naksha:12:2018-09-27",
+       "name": "Naksha-Bulbul-10",
+       "numbers": [
+        16,
+        61
+       ],
+       "games": [
+        "GL"
+       ]
+      },
+      {
+       "id": "naksha:15:2018-09-24",
+       "name": "Naksha-Sambhar-64",
+       "numbers": [
+        16,
+        61
+       ],
+       "games": [
+        "GL"
+       ]
+      },
+      {
+       "id": "naksha:15:2019-03-16",
+       "name": "Naksha-Tara-69",
+       "numbers": [
+        79,
+        97
+       ],
+       "games": [
+        "DS"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "steps",
+     "naam": "Puzzle-Steps",
+     "count": 2,
+     "items": [
+      {
+       "id": "steps:12:2026-10-18:2026-11-02",
+       "name": "Steps-18Oct-02Nov-12box",
+       "numbers": [],
+       "games": []
+      },
+      {
+       "id": "steps:10:2026-10-09:2026-11-11",
+       "name": "Steps-09Oct-11Nov-10box",
+       "numbers": [],
+       "games": []
+      }
+     ]
+    },
+    {
+     "key": "naksha2",
+     "naam": "Naksha-Rashi",
+     "count": 42,
+     "items": []
+    }
+   ]
+  },
+  {
    "id": "2026-12-06T01:57:39+05:30",
    "time": "2026-12-06T01:57:39+05:30",
    "label": "Result aaya: GB 26, GL 57 (maps DS ke baad badlenge)",
