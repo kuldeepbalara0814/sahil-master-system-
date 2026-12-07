@@ -1,6 +1,54 @@
 {
  "items": [
   {
+   "id": "2026-12-07T20:41:30+05:30",
+   "time": "2026-12-07T20:41:30+05:30",
+   "label": "Result aaya: FB 98 (maps DS ke baad badlenge)",
+   "total": 17,
+   "groups": [
+    {
+     "key": "family",
+     "naam": "Family me laga",
+     "count": 1,
+     "items": [
+      {
+       "id": "family:34:ulta:2026-12-04",
+       "name": "Family-Badal-57",
+       "numbers": [
+        98
+       ],
+       "games": [
+        "FB"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "naksha",
+     "naam": "Naksha me laga",
+     "count": 1,
+     "items": [
+      {
+       "id": "naksha:12:2017-06-15",
+       "name": "Naksha-Bijli-46",
+       "numbers": [
+        98
+       ],
+       "games": [
+        "FB"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "naksha2",
+     "naam": "Naksha-Rashi me laga",
+     "count": 15,
+     "items": []
+    }
+   ]
+  },
+  {
    "id": "2026-12-07T05:20:34+05:30",
    "time": "2026-12-07T05:20:34+05:30",
    "label": "Subah ka final scan (DS aaya, line poori): sab pattern naye sire se",
