@@ -4037,6 +4037,275 @@
      "baar": 0
     }
    ]
+  },
+  "2026-12-08": {
+   "asof": "2026-12-07",
+   "scan_time": "2026-12-08T08:28:16+05:30",
+   "naksha": [
+    {
+     "id": "naksha:10:2020-06-10",
+     "name": "Naksha-Sambhar-11",
+     "title": "#3 Jun 2020 jaisa (10 line)",
+     "numbers": [
+      16,
+      61,
+      89,
+      98
+     ],
+     "games": [
+      "FB"
+     ]
+    },
+    {
+     "id": "naksha:12:2016-02-19",
+     "name": "Naksha-Bakri-70",
+     "title": "#7 Feb 2016 jaisa (12 line)",
+     "numbers": [
+      89,
+      98
+     ],
+     "games": [
+      "DS",
+      "GB"
+     ]
+    },
+    {
+     "id": "naksha:12:2020-06-08",
+     "name": "Naksha-Nadi-28",
+     "title": "#11 Jun 2020 jaisa (12 line)",
+     "numbers": [
+      16,
+      61,
+      89,
+      98
+     ],
+     "games": [
+      "FB"
+     ]
+    },
+    {
+     "id": "naksha:15:2016-02-16",
+     "name": "Naksha-Kabutar-46",
+     "title": "#10 Feb 2016 jaisa (15 line)",
+     "numbers": [
+      89,
+      98
+     ],
+     "games": [
+      "DS",
+      "GB"
+     ]
+    },
+    {
+     "id": "naksha:15:2018-01-07",
+     "name": "Naksha-Mor-49",
+     "title": "#12 Jan 2018 jaisa (15 line)",
+     "numbers": [
+      39,
+      93
+     ],
+     "games": [
+      "GB"
+     ]
+    },
+    {
+     "id": "naksha:18:2013-05-03",
+     "name": "Naksha-Bakri-73",
+     "title": "#12 May 2013 jaisa (18 line)",
+     "numbers": [
+      12,
+      21,
+      89,
+      98
+     ],
+     "games": [
+      "FB",
+      "GL"
+     ]
+    }
+   ],
+   "top30": [
+    {
+     "n": 89,
+     "score": 29,
+     "votes": 29,
+     "baar": 0
+    },
+    {
+     "n": 98,
+     "score": 29,
+     "votes": 29,
+     "baar": 0
+    },
+    {
+     "n": 93,
+     "score": 26,
+     "votes": 26,
+     "baar": 0
+    },
+    {
+     "n": 39,
+     "score": 24,
+     "votes": 24,
+     "baar": 0
+    },
+    {
+     "n": 48,
+     "score": 23,
+     "votes": 23,
+     "baar": 0
+    },
+    {
+     "n": 79,
+     "score": 23,
+     "votes": 23,
+     "baar": 0
+    },
+    {
+     "n": 84,
+     "score": 23,
+     "votes": 23,
+     "baar": 0
+    },
+    {
+     "n": 24,
+     "score": 22,
+     "votes": 22,
+     "baar": 0
+    },
+    {
+     "n": 34,
+     "score": 22,
+     "votes": 22,
+     "baar": 0
+    },
+    {
+     "n": 43,
+     "score": 22,
+     "votes": 22,
+     "baar": 0
+    },
+    {
+     "n": 97,
+     "score": 22,
+     "votes": 22,
+     "baar": 0
+    },
+    {
+     "n": 20,
+     "score": 20,
+     "votes": 20,
+     "baar": 0
+    },
+    {
+     "n": 29,
+     "score": 20,
+     "votes": 20,
+     "baar": 0
+    },
+    {
+     "n": 42,
+     "score": 20,
+     "votes": 20,
+     "baar": 0
+    },
+    {
+     "n": 74,
+     "score": 20,
+     "votes": 20,
+     "baar": 0
+    },
+    {
+     "n": 22,
+     "score": 19,
+     "votes": 19,
+     "baar": 0
+    },
+    {
+     "n": 47,
+     "score": 19,
+     "votes": 19,
+     "baar": 0
+    },
+    {
+     "n": 52,
+     "score": 19,
+     "votes": 19,
+     "baar": 0
+    },
+    {
+     "n": 92,
+     "score": 19,
+     "votes": 19,
+     "baar": 0
+    },
+    {
+     "n": 57,
+     "score": 18,
+     "votes": 18,
+     "baar": 0
+    },
+    {
+     "n": 2,
+     "score": 17,
+     "votes": 17,
+     "baar": 0
+    },
+    {
+     "n": 25,
+     "score": 17,
+     "votes": 17,
+     "baar": 0
+    },
+    {
+     "n": 70,
+     "score": 17,
+     "votes": 17,
+     "baar": 0
+    },
+    {
+     "n": 75,
+     "score": 17,
+     "votes": 17,
+     "baar": 0
+    },
+    {
+     "n": 7,
+     "score": 16,
+     "votes": 16,
+     "baar": 0
+    },
+    {
+     "n": 72,
+     "score": 14,
+     "votes": 14,
+     "baar": 0
+    },
+    {
+     "n": 77,
+     "score": 14,
+     "votes": 14,
+     "baar": 0
+    },
+    {
+     "n": 6,
+     "score": 14,
+     "votes": 12,
+     "baar": 1
+    },
+    {
+     "n": 60,
+     "score": 14,
+     "votes": 12,
+     "baar": 1
+    },
+    {
+     "n": 16,
+     "score": 13,
+     "votes": 13,
+     "baar": 0
+    }
+   ]
   }
  }
 }

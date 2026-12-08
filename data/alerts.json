@@ -1,6 +1,241 @@
 {
  "items": [
   {
+   "id": "2026-12-08T08:28:17+05:30",
+   "time": "2026-12-08T08:28:17+05:30",
+   "label": "Subah ka final scan (DS aaya, line poori): sab pattern naye sire se",
+   "total": 58,
+   "groups": [
+    {
+     "key": "dana",
+     "naam": "Dana-Farak",
+     "count": 4,
+     "items": [
+      {
+       "id": "dana:same:2026-12-07-0:2026-12-07-1",
+       "name": "Dana-same-07Dec",
+       "numbers": [
+        9,
+        79,
+        89,
+        90,
+        97,
+        98,
+        99
+       ],
+       "games": [
+        "ALL"
+       ]
+      },
+      {
+       "id": "dana:gap:2026-12-06-1:2026-12-07-2",
+       "name": "Dana-gap-06Dec",
+       "numbers": [
+        12,
+        21
+       ],
+       "games": [
+        "ALL"
+       ]
+      },
+      {
+       "id": "dana:same:2026-12-06-3:2026-12-07-2",
+       "name": "Dana-same-06Dec",
+       "numbers": [
+        2,
+        3,
+        19,
+        20,
+        30,
+        91
+       ],
+       "games": [
+        "ALL"
+       ]
+      },
+      {
+       "id": "dana:gap:2026-12-05-1:2026-12-07-3",
+       "name": "Dana-gap-05Dec",
+       "numbers": [
+        36,
+        63
+       ],
+       "games": [
+        "ALL"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "family",
+     "naam": "Family",
+     "count": 3,
+     "items": [
+      {
+       "id": "family:2:seedha:2026-12-05",
+       "name": "Family-Bulbul-80",
+       "numbers": [
+        2,
+        7,
+        20,
+        25,
+        52,
+        57,
+        70,
+        75
+       ],
+       "games": [
+        "DS",
+        "GL"
+       ]
+      },
+      {
+       "id": "family:2:ulta:2026-12-05",
+       "name": "Family-Bulbul-50",
+       "numbers": [
+        2,
+        7,
+        20,
+        25,
+        52,
+        57,
+        70,
+        75
+       ],
+       "games": [
+        "GL"
+       ]
+      },
+      {
+       "id": "family:22:seedha:2026-12-05",
+       "name": "Family-Hawa-62",
+       "numbers": [
+        22,
+        27,
+        72,
+        77
+       ],
+       "games": [
+        "FB",
+        "GB"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "naksha",
+     "naam": "Naksha",
+     "count": 6,
+     "items": [
+      {
+       "id": "naksha:10:2020-06-10",
+       "name": "Naksha-Sambhar-11",
+       "numbers": [
+        16,
+        61,
+        89,
+        98
+       ],
+       "games": [
+        "FB"
+       ]
+      },
+      {
+       "id": "naksha:12:2016-02-19",
+       "name": "Naksha-Bakri-70",
+       "numbers": [
+        89,
+        98
+       ],
+       "games": [
+        "DS",
+        "GB"
+       ]
+      },
+      {
+       "id": "naksha:12:2020-06-08",
+       "name": "Naksha-Nadi-28",
+       "numbers": [
+        16,
+        61,
+        89,
+        98
+       ],
+       "games": [
+        "FB"
+       ]
+      },
+      {
+       "id": "naksha:15:2016-02-16",
+       "name": "Naksha-Kabutar-46",
+       "numbers": [
+        89,
+        98
+       ],
+       "games": [
+        "DS",
+        "GB"
+       ]
+      },
+      {
+       "id": "naksha:15:2018-01-07",
+       "name": "Naksha-Mor-49",
+       "numbers": [
+        39,
+        93
+       ],
+       "games": [
+        "GB"
+       ]
+      },
+      {
+       "id": "naksha:18:2013-05-03",
+       "name": "Naksha-Bakri-73",
+       "numbers": [
+        12,
+        21,
+        89,
+        98
+       ],
+       "games": [
+        "FB",
+        "GL"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "steps",
+     "naam": "Puzzle-Steps",
+     "count": 2,
+     "items": [
+      {
+       "id": "steps:10:2026-10-01:2026-11-09",
+       "name": "Steps-01Oct-09Nov-10box",
+       "numbers": [
+        22
+       ],
+       "games": [
+        "DS"
+       ]
+      },
+      {
+       "id": "steps:10:2026-10-26:2026-11-14",
+       "name": "Steps-26Oct-14Nov-10box",
+       "numbers": [],
+       "games": []
+      }
+     ]
+    },
+    {
+     "key": "naksha2",
+     "naam": "Naksha-Rashi",
+     "count": 43,
+     "items": []
+    }
+   ]
+  },
+  {
    "id": "2026-12-07T20:41:30+05:30",
    "time": "2026-12-07T20:41:30+05:30",
    "label": "Result aaya: FB 98 (maps DS ke baad badlenge)",
