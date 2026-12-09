@@ -1,6 +1,37 @@
 {
  "items": [
   {
+   "id": "2026-12-09T18:45:45+05:30",
+   "time": "2026-12-09T18:45:45+05:30",
+   "label": "Result aaya: FB 48 (maps DS ke baad badlenge)",
+   "total": 20,
+   "groups": [
+    {
+     "key": "family",
+     "naam": "Family me laga",
+     "count": 1,
+     "items": [
+      {
+       "id": "family:34:seedha:2026-12-06",
+       "name": "Family-Chakor-85",
+       "numbers": [
+        48
+       ],
+       "games": [
+        "FB"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "naksha2",
+     "naam": "Naksha-Rashi me laga",
+     "count": 19,
+     "items": []
+    }
+   ]
+  },
+  {
    "id": "2026-12-09T07:50:33+05:30",
    "time": "2026-12-09T07:50:33+05:30",
    "label": "Subah ka final scan (DS aaya, line poori): sab pattern naye sire se",
@@ -3502,32 +3533,6 @@
      "naam": "Naksha-Rashi",
      "count": 42,
      "items": []
-    }
-   ]
-  },
-  {
-   "id": "2026-11-26T03:59:47+05:30",
-   "time": "2026-11-26T03:59:47+05:30",
-   "label": "Result aaya: FB 22, GB 61, GL 79 - ab ye current pattern active hue",
-   "total": 1,
-   "groups": [
-    {
-     "key": "steps",
-     "naam": "Puzzle-Steps",
-     "count": 1,
-     "items": [
-      {
-       "id": "steps:12:2026-09-03:2026-10-01",
-       "name": "Steps-03Sep-01Oct-12box",
-       "numbers": [
-        79,
-        97
-       ],
-       "games": [
-        "DS"
-       ]
-      }
-     ]
     }
    ]
   }
