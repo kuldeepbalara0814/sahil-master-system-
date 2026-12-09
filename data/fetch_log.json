@@ -1,15 +1,5 @@
 [
  {
-  "time": "2026-11-29T23:59:47+05:30",
-  "added": [],
-  "errors": [
-   "2026-11 ka page nahi aaya: HTTP Error 403: Forbidden"
-  ],
-  "settled": 0,
-  "new_bets": 0,
-  "last_date": "2026-11-28"
- },
- {
   "time": "2026-11-30T00:00:22+05:30",
   "added": [],
   "errors": [],
@@ -751,6 +741,14 @@
   "errors": [
    "2026-12 ka page nahi aaya: HTTP Error 403: Forbidden"
   ],
+  "settled": 0,
+  "new_bets": 0,
+  "last_date": "2026-12-08"
+ },
+ {
+  "time": "2026-12-09T08:39:08+05:30",
+  "added": [],
+  "errors": [],
   "settled": 0,
   "new_bets": 0,
   "last_date": "2026-12-08"
