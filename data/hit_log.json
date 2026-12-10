@@ -30711,6 +30711,57 @@
     }
    ],
    "last_hit": "2026-12-09"
+  },
+  "naksha2:10:2025-09-07": {
+   "id": "naksha2:10:2025-09-07",
+   "name": "Naksha-Rashi-Gainda-61",
+   "title": "#5 Sep 2025 jaisa (10 line)",
+   "lines": [
+    "Naya 29 Nov se 09 Dec (10 line) ka naksha purane 07 Sep 2025 se 16 Sep 2025 me mila. 7 jode milte hain (step), z=4.5.",
+    "Random jagah par bhi best z ~5.0 aata hai (max 8.9). Isliye: kamzor.",
+    "Aaj 10 Dec ka andaza: DS me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98; GL me 12 / 17 / 21 / 26 / 62 / 67 / 71 / 76; FB me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98; GB me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-10",
+     "game": "FB",
+     "n": 26,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-10"
+  },
+  "steps:12:2026-10-17:2026-11-01": {
+   "id": "steps:12:2026-10-17:2026-11-01",
+   "name": "Steps-17Oct-01Nov-12box",
+   "title": "12 box | 3 link | 3 mahine (17 Oct / 01 Nov / 04 Dec)",
+   "lines": [
+    "Boundary 12 box (har step me barabar): Step 1 17 Oct se 28 Oct, Step 2 01 Nov se 12 Nov, Step 3 04 Dec se 15 Dec.",
+    "3 link (wahi number/palat, wahi jagah) Step 1 aur Step 2 me; Step 3 me USI BOX par 0 mila.",
+    "26/62: AAJ 10 Dec ke box me aana chahiye (box 7; design me FB, kisi bhi game me aaye to link bana).",
+    "22: 15 Dec ke box me aana chahiye (box 12; design me GL, kisi bhi game me aaye to link bana).",
+    "19/91: 12 Dec ke box me aana chahiye (box 9; design me GB, kisi bhi game me aaye to link bana).",
+    "Indicator (laal): 25/52 har boundary me aaya (ek hi cell mark)."
+   ],
+   "pattern": {
+    "id": "007",
+    "key": "steps",
+    "naam": "Puzzle-Steps"
+   },
+   "hits": [
+    {
+     "date": "2026-12-10",
+     "game": "FB",
+     "n": 26,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-10"
   }
  },
  "done": {
@@ -30969,6 +31020,10 @@
   "2026-12-09:DS": {
    "n": 32,
    "src": "auto"
+  },
+  "2026-12-10:FB": {
+   "n": 26,
+   "src": "manual"
   }
  }
 }
