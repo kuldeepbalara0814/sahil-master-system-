@@ -1217,5 +1217,34 @@
     "new": 66
    }
   ]
+ },
+ {
+  "asof": "2026-12-09",
+  "changes": [
+   {
+    "number": 6,
+    "period": "last3m",
+    "old": 66,
+    "new": 70
+   },
+   {
+    "number": 44,
+    "period": "last3m",
+    "old": 73,
+    "new": 98
+   },
+   {
+    "number": 64,
+    "period": "last3m",
+    "old": 20,
+    "new": 23
+   },
+   {
+    "number": 64,
+    "period": "month",
+    "old": 20,
+    "new": 98
+   }
+  ]
  }
 ]
