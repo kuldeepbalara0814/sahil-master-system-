@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "2026-12-11T19:32:51+05:30",
+   "time": "2026-12-11T19:32:51+05:30",
+   "label": "Result aaya: FB 15 (maps DS ke baad badlenge)",
+   "total": 5,
+   "groups": [
+    {
+     "key": "naksha2",
+     "naam": "Naksha-Rashi me laga",
+     "count": 5,
+     "items": []
+    }
+   ]
+  },
+  {
    "id": "2026-12-11T09:08:43+05:30",
    "time": "2026-12-11T09:08:43+05:30",
    "label": "Subah ka final scan (DS aaya, line poori): sab pattern naye sire se",
@@ -3717,47 +3731,6 @@
      "key": "naksha2",
      "naam": "Naksha-Rashi",
      "count": 41,
-     "items": []
-    }
-   ]
-  },
-  {
-   "id": "2026-11-27T03:50:29+05:30",
-   "time": "2026-11-27T03:50:29+05:30",
-   "label": "Result aaya: GL 52 (maps DS ke baad badlenge)",
-   "total": 10,
-   "groups": [
-    {
-     "key": "dana",
-     "naam": "Dana-Farak me laga",
-     "count": 2,
-     "items": [
-      {
-       "id": "dana:gap:2026-11-24-0:2026-11-24-3",
-       "name": "Dana-gap-24Nov",
-       "numbers": [
-        52
-       ],
-       "games": [
-        "GL"
-       ]
-      },
-      {
-       "id": "dana:farak:2026-11-23-2:2026-11-24-3",
-       "name": "Dana-farak-23Nov",
-       "numbers": [
-        52
-       ],
-       "games": [
-        "GL"
-       ]
-      }
-     ]
-    },
-    {
-     "key": "naksha2",
-     "naam": "Naksha-Rashi me laga",
-     "count": 8,
      "items": []
     }
    ]
