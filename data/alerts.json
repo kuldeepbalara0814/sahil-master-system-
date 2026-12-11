@@ -1,6 +1,174 @@
 {
  "items": [
   {
+   "id": "2026-12-11T09:08:43+05:30",
+   "time": "2026-12-11T09:08:43+05:30",
+   "label": "Subah ka final scan (DS aaya, line poori): sab pattern naye sire se",
+   "total": 62,
+   "groups": [
+    {
+     "key": "dana",
+     "naam": "Dana-Farak",
+     "count": 4,
+     "items": [
+      {
+       "id": "dana:farak:2026-12-10-1:2026-12-10-2",
+       "name": "Dana-farak-10Dec",
+       "numbers": [
+        18,
+        19,
+        81,
+        91
+       ],
+       "games": [
+        "ALL"
+       ]
+      },
+      {
+       "id": "dana:gap:2026-12-08-3:2026-12-10-0",
+       "name": "Dana-gap-08Dec",
+       "numbers": [
+        36,
+        63
+       ],
+       "games": [
+        "ALL"
+       ]
+      },
+      {
+       "id": "dana:same:2026-12-08-2:2026-12-10-2",
+       "name": "Dana-same-08Dec",
+       "numbers": [
+        2,
+        9,
+        19,
+        20,
+        90,
+        91
+       ],
+       "games": [
+        "ALL"
+       ]
+      },
+      {
+       "id": "dana:gap:2026-12-09-2:2026-12-10-2",
+       "name": "Dana-gap-09Dec",
+       "numbers": [
+        9,
+        90
+       ],
+       "games": [
+        "ALL"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "family",
+     "naam": "Family",
+     "count": 1,
+     "items": [
+      {
+       "id": "family:14:ulta:2026-12-08",
+       "name": "Family-Cheel-60",
+       "numbers": [
+        14,
+        19,
+        41,
+        46,
+        64,
+        69,
+        91,
+        96
+       ],
+       "games": [
+        "ALL"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "naksha",
+     "naam": "Naksha",
+     "count": 11,
+     "items": [
+      {
+       "id": "naksha:10:2020-08-16",
+       "name": "Naksha-Sher-95",
+       "numbers": [
+        89,
+        98
+       ],
+       "games": [
+        "GL"
+       ]
+      },
+      {
+       "id": "naksha:10:2013-03-09",
+       "name": "Naksha-Sagar-39",
+       "numbers": [
+        18,
+        81
+       ],
+       "games": [
+        "FB"
+       ]
+      },
+      {
+       "id": "naksha:10:2013-05-30",
+       "name": "Naksha-Hathi-31",
+       "numbers": [
+        46,
+        64
+       ],
+       "games": [
+        "GL"
+       ]
+      },
+      {
+       "id": "naksha:12:2020-08-14",
+       "name": "Naksha-Bijli-88",
+       "numbers": [
+        89,
+        98
+       ],
+       "games": [
+        "GL"
+       ]
+      },
+      {
+       "id": "naksha:12:2026-08-24",
+       "name": "Naksha-Hans-96",
+       "numbers": [
+        2,
+        20
+       ],
+       "games": [
+        "GB"
+       ]
+      },
+      {
+       "id": "naksha:12:2013-03-07",
+       "name": "Naksha-Ghoda-28",
+       "numbers": [
+        18,
+        81
+       ],
+       "games": [
+        "FB"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "naksha2",
+     "naam": "Naksha-Rashi",
+     "count": 46,
+     "items": []
+    }
+   ]
+  },
+  {
    "id": "2026-12-10T19:33:35+05:30",
    "time": "2026-12-10T19:33:35+05:30",
    "label": "Result aaya: FB 26 (maps DS ke baad badlenge)",
@@ -3590,20 +3758,6 @@
      "key": "naksha2",
      "naam": "Naksha-Rashi me laga",
      "count": 8,
-     "items": []
-    }
-   ]
-  },
-  {
-   "id": "2026-11-26T22:16:10+05:30",
-   "time": "2026-11-26T22:16:10+05:30",
-   "label": "Result aaya: GB 24 (maps DS ke baad badlenge)",
-   "total": 19,
-   "groups": [
-    {
-     "key": "naksha2",
-     "naam": "Naksha-Rashi me laga",
-     "count": 19,
      "items": []
     }
    ]
