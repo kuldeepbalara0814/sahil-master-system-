@@ -11138,9 +11138,9 @@
    "game": "FD",
    "number": 81,
    "stake": 5,
-   "status": "pending",
-   "result": null,
-   "net": null
+   "status": "loss",
+   "result": 16,
+   "net": -5
   },
   {
    "strategy": "single",
@@ -11148,9 +11148,9 @@
    "game": "GL",
    "number": 81,
    "stake": 5,
-   "status": "pending",
-   "result": null,
-   "net": null
+   "status": "loss",
+   "result": 29,
+   "net": -5
   },
   {
    "strategy": "single",
@@ -11158,9 +11158,9 @@
    "game": "DS",
    "number": 81,
    "stake": 5,
-   "status": "pending",
-   "result": null,
-   "net": null
+   "status": "loss",
+   "result": 18,
+   "net": -5
   },
   {
    "strategy": "list10s",
@@ -11168,13 +11168,553 @@
    "game": "FD",
    "number": 81,
    "stake": 5,
+   "status": "loss",
+   "result": 16,
+   "net": -5
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-13",
+   "game": "FD",
+   "number": 84,
+   "stake": 5,
+   "status": "loss",
+   "result": 16,
+   "net": -5
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-13",
+   "game": "FD",
+   "number": 19,
+   "stake": 5,
+   "status": "loss",
+   "result": 16,
+   "net": -5
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-13",
+   "game": "FD",
+   "number": 26,
+   "stake": 5,
+   "status": "loss",
+   "result": 16,
+   "net": -5
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-13",
+   "game": "FD",
+   "number": 32,
+   "stake": 5,
+   "status": "loss",
+   "result": 16,
+   "net": -5
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-13",
+   "game": "FD",
+   "number": 59,
+   "stake": 5,
+   "status": "loss",
+   "result": 16,
+   "net": -5
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-13",
+   "game": "FD",
+   "number": 15,
+   "stake": 5,
+   "status": "loss",
+   "result": 16,
+   "net": -5
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-13",
+   "game": "FD",
+   "number": 83,
+   "stake": 5,
+   "status": "loss",
+   "result": 16,
+   "net": -5
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-13",
+   "game": "FD",
+   "number": 90,
+   "stake": 5,
+   "status": "loss",
+   "result": 16,
+   "net": -5
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-13",
+   "game": "FD",
+   "number": 98,
+   "stake": 5,
+   "status": "loss",
+   "result": 16,
+   "net": -5
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-13",
+   "game": "GB",
+   "number": 84,
+   "stake": 5,
+   "status": "loss",
+   "result": 56,
+   "net": -5
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-13",
+   "game": "GB",
+   "number": 18,
+   "stake": 5,
+   "status": "loss",
+   "result": 56,
+   "net": -5
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-13",
+   "game": "GB",
+   "number": 19,
+   "stake": 5,
+   "status": "loss",
+   "result": 56,
+   "net": -5
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-13",
+   "game": "GB",
+   "number": 26,
+   "stake": 5,
+   "status": "loss",
+   "result": 56,
+   "net": -5
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-13",
+   "game": "GB",
+   "number": 32,
+   "stake": 5,
+   "status": "loss",
+   "result": 56,
+   "net": -5
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-13",
+   "game": "GB",
+   "number": 59,
+   "stake": 5,
+   "status": "loss",
+   "result": 56,
+   "net": -5
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-13",
+   "game": "GB",
+   "number": 15,
+   "stake": 5,
+   "status": "loss",
+   "result": 56,
+   "net": -5
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-13",
+   "game": "GB",
+   "number": 83,
+   "stake": 5,
+   "status": "loss",
+   "result": 56,
+   "net": -5
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-13",
+   "game": "GB",
+   "number": 90,
+   "stake": 5,
+   "status": "loss",
+   "result": 56,
+   "net": -5
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-13",
+   "game": "GB",
+   "number": 98,
+   "stake": 5,
+   "status": "loss",
+   "result": 56,
+   "net": -5
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-13",
+   "game": "GL",
+   "number": 81,
+   "stake": 5,
+   "status": "loss",
+   "result": 29,
+   "net": -5
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-13",
+   "game": "GL",
+   "number": 18,
+   "stake": 5,
+   "status": "loss",
+   "result": 29,
+   "net": -5
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-13",
+   "game": "GL",
+   "number": 19,
+   "stake": 5,
+   "status": "loss",
+   "result": 29,
+   "net": -5
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-13",
+   "game": "GL",
+   "number": 26,
+   "stake": 5,
+   "status": "loss",
+   "result": 29,
+   "net": -5
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-13",
+   "game": "GL",
+   "number": 32,
+   "stake": 5,
+   "status": "loss",
+   "result": 29,
+   "net": -5
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-13",
+   "game": "GL",
+   "number": 59,
+   "stake": 5,
+   "status": "loss",
+   "result": 29,
+   "net": -5
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-13",
+   "game": "GL",
+   "number": 15,
+   "stake": 5,
+   "status": "loss",
+   "result": 29,
+   "net": -5
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-13",
+   "game": "GL",
+   "number": 83,
+   "stake": 5,
+   "status": "loss",
+   "result": 29,
+   "net": -5
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-13",
+   "game": "GL",
+   "number": 90,
+   "stake": 5,
+   "status": "loss",
+   "result": 29,
+   "net": -5
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-13",
+   "game": "GL",
+   "number": 16,
+   "stake": 5,
+   "status": "loss",
+   "result": 29,
+   "net": -5
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-13",
+   "game": "DS",
+   "number": 81,
+   "stake": 5,
+   "status": "loss",
+   "result": 18,
+   "net": -5
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-13",
+   "game": "DS",
+   "number": 18,
+   "stake": 5,
+   "status": "win",
+   "result": 18,
+   "net": 470
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-13",
+   "game": "DS",
+   "number": 84,
+   "stake": 5,
+   "status": "loss",
+   "result": 18,
+   "net": -5
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-13",
+   "game": "DS",
+   "number": 19,
+   "stake": 5,
+   "status": "loss",
+   "result": 18,
+   "net": -5
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-13",
+   "game": "DS",
+   "number": 26,
+   "stake": 5,
+   "status": "loss",
+   "result": 18,
+   "net": -5
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-13",
+   "game": "DS",
+   "number": 32,
+   "stake": 5,
+   "status": "loss",
+   "result": 18,
+   "net": -5
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-13",
+   "game": "DS",
+   "number": 15,
+   "stake": 5,
+   "status": "loss",
+   "result": 18,
+   "net": -5
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-13",
+   "game": "DS",
+   "number": 83,
+   "stake": 5,
+   "status": "loss",
+   "result": 18,
+   "net": -5
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-13",
+   "game": "DS",
+   "number": 98,
+   "stake": 5,
+   "status": "loss",
+   "result": 18,
+   "net": -5
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-13",
+   "game": "DS",
+   "number": 59,
+   "stake": 5,
+   "status": "loss",
+   "result": 18,
+   "net": -5
+  },
+  {
+   "strategy": "list10",
+   "date": "2026-12-13",
+   "game": "FD",
+   "number": 81,
+   "stake": 5,
+   "status": "loss",
+   "result": 16,
+   "net": -5
+  },
+  {
+   "strategy": "list10",
+   "date": "2026-12-13",
+   "game": "FD",
+   "number": 84,
+   "stake": 5,
+   "status": "loss",
+   "result": 16,
+   "net": -5
+  },
+  {
+   "strategy": "list10",
+   "date": "2026-12-13",
+   "game": "FD",
+   "number": 19,
+   "stake": 5,
+   "status": "loss",
+   "result": 16,
+   "net": -5
+  },
+  {
+   "strategy": "list10",
+   "date": "2026-12-13",
+   "game": "FD",
+   "number": 26,
+   "stake": 5,
+   "status": "loss",
+   "result": 16,
+   "net": -5
+  },
+  {
+   "strategy": "list10",
+   "date": "2026-12-13",
+   "game": "FD",
+   "number": 32,
+   "stake": 5,
+   "status": "loss",
+   "result": 16,
+   "net": -5
+  },
+  {
+   "strategy": "list10",
+   "date": "2026-12-13",
+   "game": "FD",
+   "number": 59,
+   "stake": 5,
+   "status": "loss",
+   "result": 16,
+   "net": -5
+  },
+  {
+   "strategy": "list10",
+   "date": "2026-12-13",
+   "game": "FD",
+   "number": 15,
+   "stake": 5,
+   "status": "loss",
+   "result": 16,
+   "net": -5
+  },
+  {
+   "strategy": "list10",
+   "date": "2026-12-13",
+   "game": "FD",
+   "number": 83,
+   "stake": 5,
+   "status": "loss",
+   "result": 16,
+   "net": -5
+  },
+  {
+   "strategy": "list10",
+   "date": "2026-12-13",
+   "game": "FD",
+   "number": 90,
+   "stake": 5,
+   "status": "loss",
+   "result": 16,
+   "net": -5
+  },
+  {
+   "strategy": "list10",
+   "date": "2026-12-13",
+   "game": "FD",
+   "number": 98,
+   "stake": 5,
+   "status": "loss",
+   "result": 16,
+   "net": -5
+  },
+  {
+   "strategy": "single",
+   "date": "2026-12-14",
+   "game": "FD",
+   "number": 56,
+   "stake": 5,
+   "status": "pending",
+   "result": null,
+   "net": null
+  },
+  {
+   "strategy": "single",
+   "date": "2026-12-14",
+   "game": "GL",
+   "number": 56,
+   "stake": 5,
+   "status": "pending",
+   "result": null,
+   "net": null
+  },
+  {
+   "strategy": "single",
+   "date": "2026-12-14",
+   "game": "DS",
+   "number": 56,
+   "stake": 5,
    "status": "pending",
    "result": null,
    "net": null
   },
   {
    "strategy": "list10s",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
+   "game": "FD",
+   "number": 56,
+   "stake": 5,
+   "status": "pending",
+   "result": null,
+   "net": null
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-14",
+   "game": "FD",
+   "number": 18,
+   "stake": 5,
+   "status": "pending",
+   "result": null,
+   "net": null
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-14",
    "game": "FD",
    "number": 84,
    "stake": 5,
@@ -11184,27 +11724,7 @@
   },
   {
    "strategy": "list10s",
-   "date": "2026-12-13",
-   "game": "FD",
-   "number": 19,
-   "stake": 5,
-   "status": "pending",
-   "result": null,
-   "net": null
-  },
-  {
-   "strategy": "list10s",
-   "date": "2026-12-13",
-   "game": "FD",
-   "number": 26,
-   "stake": 5,
-   "status": "pending",
-   "result": null,
-   "net": null
-  },
-  {
-   "strategy": "list10s",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "game": "FD",
    "number": 32,
    "stake": 5,
@@ -11214,17 +11734,7 @@
   },
   {
    "strategy": "list10s",
-   "date": "2026-12-13",
-   "game": "FD",
-   "number": 59,
-   "stake": 5,
-   "status": "pending",
-   "result": null,
-   "net": null
-  },
-  {
-   "strategy": "list10s",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "game": "FD",
    "number": 15,
    "stake": 5,
@@ -11234,7 +11744,27 @@
   },
   {
    "strategy": "list10s",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
+   "game": "FD",
+   "number": 29,
+   "stake": 5,
+   "status": "pending",
+   "result": null,
+   "net": null
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-14",
+   "game": "FD",
+   "number": 81,
+   "stake": 5,
+   "status": "pending",
+   "result": null,
+   "net": null
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-14",
    "game": "FD",
    "number": 83,
    "stake": 5,
@@ -11244,7 +11774,7 @@
   },
   {
    "strategy": "list10s",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "game": "FD",
    "number": 90,
    "stake": 5,
@@ -11254,7 +11784,7 @@
   },
   {
    "strategy": "list10s",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "game": "FD",
    "number": 98,
    "stake": 5,
@@ -11264,7 +11794,17 @@
   },
   {
    "strategy": "list10s",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
+   "game": "GB",
+   "number": 18,
+   "stake": 5,
+   "status": "pending",
+   "result": null,
+   "net": null
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-14",
    "game": "GB",
    "number": 84,
    "stake": 5,
@@ -11274,9 +11814,9 @@
   },
   {
    "strategy": "list10s",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "game": "GB",
-   "number": 18,
+   "number": 16,
    "stake": 5,
    "status": "pending",
    "result": null,
@@ -11284,27 +11824,7 @@
   },
   {
    "strategy": "list10s",
-   "date": "2026-12-13",
-   "game": "GB",
-   "number": 19,
-   "stake": 5,
-   "status": "pending",
-   "result": null,
-   "net": null
-  },
-  {
-   "strategy": "list10s",
-   "date": "2026-12-13",
-   "game": "GB",
-   "number": 26,
-   "stake": 5,
-   "status": "pending",
-   "result": null,
-   "net": null
-  },
-  {
-   "strategy": "list10s",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "game": "GB",
    "number": 32,
    "stake": 5,
@@ -11314,9 +11834,9 @@
   },
   {
    "strategy": "list10s",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "game": "GB",
-   "number": 59,
+   "number": 29,
    "stake": 5,
    "status": "pending",
    "result": null,
@@ -11324,9 +11844,9 @@
   },
   {
    "strategy": "list10s",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "game": "GB",
-   "number": 15,
+   "number": 81,
    "stake": 5,
    "status": "pending",
    "result": null,
@@ -11334,7 +11854,7 @@
   },
   {
    "strategy": "list10s",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "game": "GB",
    "number": 83,
    "stake": 5,
@@ -11344,7 +11864,7 @@
   },
   {
    "strategy": "list10s",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "game": "GB",
    "number": 90,
    "stake": 5,
@@ -11354,7 +11874,7 @@
   },
   {
    "strategy": "list10s",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "game": "GB",
    "number": 98,
    "stake": 5,
@@ -11364,9 +11884,9 @@
   },
   {
    "strategy": "list10s",
-   "date": "2026-12-13",
-   "game": "GL",
-   "number": 81,
+   "date": "2026-12-14",
+   "game": "GB",
+   "number": 15,
    "stake": 5,
    "status": "pending",
    "result": null,
@@ -11374,7 +11894,17 @@
   },
   {
    "strategy": "list10s",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
+   "game": "GL",
+   "number": 56,
+   "stake": 5,
+   "status": "pending",
+   "result": null,
+   "net": null
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-14",
    "game": "GL",
    "number": 18,
    "stake": 5,
@@ -11384,9 +11914,9 @@
   },
   {
    "strategy": "list10s",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "game": "GL",
-   "number": 19,
+   "number": 84,
    "stake": 5,
    "status": "pending",
    "result": null,
@@ -11394,67 +11924,7 @@
   },
   {
    "strategy": "list10s",
-   "date": "2026-12-13",
-   "game": "GL",
-   "number": 26,
-   "stake": 5,
-   "status": "pending",
-   "result": null,
-   "net": null
-  },
-  {
-   "strategy": "list10s",
-   "date": "2026-12-13",
-   "game": "GL",
-   "number": 32,
-   "stake": 5,
-   "status": "pending",
-   "result": null,
-   "net": null
-  },
-  {
-   "strategy": "list10s",
-   "date": "2026-12-13",
-   "game": "GL",
-   "number": 59,
-   "stake": 5,
-   "status": "pending",
-   "result": null,
-   "net": null
-  },
-  {
-   "strategy": "list10s",
-   "date": "2026-12-13",
-   "game": "GL",
-   "number": 15,
-   "stake": 5,
-   "status": "pending",
-   "result": null,
-   "net": null
-  },
-  {
-   "strategy": "list10s",
-   "date": "2026-12-13",
-   "game": "GL",
-   "number": 83,
-   "stake": 5,
-   "status": "pending",
-   "result": null,
-   "net": null
-  },
-  {
-   "strategy": "list10s",
-   "date": "2026-12-13",
-   "game": "GL",
-   "number": 90,
-   "stake": 5,
-   "status": "pending",
-   "result": null,
-   "net": null
-  },
-  {
-   "strategy": "list10s",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "game": "GL",
    "number": 16,
    "stake": 5,
@@ -11464,8 +11934,28 @@
   },
   {
    "strategy": "list10s",
-   "date": "2026-12-13",
-   "game": "DS",
+   "date": "2026-12-14",
+   "game": "GL",
+   "number": 32,
+   "stake": 5,
+   "status": "pending",
+   "result": null,
+   "net": null
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-14",
+   "game": "GL",
+   "number": 15,
+   "stake": 5,
+   "status": "pending",
+   "result": null,
+   "net": null
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-14",
+   "game": "GL",
    "number": 81,
    "stake": 5,
    "status": "pending",
@@ -11474,9 +11964,9 @@
   },
   {
    "strategy": "list10s",
-   "date": "2026-12-13",
-   "game": "DS",
-   "number": 18,
+   "date": "2026-12-14",
+   "game": "GL",
+   "number": 83,
    "stake": 5,
    "status": "pending",
    "result": null,
@@ -11484,7 +11974,37 @@
   },
   {
    "strategy": "list10s",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
+   "game": "GL",
+   "number": 90,
+   "stake": 5,
+   "status": "pending",
+   "result": null,
+   "net": null
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-14",
+   "game": "GL",
+   "number": 98,
+   "stake": 5,
+   "status": "pending",
+   "result": null,
+   "net": null
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-14",
+   "game": "DS",
+   "number": 56,
+   "stake": 5,
+   "status": "pending",
+   "result": null,
+   "net": null
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-14",
    "game": "DS",
    "number": 84,
    "stake": 5,
@@ -11494,9 +12014,9 @@
   },
   {
    "strategy": "list10s",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "game": "DS",
-   "number": 19,
+   "number": 16,
    "stake": 5,
    "status": "pending",
    "result": null,
@@ -11504,17 +12024,7 @@
   },
   {
    "strategy": "list10s",
-   "date": "2026-12-13",
-   "game": "DS",
-   "number": 26,
-   "stake": 5,
-   "status": "pending",
-   "result": null,
-   "net": null
-  },
-  {
-   "strategy": "list10s",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "game": "DS",
    "number": 32,
    "stake": 5,
@@ -11524,7 +12034,7 @@
   },
   {
    "strategy": "list10s",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "game": "DS",
    "number": 15,
    "stake": 5,
@@ -11534,7 +12044,17 @@
   },
   {
    "strategy": "list10s",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
+   "game": "DS",
+   "number": 29,
+   "stake": 5,
+   "status": "pending",
+   "result": null,
+   "net": null
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-14",
    "game": "DS",
    "number": 83,
    "stake": 5,
@@ -11544,7 +12064,17 @@
   },
   {
    "strategy": "list10s",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
+   "game": "DS",
+   "number": 90,
+   "stake": 5,
+   "status": "pending",
+   "result": null,
+   "net": null
+  },
+  {
+   "strategy": "list10s",
+   "date": "2026-12-14",
    "game": "DS",
    "number": 98,
    "stake": 5,
@@ -11554,18 +12084,8 @@
   },
   {
    "strategy": "list10s",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "game": "DS",
-   "number": 59,
-   "stake": 5,
-   "status": "pending",
-   "result": null,
-   "net": null
-  },
-  {
-   "strategy": "list10",
-   "date": "2026-12-13",
-   "game": "FD",
    "number": 81,
    "stake": 5,
    "status": "pending",
@@ -11574,7 +12094,27 @@
   },
   {
    "strategy": "list10",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
+   "game": "FD",
+   "number": 56,
+   "stake": 5,
+   "status": "pending",
+   "result": null,
+   "net": null
+  },
+  {
+   "strategy": "list10",
+   "date": "2026-12-14",
+   "game": "FD",
+   "number": 18,
+   "stake": 5,
+   "status": "pending",
+   "result": null,
+   "net": null
+  },
+  {
+   "strategy": "list10",
+   "date": "2026-12-14",
    "game": "FD",
    "number": 84,
    "stake": 5,
@@ -11584,27 +12124,7 @@
   },
   {
    "strategy": "list10",
-   "date": "2026-12-13",
-   "game": "FD",
-   "number": 19,
-   "stake": 5,
-   "status": "pending",
-   "result": null,
-   "net": null
-  },
-  {
-   "strategy": "list10",
-   "date": "2026-12-13",
-   "game": "FD",
-   "number": 26,
-   "stake": 5,
-   "status": "pending",
-   "result": null,
-   "net": null
-  },
-  {
-   "strategy": "list10",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "game": "FD",
    "number": 32,
    "stake": 5,
@@ -11614,17 +12134,7 @@
   },
   {
    "strategy": "list10",
-   "date": "2026-12-13",
-   "game": "FD",
-   "number": 59,
-   "stake": 5,
-   "status": "pending",
-   "result": null,
-   "net": null
-  },
-  {
-   "strategy": "list10",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "game": "FD",
    "number": 15,
    "stake": 5,
@@ -11634,7 +12144,27 @@
   },
   {
    "strategy": "list10",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
+   "game": "FD",
+   "number": 29,
+   "stake": 5,
+   "status": "pending",
+   "result": null,
+   "net": null
+  },
+  {
+   "strategy": "list10",
+   "date": "2026-12-14",
+   "game": "FD",
+   "number": 81,
+   "stake": 5,
+   "status": "pending",
+   "result": null,
+   "net": null
+  },
+  {
+   "strategy": "list10",
+   "date": "2026-12-14",
    "game": "FD",
    "number": 83,
    "stake": 5,
@@ -11644,7 +12174,7 @@
   },
   {
    "strategy": "list10",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "game": "FD",
    "number": 90,
    "stake": 5,
@@ -11654,7 +12184,7 @@
   },
   {
    "strategy": "list10",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "game": "FD",
    "number": 98,
    "stake": 5,
