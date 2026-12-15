@@ -33972,6 +33972,12 @@
      "game": "FB",
      "n": 89,
      "src": "manual"
+    },
+    {
+     "date": "2026-12-15",
+     "game": "GL",
+     "n": 21,
+     "src": "manual"
     }
    ],
    "last_hit": "2026-12-15"
@@ -34092,6 +34098,12 @@
      "game": "FB",
      "n": 89,
      "src": "manual"
+    },
+    {
+     "date": "2026-12-15",
+     "game": "GL",
+     "n": 21,
+     "src": "manual"
     }
    ],
    "last_hit": "2026-12-15"
@@ -34115,6 +34127,12 @@
      "date": "2026-12-15",
      "game": "FB",
      "n": 89,
+     "src": "manual"
+    },
+    {
+     "date": "2026-12-15",
+     "game": "GL",
+     "n": 21,
      "src": "manual"
     }
    ],
@@ -34259,6 +34277,12 @@
      "date": "2026-12-15",
      "game": "FB",
      "n": 89,
+     "src": "manual"
+    },
+    {
+     "date": "2026-12-15",
+     "game": "GL",
+     "n": 21,
      "src": "manual"
     }
    ],
@@ -34482,6 +34506,12 @@
      "game": "FB",
      "n": 89,
      "src": "manual"
+    },
+    {
+     "date": "2026-12-15",
+     "game": "GL",
+     "n": 21,
+     "src": "manual"
     }
    ],
    "last_hit": "2026-12-15"
@@ -34608,6 +34638,12 @@
      "game": "GB",
      "n": 74,
      "src": "manual"
+    },
+    {
+     "date": "2026-12-15",
+     "game": "GL",
+     "n": 21,
+     "src": "manual"
     }
    ],
    "last_hit": "2026-12-15"
@@ -34631,6 +34667,12 @@
      "date": "2026-12-15",
      "game": "GB",
      "n": 74,
+     "src": "manual"
+    },
+    {
+     "date": "2026-12-15",
+     "game": "GL",
+     "n": 21,
      "src": "manual"
     }
    ],
@@ -34656,6 +34698,12 @@
      "game": "GB",
      "n": 74,
      "src": "manual"
+    },
+    {
+     "date": "2026-12-15",
+     "game": "GL",
+     "n": 21,
+     "src": "manual"
     }
    ],
    "last_hit": "2026-12-15"
@@ -34679,6 +34727,54 @@
      "date": "2026-12-15",
      "game": "GB",
      "n": 74,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-15"
+  },
+  "naksha2:10:2016-01-09": {
+   "id": "naksha2:10:2016-01-09",
+   "name": "Naksha-Rashi-Uloo-95",
+   "title": "#5 Jan 2016 jaisa (10 line)",
+   "lines": [
+    "Naya 05 Dec se 14 Dec (10 line) ka naksha purane 09 Jan 2016 se 18 Jan 2016 me mila. 7 jode milte hain (step), z=4.1.",
+    "Random jagah par bhi best z ~5.0 aata hai (max 8.9). Isliye: kamzor.",
+    "Aaj 15 Dec ka andaza: DS me 12 / 17 / 21 / 26 / 62 / 67 / 71 / 76; FB me 13 / 18 / 31 / 36 / 63 / 68 / 81 / 86"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-15",
+     "game": "GL",
+     "n": 21,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-15"
+  },
+  "naksha2:15:2016-08-11": {
+   "id": "naksha2:15:2016-08-11",
+   "name": "Naksha-Rashi-Bijli-52",
+   "title": "#12 Aug 2016 jaisa (15 line)",
+   "lines": [
+    "Naya 29 Nov se 14 Dec (15 line) ka naksha purane 11 Aug 2016 se 25 Aug 2016 me mila. 14 jode milte hain (step), z=3.5.",
+    "Random jagah par bhi best z ~4.9 aata hai (max 6.2). Isliye: kamzor.",
+    "Aaj 15 Dec ka andaza: GB me 11 / 16 / 61 / 66; GL me 01 / 06 / 10 / 15 / 51 / 56 / 60 / 65; GB me 04 / 09 / 40 / 45 / 54 / 59 / 90 / 95; GL me 12 / 17 / 21 / 26 / 62 / 67 / 71 / 76; DS me 13 / 18 / 31 / 36 / 63 / 68 / 81 / 86; GL me 13 / 18 / 31 / 36 / 63 / 68 / 81 / 86"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-15",
+     "game": "GL",
+     "n": 21,
      "src": "manual"
     }
    ],
@@ -35028,6 +35124,10 @@
   },
   "2026-12-15:GB": {
    "n": 74,
+   "src": "manual"
+  },
+  "2026-12-15:GL": {
+   "n": 21,
    "src": "manual"
   }
  }
