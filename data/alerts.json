@@ -1,6 +1,223 @@
 {
  "items": [
   {
+   "id": "2026-12-15T06:20:34+05:30",
+   "time": "2026-12-15T06:20:34+05:30",
+   "label": "Subah ka final scan (DS aaya, line poori): sab pattern naye sire se",
+   "total": 67,
+   "groups": [
+    {
+     "key": "dana",
+     "naam": "Dana-Farak",
+     "count": 6,
+     "items": [
+      {
+       "id": "dana:gap:2026-12-13-1:2026-12-14-0",
+       "name": "Dana-gap-13Dec",
+       "numbers": [
+        66
+       ],
+       "games": [
+        "ALL"
+       ]
+      },
+      {
+       "id": "dana:gap:2026-12-12-2:2026-12-14-1",
+       "name": "Dana-gap-12Dec",
+       "numbers": [
+        49,
+        94
+       ],
+       "games": [
+        "ALL"
+       ]
+      },
+      {
+       "id": "dana:gap:2026-12-13-0:2026-12-14-2",
+       "name": "Dana-gap-13Dec",
+       "numbers": [
+        26,
+        62
+       ],
+       "games": [
+        "ALL"
+       ]
+      },
+      {
+       "id": "dana:gap:2026-12-13-1:2026-12-14-2",
+       "name": "Dana-gap-13Dec",
+       "numbers": [
+        46,
+        64
+       ],
+       "games": [
+        "ALL"
+       ]
+      },
+      {
+       "id": "dana:same:2026-12-14-0:2026-12-14-3",
+       "name": "Dana-same-14Dec",
+       "numbers": [
+        57,
+        67,
+        68,
+        75,
+        76,
+        77,
+        86
+       ],
+       "games": [
+        "ALL"
+       ]
+      },
+      {
+       "id": "dana:gap:2026-12-13-1:2026-12-14-3",
+       "name": "Dana-gap-13Dec",
+       "numbers": [
+        66
+       ],
+       "games": [
+        "ALL"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "family",
+     "naam": "Family",
+     "count": 2,
+     "items": [
+      {
+       "id": "family:13:seedha:2026-12-12",
+       "name": "Family-Hawa-49",
+       "numbers": [
+        13,
+        18,
+        31,
+        36,
+        63,
+        68,
+        81,
+        86
+       ],
+       "games": [
+        "ALL"
+       ]
+      },
+      {
+       "id": "family:13:ulta:2026-12-12",
+       "name": "Family-Ghariyal-92",
+       "numbers": [
+        13,
+        18,
+        31,
+        36,
+        63,
+        68,
+        81,
+        86
+       ],
+       "games": [
+        "ALL"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "naksha",
+     "naam": "Naksha",
+     "count": 12,
+     "items": [
+      {
+       "id": "naksha:10:2019-12-13",
+       "name": "Naksha-Bijli-80",
+       "numbers": [
+        23,
+        32
+       ],
+       "games": [
+        "FB"
+       ]
+      },
+      {
+       "id": "naksha:10:2021-11-28",
+       "name": "Naksha-Hans-76",
+       "numbers": [
+        2,
+        20
+       ],
+       "games": [
+        "FB"
+       ]
+      },
+      {
+       "id": "naksha:10:2014-04-27",
+       "name": "Naksha-Kabutar-92",
+       "numbers": [
+        26,
+        62
+       ],
+       "games": [
+        "FB"
+       ]
+      },
+      {
+       "id": "naksha:12:2019-12-11",
+       "name": "Naksha-Badal-37",
+       "numbers": [
+        23,
+        32
+       ],
+       "games": [
+        "FB"
+       ]
+      },
+      {
+       "id": "naksha:12:2016-02-21",
+       "name": "Naksha-Kachua-27",
+       "numbers": [
+        46,
+        64
+       ],
+       "games": [
+        "FB"
+       ]
+      },
+      {
+       "id": "naksha:15:2019-12-08",
+       "name": "Naksha-Hans-91",
+       "numbers": [
+        23,
+        32
+       ],
+       "games": [
+        "FB"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "steps",
+     "naam": "Puzzle-Steps",
+     "count": 1,
+     "items": [
+      {
+       "id": "steps:10:2026-10-02:2026-11-10",
+       "name": "Steps-02Oct-10Nov-10box",
+       "numbers": [],
+       "games": []
+      }
+     ]
+    },
+    {
+     "key": "naksha2",
+     "naam": "Naksha-Rashi",
+     "count": 46,
+     "items": []
+    }
+   ]
+  },
+  {
    "id": "2026-12-14T22:51:37+05:30",
    "time": "2026-12-14T22:51:37+05:30",
    "label": "Result aaya: GB 50 (maps DS ke baad badlenge) - kisi map me nahi laga",
@@ -3632,13 +3849,6 @@
      "items": []
     }
    ]
-  },
-  {
-   "id": "2026-11-29T18:41:39+05:30",
-   "time": "2026-11-29T18:41:39+05:30",
-   "label": "Result aaya: FB 69 (maps DS ke baad badlenge) - kisi map me nahi laga",
-   "total": 0,
-   "groups": []
   }
  ]
 }

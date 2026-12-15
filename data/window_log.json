@@ -6107,6 +6107,340 @@
      "baar": 0
     }
    ]
+  },
+  "2026-12-15": {
+   "asof": "2026-12-14",
+   "scan_time": "2026-12-15T06:20:32+05:30",
+   "naksha": [
+    {
+     "id": "naksha:10:2019-12-13",
+     "name": "Naksha-Bijli-80",
+     "title": "#6 Dec 2019 jaisa (10 line)",
+     "numbers": [
+      23,
+      32
+     ],
+     "games": [
+      "FB"
+     ]
+    },
+    {
+     "id": "naksha:10:2021-11-28",
+     "name": "Naksha-Hans-76",
+     "title": "#7 Nov 2021 jaisa (10 line)",
+     "numbers": [
+      2,
+      20
+     ],
+     "games": [
+      "FB"
+     ]
+    },
+    {
+     "id": "naksha:10:2014-04-27",
+     "name": "Naksha-Kabutar-92",
+     "title": "#12 Apr 2014 jaisa (10 line)",
+     "numbers": [
+      26,
+      62
+     ],
+     "games": [
+      "FB"
+     ]
+    },
+    {
+     "id": "naksha:12:2019-12-11",
+     "name": "Naksha-Badal-37",
+     "title": "#2 Dec 2019 jaisa (12 line)",
+     "numbers": [
+      23,
+      32
+     ],
+     "games": [
+      "FB"
+     ]
+    },
+    {
+     "id": "naksha:12:2016-02-21",
+     "name": "Naksha-Kachua-27",
+     "title": "#8 Feb 2016 jaisa (12 line)",
+     "numbers": [
+      46,
+      64
+     ],
+     "games": [
+      "FB"
+     ]
+    },
+    {
+     "id": "naksha:15:2019-12-08",
+     "name": "Naksha-Hans-91",
+     "title": "#2 Dec 2019 jaisa (15 line)",
+     "numbers": [
+      23,
+      32
+     ],
+     "games": [
+      "FB"
+     ]
+    },
+    {
+     "id": "naksha:15:2016-02-18",
+     "name": "Naksha-Hans-37",
+     "title": "#5 Feb 2016 jaisa (15 line)",
+     "numbers": [
+      46,
+      64
+     ],
+     "games": [
+      "FB"
+     ]
+    },
+    {
+     "id": "naksha:18:2019-12-05",
+     "name": "Naksha-Chakor-18",
+     "title": "#2 Dec 2019 jaisa (18 line)",
+     "numbers": [
+      23,
+      32
+     ],
+     "games": [
+      "FB"
+     ]
+    },
+    {
+     "id": "naksha:18:2015-03-17",
+     "name": "Naksha-Pahad-96",
+     "title": "#3 Mar 2015 jaisa (18 line)",
+     "numbers": [
+      66
+     ],
+     "games": [
+      "FB"
+     ]
+    },
+    {
+     "id": "naksha:18:2013-01-29",
+     "name": "Naksha-Morni-51",
+     "title": "#6 Jan 2013 jaisa (18 line)",
+     "numbers": [
+      18,
+      81
+     ],
+     "games": [
+      "DS"
+     ]
+    },
+    {
+     "id": "naksha:18:2013-06-01",
+     "name": "Naksha-Machhli-23",
+     "title": "#7 Jun 2013 jaisa (18 line)",
+     "numbers": [
+      24,
+      42,
+      48,
+      84
+     ],
+     "games": [
+      "DS",
+      "GL"
+     ]
+    },
+    {
+     "id": "naksha:18:2014-04-19",
+     "name": "Naksha-Ghoda-12",
+     "title": "#10 Apr 2014 jaisa (18 line)",
+     "numbers": [
+      26,
+      62
+     ],
+     "games": [
+      "FB"
+     ]
+    }
+   ],
+   "top30": [
+    {
+     "n": 34,
+     "score": 28,
+     "votes": 28,
+     "baar": 0
+    },
+    {
+     "n": 43,
+     "score": 27,
+     "votes": 27,
+     "baar": 0
+    },
+    {
+     "n": 48,
+     "score": 27,
+     "votes": 27,
+     "baar": 0
+    },
+    {
+     "n": 84,
+     "score": 27,
+     "votes": 27,
+     "baar": 0
+    },
+    {
+     "n": 18,
+     "score": 26,
+     "votes": 26,
+     "baar": 0
+    },
+    {
+     "n": 39,
+     "score": 26,
+     "votes": 26,
+     "baar": 0
+    },
+    {
+     "n": 89,
+     "score": 26,
+     "votes": 26,
+     "baar": 0
+    },
+    {
+     "n": 93,
+     "score": 26,
+     "votes": 26,
+     "baar": 0
+    },
+    {
+     "n": 98,
+     "score": 26,
+     "votes": 26,
+     "baar": 0
+    },
+    {
+     "n": 81,
+     "score": 21,
+     "votes": 21,
+     "baar": 0
+    },
+    {
+     "n": 23,
+     "score": 20,
+     "votes": 20,
+     "baar": 0
+    },
+    {
+     "n": 32,
+     "score": 20,
+     "votes": 20,
+     "baar": 0
+    },
+    {
+     "n": 68,
+     "score": 19,
+     "votes": 19,
+     "baar": 0
+    },
+    {
+     "n": 13,
+     "score": 18,
+     "votes": 16,
+     "baar": 1
+    },
+    {
+     "n": 31,
+     "score": 18,
+     "votes": 16,
+     "baar": 1
+    },
+    {
+     "n": 56,
+     "score": 17,
+     "votes": 17,
+     "baar": 0
+    },
+    {
+     "n": 63,
+     "score": 17,
+     "votes": 17,
+     "baar": 0
+    },
+    {
+     "n": 86,
+     "score": 17,
+     "votes": 17,
+     "baar": 0
+    },
+    {
+     "n": 91,
+     "score": 17,
+     "votes": 15,
+     "baar": 1
+    },
+    {
+     "n": 15,
+     "score": 16,
+     "votes": 16,
+     "baar": 0
+    },
+    {
+     "n": 36,
+     "score": 16,
+     "votes": 16,
+     "baar": 0
+    },
+    {
+     "n": 19,
+     "score": 16,
+     "votes": 14,
+     "baar": 1
+    },
+    {
+     "n": 17,
+     "score": 15,
+     "votes": 15,
+     "baar": 0
+    },
+    {
+     "n": 26,
+     "score": 14,
+     "votes": 14,
+     "baar": 0
+    },
+    {
+     "n": 46,
+     "score": 14,
+     "votes": 14,
+     "baar": 0
+    },
+    {
+     "n": 51,
+     "score": 14,
+     "votes": 14,
+     "baar": 0
+    },
+    {
+     "n": 62,
+     "score": 14,
+     "votes": 14,
+     "baar": 0
+    },
+    {
+     "n": 64,
+     "score": 14,
+     "votes": 14,
+     "baar": 0
+    },
+    {
+     "n": 71,
+     "score": 14,
+     "votes": 14,
+     "baar": 0
+    },
+    {
+     "n": 28,
+     "score": 13,
+     "votes": 13,
+     "baar": 0
+    }
+   ]
   }
  }
 }

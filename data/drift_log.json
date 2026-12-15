@@ -1536,5 +1536,28 @@
     "new": 84
    }
   ]
+ },
+ {
+  "asof": "2026-12-14",
+  "changes": [
+   {
+    "number": 29,
+    "period": "last3m",
+    "old": 72,
+    "new": 18
+   },
+   {
+    "number": 29,
+    "period": "month",
+    "old": 90,
+    "new": 18
+   },
+   {
+    "number": 56,
+    "period": "month",
+    "old": 90,
+    "new": 18
+   }
+  ]
  }
 ]
