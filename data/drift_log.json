@@ -1624,5 +1624,40 @@
     "new": 50
    }
   ]
+ },
+ {
+  "asof": "2026-12-16",
+  "changes": [
+   {
+    "number": 21,
+    "period": "last3m",
+    "old": 76,
+    "new": 35
+   },
+   {
+    "number": 35,
+    "period": "last3m",
+    "old": 61,
+    "new": 21
+   },
+   {
+    "number": 76,
+    "period": "month",
+    "old": 21,
+    "new": 99
+   },
+   {
+    "number": 99,
+    "period": "last3m",
+    "old": 50,
+    "new": 74
+   },
+   {
+    "number": 71,
+    "period": "poora",
+    "old": 99,
+    "new": 83
+   }
+  ]
  }
 ]
