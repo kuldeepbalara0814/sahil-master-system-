@@ -34749,6 +34749,12 @@
      "game": "FB",
      "n": 92,
      "src": "manual"
+    },
+    {
+     "date": "2026-12-17",
+     "game": "GL",
+     "n": 99,
+     "src": "manual"
     }
    ],
    "last_hit": "2026-12-17"
@@ -34910,6 +34916,54 @@
      "date": "2026-12-17",
      "game": "GB",
      "n": 61,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-17"
+  },
+  "naksha2:12:2013-06-24": {
+   "id": "naksha2:12:2013-06-24",
+   "name": "Naksha-Rashi-Jharna-52",
+   "title": "#10 Jun 2013 jaisa (12 line)",
+   "lines": [
+    "Naya 05 Dec se 16 Dec (12 line) ka naksha purane 24 Jun 2013 se 06 Jul 2013 me mila. 11 jode milte hain (step), z=3.3.",
+    "Random jagah par bhi best z ~5.0 aata hai (max 7.3). Isliye: kamzor.",
+    "Aaj 17 Dec ka andaza: FB me 44 / 49 / 94 / 99; GL me 23 / 28 / 32 / 37 / 73 / 78 / 82 / 87; DS me 01 / 06 / 10 / 15 / 51 / 56 / 60 / 65"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-17",
+     "game": "GL",
+     "n": 99,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-17"
+  },
+  "dana:farak:2026-12-15-0:2026-12-15-3": {
+   "id": "dana:farak:2026-12-15-0:2026-12-15-3",
+   "name": "Dana-farak-15Dec",
+   "title": "89 dana-farak | 15 Dec se",
+   "lines": [
+    "Pair: 15 Dec FB 89 + 15 Dec DS 99 (dana 10/01 ka farak).",
+    "Khelo: 89 98 99 (18 Dec ke DS tak, 12 game baaki).",
+    "Part 2 spot (series): 79 97 (khelna aap ki marzi)"
+   ],
+   "pattern": {
+    "id": "005",
+    "key": "dana",
+    "naam": "Dana-Farak"
+   },
+   "hits": [
+    {
+     "date": "2026-12-17",
+     "game": "GL",
+     "n": 99,
      "src": "manual"
     }
    ],
@@ -35291,6 +35345,10 @@
   },
   "2026-12-17:GB": {
    "n": 61,
+   "src": "manual"
+  },
+  "2026-12-17:GL": {
+   "n": 99,
    "src": "manual"
   }
  }
