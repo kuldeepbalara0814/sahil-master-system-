@@ -1,6 +1,249 @@
 {
  "items": [
   {
+   "id": "2026-12-18T09:08:30+05:30",
+   "time": "2026-12-18T09:08:30+05:30",
+   "label": "Subah ka final scan (DS aaya, line poori): sab pattern naye sire se",
+   "total": 64,
+   "groups": [
+    {
+     "key": "dana",
+     "naam": "Dana-Farak",
+     "count": 5,
+     "items": [
+      {
+       "id": "dana:same:2026-12-16-3:2026-12-17-3",
+       "name": "Dana-same-16Dec",
+       "numbers": [
+        15,
+        25,
+        26,
+        51,
+        52,
+        62
+       ],
+       "games": [
+        "ALL"
+       ]
+      },
+      {
+       "id": "dana:farak:2026-12-16-0:2026-12-17-0",
+       "name": "Dana-farak-16Dec",
+       "numbers": [
+        29,
+        39,
+        92,
+        93
+       ],
+       "games": [
+        "ALL"
+       ]
+      },
+      {
+       "id": "dana:gap:2026-12-16-1:2026-12-17-0",
+       "name": "Dana-gap-16Dec",
+       "numbers": [
+        3,
+        30
+       ],
+       "games": [
+        "ALL"
+       ]
+      },
+      {
+       "id": "dana:farak:2026-12-15-0:2026-12-17-2",
+       "name": "Dana-farak-15Dec",
+       "numbers": [
+        89,
+        98,
+        99
+       ],
+       "games": [
+        "ALL"
+       ]
+      },
+      {
+       "id": "dana:farak:2026-12-16-2:2026-12-17-3",
+       "name": "Dana-farak-16Dec",
+       "numbers": [
+        25,
+        35,
+        52,
+        53
+       ],
+       "games": [
+        "ALL"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "family",
+     "naam": "Family",
+     "count": 3,
+     "items": [
+      {
+       "id": "family:24:ulta:2026-12-15",
+       "name": "Family-Nilgai-46",
+       "numbers": [
+        24,
+        29,
+        42,
+        47,
+        74,
+        79,
+        92,
+        97
+       ],
+       "games": [
+        "FB",
+        "GB"
+       ]
+      },
+      {
+       "id": "family:34:seedha:2026-12-15",
+       "name": "Family-Kachua-39",
+       "numbers": [
+        34,
+        39,
+        43,
+        48,
+        84,
+        89,
+        93,
+        98
+       ],
+       "games": [
+        "FB"
+       ]
+      },
+      {
+       "id": "family:44:ulta:2026-12-15",
+       "name": "Family-Bulbul-82",
+       "numbers": [
+        44,
+        49,
+        94,
+        99
+       ],
+       "games": [
+        "DS",
+        "GL"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "naksha",
+     "naam": "Naksha",
+     "count": 11,
+     "items": [
+      {
+       "id": "naksha:10:2023-01-24",
+       "name": "Naksha-Morni-16",
+       "numbers": [
+        48,
+        84
+       ],
+       "games": [
+        "DS"
+       ]
+      },
+      {
+       "id": "naksha:12:2016-04-28",
+       "name": "Naksha-Kachua-98",
+       "numbers": [
+        89,
+        98
+       ],
+       "games": [
+        "DS"
+       ]
+      },
+      {
+       "id": "naksha:15:2013-09-07",
+       "name": "Naksha-Jharna-27",
+       "numbers": [
+        18,
+        39,
+        81,
+        93
+       ],
+       "games": [
+        "FB",
+        "GL"
+       ]
+      },
+      {
+       "id": "naksha:15:2014-04-20",
+       "name": "Naksha-Nilgai-20",
+       "numbers": [
+        46,
+        64
+       ],
+       "games": [
+        "DS"
+       ]
+      },
+      {
+       "id": "naksha:15:2015-03-23",
+       "name": "Naksha-Tara-30",
+       "numbers": [
+        46,
+        64
+       ],
+       "games": [
+        "DS",
+        "GL"
+       ]
+      },
+      {
+       "id": "naksha:15:2016-04-25",
+       "name": "Naksha-Cheel-55",
+       "numbers": [
+        89,
+        98
+       ],
+       "games": [
+        "DS"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "steps",
+     "naam": "Puzzle-Steps",
+     "count": 3,
+     "items": [
+      {
+       "id": "steps:10:2026-10-17:2026-11-23",
+       "name": "Steps-17Oct-23Nov-10box",
+       "numbers": [],
+       "games": []
+      },
+      {
+       "id": "steps:12:2026-10-15:2026-11-21",
+       "name": "Steps-15Oct-21Nov-12box",
+       "numbers": [],
+       "games": []
+      },
+      {
+       "id": "steps:12:2026-10-01:2026-11-09",
+       "name": "Steps-01Oct-09Nov-12box",
+       "numbers": [],
+       "games": []
+      }
+     ]
+    },
+    {
+     "key": "naksha2",
+     "naam": "Naksha-Rashi",
+     "count": 42,
+     "items": []
+    }
+   ]
+  },
+  {
    "id": "2026-12-18T02:29:18+05:30",
    "time": "2026-12-18T02:29:18+05:30",
    "label": "Result aaya: GL 99 (maps DS ke baad badlenge)",
@@ -3664,20 +3907,6 @@
      "key": "naksha2",
      "naam": "Naksha-Rashi",
      "count": 47,
-     "items": []
-    }
-   ]
-  },
-  {
-   "id": "2026-12-04T00:18:47+05:30",
-   "time": "2026-12-04T00:18:47+05:30",
-   "label": "Result aaya: GL 49 (maps DS ke baad badlenge)",
-   "total": 6,
-   "groups": [
-    {
-     "key": "naksha2",
-     "naam": "Naksha-Rashi me laga",
-     "count": 6,
      "items": []
     }
    ]
