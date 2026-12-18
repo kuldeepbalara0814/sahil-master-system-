@@ -34925,6 +34925,128 @@
     }
    ],
    "last_hit": "2026-12-17"
+  },
+  "naksha2:12:2022-08-22": {
+   "id": "naksha2:12:2022-08-22",
+   "name": "Naksha-Rashi-Hiran-28",
+   "title": "#7 Aug 2022 jaisa (12 line)",
+   "lines": [
+    "Naya 06 Dec se 17 Dec (12 line) ka naksha purane 22 Aug 2022 se 03 Sep 2022 me mila. 5 jode milte hain (step), z=3.7.",
+    "Random jagah par bhi best z ~5.0 aata hai (max 7.3). Isliye: kamzor.",
+    "Aaj 18 Dec ka andaza: GL me 13 / 18 / 31 / 36 / 63 / 68 / 81 / 86; DS me 24 / 29 / 42 / 47 / 74 / 79 / 92 / 97"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-18",
+     "game": "FB",
+     "n": 29,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-18"
+  },
+  "naksha2:18:2015-05-12": {
+   "id": "naksha2:18:2015-05-12",
+   "name": "Naksha-Rashi-Ghoda-36",
+   "title": "#8 May 2015 jaisa (18 line)",
+   "lines": [
+    "Naya 29 Nov se 17 Dec (18 line) ka naksha purane 12 May 2015 se 29 May 2015 me mila. 11 jode milte hain (step), z=3.7.",
+    "Random jagah par bhi best z ~4.5 aata hai (max 6.5). Isliye: kamzor.",
+    "Aaj 18 Dec ka andaza: GL me 24 / 29 / 42 / 47 / 74 / 79 / 92 / 97; GL me 02 / 07 / 20 / 25 / 52 / 57 / 70 / 75"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-18",
+     "game": "FB",
+     "n": 29,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-18"
+  },
+  "naksha2:18:2024-10-14": {
+   "id": "naksha2:18:2024-10-14",
+   "name": "Naksha-Rashi-Lomdi-72",
+   "title": "#11 Oct 2024 jaisa (18 line)",
+   "lines": [
+    "Naya 29 Nov se 17 Dec (18 line) ka naksha purane 14 Oct 2024 se 01 Nov 2024 me mila. 12 jode milte hain (step), z=3.7.",
+    "Random jagah par bhi best z ~4.5 aata hai (max 6.5). Isliye: kamzor.",
+    "Aaj 18 Dec ka andaza: FB me 04 / 09 / 40 / 45 / 54 / 59 / 90 / 95; GL me 24 / 29 / 42 / 47 / 74 / 79 / 92 / 97; GB me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-18",
+     "game": "FB",
+     "n": 29,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-18"
+  },
+  "family:24:ulta:2026-12-15": {
+   "id": "family:24:ulta:2026-12-15",
+   "name": "Family-Nilgai-46",
+   "title": "24 rashi | ulta | 15 Dec se",
+   "lines": [
+    "Step 1 (15 Dec): GB 74. Step 2 (17 Dec): FB 92.",
+    "Family 24 rashi: 24 29 42 47 74 79 92 97",
+    "location (zyada paise): FB, GB | baaki halka",
+    "Aaj 18 Dec (3rd step): family ka koi bhi number kisi bhi game me aaye to PASS. Paper: har number 10 Rs, location par 20 Rs."
+   ],
+   "pattern": {
+    "id": "003",
+    "key": "family",
+    "naam": "Family"
+   },
+   "hits": [
+    {
+     "date": "2026-12-18",
+     "game": "FB",
+     "n": 29,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-18"
+  },
+  "dana:farak:2026-12-16-0:2026-12-17-0": {
+   "id": "dana:farak:2026-12-16-0:2026-12-17-0",
+   "name": "Dana-farak-16Dec",
+   "title": "29 dana-farak | 16 Dec se | confusion",
+   "lines": [
+    "Pair: 16 Dec FB 39 + 17 Dec FB 92 (dana 10/01 ka farak).",
+    "Khelo: 29 39 92 93 (19 Dec ke DS tak, 11 game baaki).",
+    "Part 2 spot (series): 19 49 91 94 (khelna aap ki marzi)",
+    "Is box me ek se zyada pair ban gaye, game saaf nahi bana, confusion hai. Khelne se pehle apne anubhav se soch-vichar karo. Skip karna uchit ho sakta hai."
+   ],
+   "pattern": {
+    "id": "005",
+    "key": "dana",
+    "naam": "Dana-Farak"
+   },
+   "hits": [
+    {
+     "date": "2026-12-18",
+     "game": "FB",
+     "n": 29,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-18"
   }
  },
  "done": {
@@ -35311,6 +35433,10 @@
   "2026-12-17:DS": {
    "n": 52,
    "src": "auto"
+  },
+  "2026-12-18:FB": {
+   "n": 29,
+   "src": "manual"
   }
  }
 }
