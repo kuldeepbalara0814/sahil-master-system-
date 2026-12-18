@@ -35077,6 +35077,30 @@
     }
    ],
    "last_hit": "2026-12-18"
+  },
+  "naksha2:18:2017-11-02": {
+   "id": "naksha2:18:2017-11-02",
+   "name": "Naksha-Rashi-Morni-90",
+   "title": "#3 Nov 2017 jaisa (18 line)",
+   "lines": [
+    "Naya 29 Nov se 17 Dec (18 line) ka naksha purane 02 Nov 2017 se 19 Nov 2017 me mila. 16 jode milte hain (step), z=3.9.",
+    "Random jagah par bhi best z ~4.5 aata hai (max 6.5). Isliye: kamzor.",
+    "Aaj 18 Dec ka andaza: DS me 11 / 16 / 61 / 66; GL me 33 / 38 / 83 / 88; GB me 44 / 49 / 94 / 99; FB me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98; FB me 12 / 17 / 21 / 26 / 62 / 67 / 71 / 76; GB me 13 / 18 / 31 / 36 / 63 / 68 / 81 / 86; FB me 04 / 09 / 40 / 45 / 54 / 59 / 90 / 95; FB me 13 / 18 / 31 / 36 / 63 / 68 / 81 / 86"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-18",
+     "game": "GL",
+     "n": 33,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-18"
   }
  },
  "done": {
@@ -35470,6 +35494,10 @@
   },
   "2026-12-18:GB": {
    "n": 29,
+   "src": "manual"
+  },
+  "2026-12-18:GL": {
+   "n": 33,
    "src": "manual"
   }
  }
