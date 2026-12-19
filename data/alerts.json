@@ -1,6 +1,37 @@
 {
  "items": [
   {
+   "id": "2026-12-20T01:35:12+05:30",
+   "time": "2026-12-20T01:35:12+05:30",
+   "label": "Result aaya: GL 89 (maps DS ke baad badlenge)",
+   "total": 21,
+   "groups": [
+    {
+     "key": "naksha",
+     "naam": "Naksha me laga",
+     "count": 1,
+     "items": [
+      {
+       "id": "naksha:18:2026-06-22",
+       "name": "Naksha-Pahad-36",
+       "numbers": [
+        89
+       ],
+       "games": [
+        "GL"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "naksha2",
+     "naam": "Naksha-Rashi me laga",
+     "count": 20,
+     "items": []
+    }
+   ]
+  },
+  {
    "id": "2026-12-19T22:49:57+05:30",
    "time": "2026-12-19T22:49:57+05:30",
    "label": "Result aaya: FB 96, GB 60 (maps DS ke baad badlenge)",
@@ -3767,20 +3798,6 @@
      "key": "naksha2",
      "naam": "Naksha-Rashi me laga",
      "count": 15,
-     "items": []
-    }
-   ]
-  },
-  {
-   "id": "2026-12-05T18:24:40+05:30",
-   "time": "2026-12-05T18:24:40+05:30",
-   "label": "Result aaya: FB 77 (maps DS ke baad badlenge)",
-   "total": 4,
-   "groups": [
-    {
-     "key": "naksha2",
-     "naam": "Naksha-Rashi me laga",
-     "count": 4,
      "items": []
     }
    ]

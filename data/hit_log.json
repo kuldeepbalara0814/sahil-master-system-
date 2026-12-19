@@ -24964,6 +24964,12 @@
      "game": "FB",
      "n": 96,
      "src": "manual"
+    },
+    {
+     "date": "2026-12-19",
+     "game": "GL",
+     "n": 89,
+     "src": "manual"
     }
    ],
    "last_hit": "2026-12-19"
@@ -34635,6 +34641,12 @@
      "game": "FB",
      "n": 96,
      "src": "manual"
+    },
+    {
+     "date": "2026-12-19",
+     "game": "GL",
+     "n": 89,
+     "src": "manual"
     }
    ],
    "last_hit": "2026-12-19"
@@ -34658,6 +34670,12 @@
      "date": "2026-12-19",
      "game": "FB",
      "n": 96,
+     "src": "manual"
+    },
+    {
+     "date": "2026-12-19",
+     "game": "GL",
+     "n": 89,
      "src": "manual"
     }
    ],
@@ -34707,6 +34725,12 @@
      "game": "FB",
      "n": 96,
      "src": "manual"
+    },
+    {
+     "date": "2026-12-19",
+     "game": "GL",
+     "n": 89,
+     "src": "manual"
     }
    ],
    "last_hit": "2026-12-19"
@@ -34730,6 +34754,12 @@
      "date": "2026-12-19",
      "game": "FB",
      "n": 96,
+     "src": "manual"
+    },
+    {
+     "date": "2026-12-19",
+     "game": "GL",
+     "n": 89,
      "src": "manual"
     }
    ],
@@ -34785,6 +34815,12 @@
      "game": "GB",
      "n": 60,
      "src": "manual"
+    },
+    {
+     "date": "2026-12-19",
+     "game": "GL",
+     "n": 89,
+     "src": "manual"
     }
    ],
    "last_hit": "2026-12-19"
@@ -34839,6 +34875,12 @@
      "game": "FB",
      "n": 96,
      "src": "manual"
+    },
+    {
+     "date": "2026-12-19",
+     "game": "GL",
+     "n": 89,
+     "src": "manual"
     }
    ],
    "last_hit": "2026-12-19"
@@ -34863,6 +34905,12 @@
      "game": "FB",
      "n": 96,
      "src": "manual"
+    },
+    {
+     "date": "2026-12-19",
+     "game": "GL",
+     "n": 89,
+     "src": "manual"
     }
    ],
    "last_hit": "2026-12-19"
@@ -34886,6 +34934,12 @@
      "date": "2026-12-19",
      "game": "FB",
      "n": 96,
+     "src": "manual"
+    },
+    {
+     "date": "2026-12-19",
+     "game": "GL",
+     "n": 89,
      "src": "manual"
     }
    ],
@@ -34934,6 +34988,276 @@
      "date": "2026-12-19",
      "game": "GB",
      "n": 60,
+     "src": "manual"
+    },
+    {
+     "date": "2026-12-19",
+     "game": "GL",
+     "n": 89,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-19"
+  },
+  "naksha:18:2026-06-22": {
+   "id": "naksha:18:2026-06-22",
+   "name": "Naksha-Pahad-36",
+   "title": "#10 Jun 2026 jaisa (18 line)",
+   "lines": [
+    "Naya 01 Dec se 18 Dec (18 line) ka naksha purane 22 Jun 2026 se 10 Jul 2026 me mila. 4 jode milte hain (step), z=4.3.",
+    "Random jagah par bhi best z ~5.5 aata hai (max 7.8). Isliye: kamzor.",
+    "Aaj 19 Dec ka andaza: GB me 89 / 98; GL me 89 / 98"
+   ],
+   "pattern": {
+    "id": "002",
+    "key": "naksha",
+    "naam": "Naksha"
+   },
+   "hits": [
+    {
+     "date": "2026-12-19",
+     "game": "GL",
+     "n": 89,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-19"
+  },
+  "naksha2:10:2026-10-30": {
+   "id": "naksha2:10:2026-10-30",
+   "name": "Naksha-Rashi-Chita-13",
+   "title": "#2 Oct 2026 jaisa (10 line)",
+   "lines": [
+    "Naya 09 Dec se 18 Dec (10 line) ka naksha purane 30 Oct 2026 se 09 Nov 2026 me mila. 7 jode milte hain (step), z=4.9.",
+    "Random jagah par bhi best z ~5.0 aata hai (max 8.9). Isliye: kamzor.",
+    "Aaj 19 Dec ka andaza: GL me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98; FB me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98; DS me 13 / 18 / 31 / 36 / 63 / 68 / 81 / 86; GL me 02 / 07 / 20 / 25 / 52 / 57 / 70 / 75"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-19",
+     "game": "GL",
+     "n": 89,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-19"
+  },
+  "naksha2:10:2015-08-28": {
+   "id": "naksha2:10:2015-08-28",
+   "name": "Naksha-Rashi-Mor-96",
+   "title": "#10 Aug 2015 jaisa (10 line)",
+   "lines": [
+    "Naya 09 Dec se 18 Dec (10 line) ka naksha purane 28 Aug 2015 se 07 Sep 2015 me mila. 4 jode milte hain (step), z=3.4.",
+    "Random jagah par bhi best z ~5.0 aata hai (max 8.9). Isliye: kamzor.",
+    "Aaj 19 Dec ka andaza: FB me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98; GB me 13 / 18 / 31 / 36 / 63 / 68 / 81 / 86; DS me 44 / 49 / 94 / 99"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-19",
+     "game": "GL",
+     "n": 89,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-19"
+  },
+  "naksha2:12:2018-11-09": {
+   "id": "naksha2:12:2018-11-09",
+   "name": "Naksha-Rashi-Badal-43",
+   "title": "#3 Nov 2018 jaisa (12 line)",
+   "lines": [
+    "Naya 07 Dec se 18 Dec (12 line) ka naksha purane 09 Nov 2018 se 20 Nov 2018 me mila. 6 jode milte hain (step), z=4.4.",
+    "Random jagah par bhi best z ~5.0 aata hai (max 7.3). Isliye: kamzor.",
+    "Aaj 19 Dec ka andaza: DS me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-19",
+     "game": "GL",
+     "n": 89,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-19"
+  },
+  "naksha2:12:2026-10-28": {
+   "id": "naksha2:12:2026-10-28",
+   "name": "Naksha-Rashi-Sagar-42",
+   "title": "#5 Oct 2026 jaisa (12 line)",
+   "lines": [
+    "Naya 07 Dec se 18 Dec (12 line) ka naksha purane 28 Oct 2026 se 09 Nov 2026 me mila. 9 jode milte hain (step), z=4.0.",
+    "Random jagah par bhi best z ~5.0 aata hai (max 7.3). Isliye: kamzor.",
+    "Aaj 19 Dec ka andaza: GL me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98; FB me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98; DS me 13 / 18 / 31 / 36 / 63 / 68 / 81 / 86; GL me 02 / 07 / 20 / 25 / 52 / 57 / 70 / 75"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-19",
+     "game": "GL",
+     "n": 89,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-19"
+  },
+  "naksha2:12:2019-09-07": {
+   "id": "naksha2:12:2019-09-07",
+   "name": "Naksha-Rashi-Bhalu-90",
+   "title": "#9 Sep 2019 jaisa (12 line)",
+   "lines": [
+    "Naya 07 Dec se 18 Dec (12 line) ka naksha purane 07 Sep 2019 se 18 Sep 2019 me mila. 8 jode milte hain (step), z=3.6.",
+    "Random jagah par bhi best z ~5.0 aata hai (max 7.3). Isliye: kamzor.",
+    "Aaj 19 Dec ka andaza: DS me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-19",
+     "game": "GL",
+     "n": 89,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-19"
+  },
+  "naksha2:15:2015-10-27": {
+   "id": "naksha2:15:2015-10-27",
+   "name": "Naksha-Rashi-Lomdi-31",
+   "title": "#7 Oct 2015 jaisa (15 line)",
+   "lines": [
+    "Naya 04 Dec se 18 Dec (15 line) ka naksha purane 27 Oct 2015 se 11 Nov 2015 me mila. 10 jode milte hain (step), z=3.5.",
+    "Random jagah par bhi best z ~4.9 aata hai (max 6.2). Isliye: kamzor.",
+    "Aaj 19 Dec ka andaza: DS me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-19",
+     "game": "GL",
+     "n": 89,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-19"
+  },
+  "naksha2:18:2019-09-01": {
+   "id": "naksha2:18:2019-09-01",
+   "name": "Naksha-Rashi-Badal-89",
+   "title": "#3 Sep 2019 jaisa (18 line)",
+   "lines": [
+    "Naya 01 Dec se 18 Dec (18 line) ka naksha purane 01 Sep 2019 se 18 Sep 2019 me mila. 13 jode milte hain (step), z=3.9.",
+    "Random jagah par bhi best z ~4.5 aata hai (max 6.5). Isliye: kamzor.",
+    "Aaj 19 Dec ka andaza: DS me 44 / 49 / 94 / 99; DS me 02 / 07 / 20 / 25 / 52 / 57 / 70 / 75; DS me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-19",
+     "game": "GL",
+     "n": 89,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-19"
+  },
+  "naksha2:18:2025-04-07": {
+   "id": "naksha2:18:2025-04-07",
+   "name": "Naksha-Rashi-Suraj-67",
+   "title": "#5 Apr 2025 jaisa (18 line)",
+   "lines": [
+    "Naya 01 Dec se 18 Dec (18 line) ka naksha purane 07 Apr 2025 se 24 Apr 2025 me mila. 12 jode milte hain (step), z=3.9.",
+    "Random jagah par bhi best z ~4.5 aata hai (max 6.5). Isliye: kamzor.",
+    "Aaj 19 Dec ka andaza: FB me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98; GB me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-19",
+     "game": "GL",
+     "n": 89,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-19"
+  },
+  "naksha2:18:2025-09-08": {
+   "id": "naksha2:18:2025-09-08",
+   "name": "Naksha-Rashi-Bulbul-92",
+   "title": "#6 Sep 2025 jaisa (18 line)",
+   "lines": [
+    "Naya 01 Dec se 18 Dec (18 line) ka naksha purane 08 Sep 2025 se 25 Sep 2025 me mila. 10 jode milte hain (step), z=3.9.",
+    "Random jagah par bhi best z ~4.5 aata hai (max 6.5). Isliye: kamzor.",
+    "Aaj 19 Dec ka andaza: FB me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98; GB me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98; DS me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-19",
+     "game": "GL",
+     "n": 89,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-19"
+  },
+  "naksha2:18:2020-11-20": {
+   "id": "naksha2:18:2020-11-20",
+   "name": "Naksha-Rashi-Bijli-90",
+   "title": "#10 Nov 2020 jaisa (18 line)",
+   "lines": [
+    "Naya 01 Dec se 18 Dec (18 line) ka naksha purane 20 Nov 2020 se 08 Dec 2020 me mila. 12 jode milte hain (step), z=3.3.",
+    "Random jagah par bhi best z ~4.5 aata hai (max 6.5). Isliye: kamzor.",
+    "Aaj 19 Dec ka andaza: GB me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98; DS me 22 / 27 / 72 / 77; DS me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-19",
+     "game": "GL",
+     "n": 89,
      "src": "manual"
     }
    ],
@@ -35347,6 +35671,10 @@
   },
   "2026-12-19:GB": {
    "n": 60,
+   "src": "manual"
+  },
+  "2026-12-19:GL": {
+   "n": 89,
    "src": "manual"
   }
  }
