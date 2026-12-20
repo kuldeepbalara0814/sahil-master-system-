@@ -35421,6 +35421,30 @@
     }
    ],
    "last_hit": "2026-12-19"
+  },
+  "naksha2:18:2026-02-04": {
+   "id": "naksha2:18:2026-02-04",
+   "name": "Naksha-Rashi-Jharna-61",
+   "title": "#7 Feb 2026 jaisa (18 line)",
+   "lines": [
+    "Naya 02 Dec se 19 Dec (18 line) ka naksha purane 04 Feb 2026 se 21 Feb 2026 me mila. 17 jode milte hain (step), z=3.9.",
+    "Random jagah par bhi best z ~4.5 aata hai (max 6.5). Isliye: kamzor.",
+    "Aaj 20 Dec ka andaza: GB me 04 / 09 / 40 / 45 / 54 / 59 / 90 / 95; FB me 24 / 29 / 42 / 47 / 74 / 79 / 92 / 97; GB me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98; GB me 12 / 17 / 21 / 26 / 62 / 67 / 71 / 76; GL me 23 / 28 / 32 / 37 / 73 / 78 / 82 / 87; GL me 14 / 19 / 41 / 46 / 64 / 69 / 91 / 96; GB me 13 / 18 / 31 / 36 / 63 / 68 / 81 / 86"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-20",
+     "game": "FB",
+     "n": 45,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-20"
   }
  },
  "done": {
@@ -35839,6 +35863,10 @@
   "2026-12-19:DS": {
    "n": 93,
    "src": "auto"
+  },
+  "2026-12-20:FB": {
+   "n": 45,
+   "src": "manual"
   }
  }
 }
