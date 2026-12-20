@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "2026-12-20T23:14:25+05:30",
+   "time": "2026-12-20T23:14:25+05:30",
+   "label": "Result aaya: GB 96 (maps DS ke baad badlenge)",
+   "total": 12,
+   "groups": [
+    {
+     "key": "naksha2",
+     "naam": "Naksha-Rashi me laga",
+     "count": 12,
+     "items": []
+    }
+   ]
+  },
+  {
    "id": "2026-12-20T19:37:46+05:30",
    "time": "2026-12-20T19:37:46+05:30",
    "label": "Result aaya: FB 45 (maps DS ke baad badlenge)",
@@ -3722,54 +3736,6 @@
      "key": "naksha2",
      "naam": "Naksha-Rashi me laga",
      "count": 6,
-     "items": []
-    }
-   ]
-  },
-  {
-   "id": "2026-12-06T20:35:01+05:30",
-   "time": "2026-12-06T20:35:01+05:30",
-   "label": "Result aaya: FB 93 (maps DS ke baad badlenge)",
-   "total": 13,
-   "groups": [
-    {
-     "key": "copy",
-     "naam": "Jodi-Copy me laga",
-     "count": 1,
-     "items": [
-      {
-       "id": "copy:seedha:2:2026-12-03",
-       "name": "Copy-Titli-66",
-       "numbers": [
-        93
-       ],
-       "games": [
-        "FB"
-       ]
-      }
-     ]
-    },
-    {
-     "key": "dana",
-     "naam": "Dana-Farak me laga",
-     "count": 1,
-     "items": [
-      {
-       "id": "dana:farak:2026-12-03-2:2026-12-04-2",
-       "name": "Dana-farak-03Dec",
-       "numbers": [
-        93
-       ],
-       "games": [
-        "FB"
-       ]
-      }
-     ]
-    },
-    {
-     "key": "naksha2",
-     "naam": "Naksha-Rashi me laga",
-     "count": 11,
      "items": []
     }
    ]
