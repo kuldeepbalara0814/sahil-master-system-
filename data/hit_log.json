@@ -18492,6 +18492,12 @@
      "game": "GB",
      "n": 34,
      "src": "manual"
+    },
+    {
+     "date": "2026-12-21",
+     "game": "GL",
+     "n": 29,
+     "src": "manual"
     }
    ],
    "last_hit": "2026-12-21"
@@ -18551,6 +18557,12 @@
      "date": "2026-12-21",
      "game": "GB",
      "n": 34,
+     "src": "manual"
+    },
+    {
+     "date": "2026-12-21",
+     "game": "GL",
+     "n": 29,
      "src": "manual"
     }
    ],
@@ -35547,6 +35559,12 @@
      "game": "GB",
      "n": 34,
      "src": "manual"
+    },
+    {
+     "date": "2026-12-21",
+     "game": "GL",
+     "n": 29,
+     "src": "manual"
     }
    ],
    "last_hit": "2026-12-21"
@@ -35570,6 +35588,12 @@
      "date": "2026-12-21",
      "game": "FB",
      "n": 79,
+     "src": "manual"
+    },
+    {
+     "date": "2026-12-21",
+     "game": "GL",
+     "n": 29,
      "src": "manual"
     }
    ],
@@ -35595,6 +35619,12 @@
      "game": "FB",
      "n": 79,
      "src": "manual"
+    },
+    {
+     "date": "2026-12-21",
+     "game": "GL",
+     "n": 29,
+     "src": "manual"
     }
    ],
    "last_hit": "2026-12-21"
@@ -35618,6 +35648,12 @@
      "date": "2026-12-21",
      "game": "FB",
      "n": 79,
+     "src": "manual"
+    },
+    {
+     "date": "2026-12-21",
+     "game": "GL",
+     "n": 29,
      "src": "manual"
     }
    ],
@@ -35649,6 +35685,12 @@
      "game": "GB",
      "n": 34,
      "src": "manual"
+    },
+    {
+     "date": "2026-12-21",
+     "game": "GL",
+     "n": 29,
+     "src": "manual"
     }
    ],
    "last_hit": "2026-12-21"
@@ -35678,6 +35720,12 @@
      "date": "2026-12-21",
      "game": "GB",
      "n": 34,
+     "src": "manual"
+    },
+    {
+     "date": "2026-12-21",
+     "game": "GL",
+     "n": 29,
      "src": "manual"
     }
    ],
@@ -36013,6 +36061,102 @@
      "date": "2026-12-21",
      "game": "GB",
      "n": 34,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-21"
+  },
+  "naksha:15:2018-12-15": {
+   "id": "naksha:15:2018-12-15",
+   "name": "Naksha-Kachua-65",
+   "title": "#12 Dec 2018 jaisa (15 line)",
+   "lines": [
+    "Naya 06 Dec se 20 Dec (15 line) ka naksha purane 15 Dec 2018 se 29 Dec 2018 me mila. 3 jode milte hain (step), z=4.1.",
+    "Random jagah par bhi best z ~5.8 aata hai (max 10.8). Isliye: kamzor.",
+    "Aaj 21 Dec ka andaza: GB me 29 / 92"
+   ],
+   "pattern": {
+    "id": "002",
+    "key": "naksha",
+    "naam": "Naksha"
+   },
+   "hits": [
+    {
+     "date": "2026-12-21",
+     "game": "GL",
+     "n": 29,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-21"
+  },
+  "dana:same:2026-12-18-0:2026-12-18-1": {
+   "id": "dana:same:2026-12-18-0:2026-12-18-1",
+   "name": "Dana-same-18Dec",
+   "title": "03 dana-farak | 18 Dec se",
+   "lines": [
+    "Pair: 18 Dec FB 29 + 18 Dec GB 29 (ek hi number do baar).",
+    "Khelo: 03 19 29 30 91 92 (21 Dec ke DS tak, 14 game baaki)."
+   ],
+   "pattern": {
+    "id": "005",
+    "key": "dana",
+    "naam": "Dana-Farak"
+   },
+   "hits": [
+    {
+     "date": "2026-12-21",
+     "game": "GL",
+     "n": 29,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-21"
+  },
+  "dana:farak:2026-12-18-1:2026-12-19-3": {
+   "id": "dana:farak:2026-12-18-1:2026-12-19-3",
+   "name": "Dana-farak-18Dec",
+   "title": "29 dana-farak | 18 Dec se",
+   "lines": [
+    "Pair: 18 Dec GB 29 + 19 Dec DS 93 (dana 10/01 ka farak).",
+    "Khelo: 29 39 92 93 (21 Dec ke DS tak, 8 game baaki).",
+    "Part 2 spot (series): 19 49 91 94 (khelna aap ki marzi)"
+   ],
+   "pattern": {
+    "id": "005",
+    "key": "dana",
+    "naam": "Dana-Farak"
+   },
+   "hits": [
+    {
+     "date": "2026-12-21",
+     "game": "GL",
+     "n": 29,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-21"
+  },
+  "dana:farak:2026-12-18-0:2026-12-19-3": {
+   "id": "dana:farak:2026-12-18-0:2026-12-19-3",
+   "name": "Dana-farak-18Dec",
+   "title": "29 dana-farak | 18 Dec se | confusion",
+   "lines": [
+    "Pair: 18 Dec FB 29 + 19 Dec DS 93 (dana 10/01 ka farak).",
+    "Khelo: 29 39 92 93 (21 Dec ke DS tak, 8 game baaki).",
+    "Part 2 spot (series): 19 49 91 94 (khelna aap ki marzi)",
+    "Is box me ek se zyada pair ban gaye, game saaf nahi bana, confusion hai. Khelne se pehle apne anubhav se soch-vichar karo. Skip karna uchit ho sakta hai."
+   ],
+   "pattern": {
+    "id": "005",
+    "key": "dana",
+    "naam": "Dana-Farak"
+   },
+   "hits": [
+    {
+     "date": "2026-12-21",
+     "game": "GL",
+     "n": 29,
      "src": "manual"
     }
    ],
@@ -36458,6 +36602,10 @@
   },
   "2026-12-21:GB": {
    "n": 34,
+   "src": "manual"
+  },
+  "2026-12-21:GL": {
+   "n": 29,
    "src": "manual"
   }
  }
