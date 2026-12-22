@@ -3461,20 +3461,20 @@
     "key": "steps",
     "naam": "Puzzle-Steps"
    },
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "name": "Steps-05Oct-07Nov-12box",
-   "title": "12 box | 3 link | 3 mahine (05 Oct / 07 Nov / 12 Dec)",
+   "title": "12 box | 3 link | 3 mahine (05 Oct / 07 Nov / 16 Dec)",
    "lines": [
-    "Boundary 12 box (har step me barabar): Step 1 05 Oct se 16 Oct, Step 2 07 Nov se 18 Nov, Step 3 12 Dec se 23 Dec.",
+    "Boundary 12 box (har step me barabar): Step 1 05 Oct se 16 Oct, Step 2 07 Nov se 18 Nov, Step 3 16 Dec se 27 Dec.",
     "3 link (wahi number/palat, wahi jagah) Step 1 aur Step 2 me; Step 3 me USI BOX par 1 mila.",
-    "48/84: 23 Dec ke box me aana chahiye (box 12; design me GB, kisi bhi game me aaye to link bana).",
-    "Link box 5 -> box 7: 18 Dec ke box me number nahi aaya.",
-    "Indicator (laal): 47/74 har boundary me aaya (ek hi cell mark).",
+    "35/53: 27 Dec ke box me aana chahiye (box 12; design me GB, kisi bhi game me aaye to link bana).",
+    "79/97: 25 Dec ke box me aana chahiye (box 10; design me GB, kisi bhi game me aaye to link bana).",
+    "Indicator (laal): 01/10 har boundary me aaya (ek hi cell mark).",
     "Ye khoj hai, pakka pattern nahi: random data me bhi aise 3 link mil jate hai (patterns/007_puzzle_steps/README.md)."
    ],
    "strength": "info",
    "target": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "games": "aaj koi box nahi (aage)",
     "numbers": []
    }
@@ -3515,35 +3515,33 @@
   "steps:8:2026-10-02:2026-11-10": {
    "id": "steps:8:2026-10-02:2026-11-10",
    "first_seen": "2026-12-02",
-   "resolved_on": "2026-12-20",
-   "status": "fail",
+   "resolved_on": null,
+   "status": "aaj",
    "pattern": {
     "id": "007",
     "key": "steps",
     "naam": "Puzzle-Steps"
    },
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-23",
    "name": "Steps-02Oct-10Nov-8box",
-   "title": "8 box | 3 link | 3 mahine (02 Oct / 10 Nov / 13 Dec)",
+   "title": "8 box | 3 link | 3 mahine (02 Oct / 10 Nov / 19 Dec)",
    "lines": [
-    "Boundary 8 box (har step me barabar): Step 1 02 Oct se 09 Oct, Step 2 10 Nov se 17 Nov, Step 3 13 Dec se 20 Dec.",
-    "3 link (wahi number/palat, wahi jagah) Step 1 aur Step 2 me; Step 3 me USI BOX par 1 mila.",
-    "16/61: 20 Dec ke box me aana chahiye (box 8; design me GL, kisi bhi game me aaye to link bana).",
-    "Link box 2 -> box 4: 16 Dec ke box me number nahi aaya.",
-    "Indicator (laal): 05/50 har boundary me aaya (ek hi cell mark).",
-    "Ye khoj hai, pakka pattern nahi: random data me bhi aise 3 link mil jate hai (patterns/007_puzzle_steps/README.md).",
-    "List se hatne ke baad hisaab: 2026-12-20 ko number nahi aaya - FAIL"
+    "Boundary 8 box (har step me barabar): Step 1 02 Oct se 09 Oct, Step 2 10 Nov se 17 Nov, Step 3 06 Dec se 13 Dec (2 link ki copy bani), Step 4 19 Dec se 26 Dec.",
+    "3 link (wahi number/palat, wahi jagah) Step 1 aur Step 2 me; Step 4 me USI BOX par 1 mila.",
+    "89/98: AAJ 23 Dec ke box me aana chahiye (box 5; design me FB, kisi bhi game me aaye to link bana).",
+    "1 link ka pehla box abhi aage ki tarikh me (jamuni '?' box); jab pehla aaye to uska number/palat doosre box ke liye banega.",
+    "Indicator (laal): 36/63 har boundary me aaya (ek hi cell mark).",
+    "Ye khoj hai, pakka pattern nahi: random data me bhi aise 3 link mil jate hai (patterns/007_puzzle_steps/README.md)."
    ],
    "strength": "info",
    "target": {
-    "date": "2026-12-20",
-    "games": "GL",
+    "date": "2026-12-23",
+    "games": "FB",
     "numbers": [
-     16,
-     61
+     89,
+     98
     ]
-   },
-   "dropped": true
+   }
   },
   "steps:10:2026-10-01:2026-11-09": {
    "id": "steps:10:2026-10-01:2026-11-09",
@@ -3555,19 +3553,26 @@
     "key": "steps",
     "naam": "Puzzle-Steps"
    },
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "name": "Steps-01Oct-09Nov-10box",
-   "title": "10 box | 3 link | 3 mahine (01 Oct / 09 Nov / 13 Dec)",
+   "title": "10 box | 3 link | 3 mahine (01 Oct / 09 Nov / 18 Dec)",
    "lines": [
-    "Boundary 10 box (har step me barabar): Step 1 01 Oct se 10 Oct, Step 2 09 Nov se 18 Nov, Step 3 13 Dec se 22 Dec.",
-    "3 link (wahi number/palat, wahi jagah) Step 1 aur Step 2 me; Step 3 me USI BOX par 1 mila.",
-    "Link box 2 -> box 6: 18 Dec ke box me number nahi aaya (boundary me 20 Dec ko aaya, par box alag: copy me nahi gina).",
-    "Link box 3 -> box 5: 17 Dec ke box me number nahi aaya.",
-    "Indicator (laal): 05/50 har boundary me aaya (ek hi cell mark).",
+    "Boundary 10 box (har step me barabar): Step 1 01 Oct se 10 Oct, Step 2 09 Nov se 18 Nov, Step 3 05 Dec se 14 Dec (2 link ki copy bani), Step 4 18 Dec se 27 Dec.",
+    "3 link (wahi number/palat, wahi jagah) Step 1 aur Step 2 me; Step 4 me USI BOX par 1 mila.",
+    "89/98: AAJ 23 Dec ke box me aana chahiye (box 6; design me FB, kisi bhi game me aaye to link bana).",
+    "1 link ka pehla box abhi aage ki tarikh me (jamuni '?' box); jab pehla aaye to uska number/palat doosre box ke liye banega.",
+    "Indicator (laal): 36/63 har boundary me aaya (ek hi cell mark).",
     "Ye khoj hai, pakka pattern nahi: random data me bhi aise 3 link mil jate hai (patterns/007_puzzle_steps/README.md)."
    ],
    "strength": "info",
-   "target": null
+   "target": {
+    "date": "2026-12-23",
+    "games": "FB",
+    "numbers": [
+     89,
+     98
+    ]
+   }
   },
   "steps:12:2026-10-01:2026-11-09": {
    "id": "steps:12:2026-10-01:2026-11-09",
@@ -3579,19 +3584,26 @@
     "key": "steps",
     "naam": "Puzzle-Steps"
    },
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "name": "Steps-01Oct-09Nov-12box",
-   "title": "12 box | 3 link | 3 mahine (01 Oct / 09 Nov / 12 Dec)",
+   "title": "12 box | 3 link | 3 mahine (01 Oct / 09 Nov / 18 Dec)",
    "lines": [
-    "Boundary 12 box (har step me barabar): Step 1 01 Oct se 12 Oct, Step 2 09 Nov se 20 Nov, Step 3 12 Dec se 23 Dec.",
-    "3 link (wahi number/palat, wahi jagah) Step 1 aur Step 2 me; Step 3 me USI BOX par 1 mila.",
-    "Link box 3 -> box 5: 16 Dec ke box me number nahi aaya.",
-    "Link box 6 -> box 9: 20 Dec ke box me number nahi aaya.",
-    "Indicator (laal): 12/21 har boundary me aaya (ek hi cell mark).",
+    "Boundary 12 box (har step me barabar): Step 1 01 Oct se 12 Oct, Step 2 09 Nov se 20 Nov, Step 3 05 Dec se 16 Dec (2 link ki copy bani), Step 4 18 Dec se 29 Dec.",
+    "3 link (wahi number/palat, wahi jagah) Step 1 aur Step 2 me; Step 4 me USI BOX par 1 mila.",
+    "89/98: AAJ 23 Dec ke box me aana chahiye (box 6; design me FB, kisi bhi game me aaye to link bana).",
+    "1 link ka pehla box abhi aage ki tarikh me (jamuni '?' box); jab pehla aaye to uska number/palat doosre box ke liye banega.",
+    "Indicator (laal): 36/63 har boundary me aaya (ek hi cell mark).",
     "Ye khoj hai, pakka pattern nahi: random data me bhi aise 3 link mil jate hai (patterns/007_puzzle_steps/README.md)."
    ],
    "strength": "info",
-   "target": null
+   "target": {
+    "date": "2026-12-23",
+    "games": "FB",
+    "numbers": [
+     89,
+     98
+    ]
+   }
   },
   "steps:8:2026-10-09:2026-11-11": {
    "id": "steps:8:2026-10-09:2026-11-11",
@@ -5801,21 +5813,24 @@
     "key": "steps",
     "naam": "Puzzle-Steps"
    },
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "name": "Steps-20Oct-26Nov-12box",
    "title": "12 box | 3 link | 3 mahine (20 Oct / 26 Nov / 12 Dec)",
    "lines": [
     "Boundary 12 box (har step me barabar): Step 1 20 Oct se 01 Nov, Step 2 26 Nov se 08 Dec, Step 3 12 Dec se 23 Dec.",
     "3 link (wahi number/palat, wahi jagah) Step 1 aur Step 2 me; Step 3 me USI BOX par 2 mila.",
-    "13/31: 23 Dec ke box me aana chahiye (box 12; design me FB, kisi bhi game me aaye to link bana).",
+    "13/31: AAJ 23 Dec ke box me aana chahiye (box 12; design me FB, kisi bhi game me aaye to link bana).",
     "Indicator (laal): 33/33 har boundary me aaya (ek hi cell mark).",
     "Ye khoj hai, pakka pattern nahi: random data me bhi aise 3 link mil jate hai (patterns/007_puzzle_steps/README.md)."
    ],
    "strength": "info",
    "target": {
-    "date": "2026-12-22",
-    "games": "aaj koi box nahi (aage)",
-    "numbers": []
+    "date": "2026-12-23",
+    "games": "FB",
+    "numbers": [
+     13,
+     31
+    ]
    }
   },
   "family:14:seedha:2026-12-07": {
@@ -7528,7 +7543,7 @@
     "key": "steps",
     "naam": "Puzzle-Steps"
    },
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "name": "Steps-01Nov-06Dec-10box",
    "title": "10 box | 4 link | 3 mahine (01 Nov / 06 Dec / 16 Dec)",
    "lines": [
@@ -7536,16 +7551,19 @@
     "4 link (wahi number/palat, wahi jagah) Step 1 aur Step 2 me; Step 3 me USI BOX par 0 mila.",
     "29/92: 25 Dec ke box me aana chahiye (box 10; design me FB, kisi bhi game me aaye to link bana).",
     "89/98: 25 Dec ke box me aana chahiye (box 10; design me FB, kisi bhi game me aaye to link bana).",
+    "69/96: AAJ 23 Dec ke box me aana chahiye (box 8; design me DS, kisi bhi game me aaye to link bana).",
     "Link box 2 -> box 4: 19 Dec ke box me number nahi aaya (boundary me 18 Dec ko aaya, par box alag: copy me nahi gina).",
-    "1 link ka pehla box abhi aage ki tarikh me (jamuni '?' box); jab pehla aaye to uska number/palat doosre box ke liye banega.",
     "Indicator (laal): 16/61 har boundary me aaya (ek hi cell mark).",
     "Ye khoj hai, pakka pattern nahi: random data me bhi aise 3 link mil jate hai (patterns/007_puzzle_steps/README.md)."
    ],
    "strength": "info",
    "target": {
-    "date": "2026-12-22",
-    "games": "aaj koi box nahi (aage)",
-    "numbers": []
+    "date": "2026-12-23",
+    "games": "DS",
+    "numbers": [
+     69,
+     96
+    ]
    }
   },
   "steps:12:2026-10-02:2026-11-10": {
@@ -7762,8 +7780,8 @@
   "steps:10:2026-10-17:2026-11-23": {
    "id": "steps:10:2026-10-17:2026-11-23",
    "first_seen": "2026-12-18",
-   "resolved_on": null,
-   "status": "aaj",
+   "resolved_on": "2026-12-22",
+   "status": "hata",
    "pattern": {
     "id": "007",
     "key": "steps",
@@ -7778,16 +7796,18 @@
     "Link box 1 -> box 4: 16 Dec ke box me number nahi aaya (boundary me 17 Dec ko aaya, par box alag: copy me nahi gina).",
     "Link box 5 -> box 9: 21 Dec ke box me number nahi aaya.",
     "Indicator (laal): 33/33 har boundary me aaya (ek hi cell mark).",
-    "Ye khoj hai, pakka pattern nahi: random data me bhi aise 3 link mil jate hai (patterns/007_puzzle_steps/README.md)."
+    "Ye khoj hai, pakka pattern nahi: random data me bhi aise 3 link mil jate hai (patterns/007_puzzle_steps/README.md).",
+    "Ye design aaj ki list me nahi raha aur uska koi beeta andaza nahi tha: na pass, na fail."
    ],
    "strength": "info",
-   "target": null
+   "target": null,
+   "dropped": true
   },
   "steps:12:2026-10-15:2026-11-21": {
    "id": "steps:12:2026-10-15:2026-11-21",
    "first_seen": "2026-12-18",
-   "resolved_on": null,
-   "status": "aaj",
+   "resolved_on": "2026-12-22",
+   "status": "hata",
    "pattern": {
     "id": "007",
     "key": "steps",
@@ -7802,10 +7822,12 @@
     "Link box 3 -> box 6: 16 Dec ke box me number nahi aaya (boundary me 17 Dec ko aaya, par box alag: copy me nahi gina).",
     "Link box 7 -> box 11: 21 Dec ke box me number nahi aaya.",
     "Indicator (laal): 33/33 har boundary me aaya (ek hi cell mark).",
-    "Ye khoj hai, pakka pattern nahi: random data me bhi aise 3 link mil jate hai (patterns/007_puzzle_steps/README.md)."
+    "Ye khoj hai, pakka pattern nahi: random data me bhi aise 3 link mil jate hai (patterns/007_puzzle_steps/README.md).",
+    "Ye design aaj ki list me nahi raha aur uska koi beeta andaza nahi tha: na pass, na fail."
    ],
    "strength": "info",
-   "target": null
+   "target": null,
+   "dropped": true
   },
   "family:24:ulta:2026-12-15": {
    "id": "family:24:ulta:2026-12-15",
@@ -8075,7 +8097,7 @@
     "key": "steps",
     "naam": "Puzzle-Steps"
    },
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "name": "Steps-01Nov-06Dec-12box",
    "title": "12 box | 5 link | 3 mahine (01 Nov / 06 Dec / 18 Dec)",
    "lines": [
@@ -8090,7 +8112,7 @@
    ],
    "strength": "info",
    "target": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "games": "aaj koi box nahi (aage)",
     "numbers": []
    }
@@ -8098,28 +8120,26 @@
   "steps:12:2026-10-16:2026-11-22": {
    "id": "steps:12:2026-10-16:2026-11-22",
    "first_seen": "2026-12-19",
-   "resolved_on": "2026-12-21",
-   "status": "hata",
+   "resolved_on": null,
+   "status": "aaj",
    "pattern": {
     "id": "007",
     "key": "steps",
     "naam": "Puzzle-Steps"
    },
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "name": "Steps-16Oct-22Nov-12box",
-   "title": "12 box | 3 link | 3 mahine (16 Oct / 22 Nov / 10 Dec)",
+   "title": "12 box | 3 link | 3 mahine (16 Oct / 22 Nov / 12 Dec)",
    "lines": [
-    "Boundary 12 box (har step me barabar): Step 1 16 Oct se 27 Oct, Step 2 22 Nov se 04 Dec, Step 3 10 Dec se 21 Dec.",
+    "Boundary 12 box (har step me barabar): Step 1 16 Oct se 27 Oct, Step 2 22 Nov se 04 Dec, Step 3 12 Dec se 23 Dec.",
     "3 link (wahi number/palat, wahi jagah) Step 1 aur Step 2 me; Step 3 me USI BOX par 1 mila.",
-    "Link box 2 -> box 5: 14 Dec ke box me number nahi aaya.",
-    "Link box 6 -> box 10: 19 Dec ke box me number nahi aaya.",
+    "Link box 2 -> box 5: 16 Dec ke box me number nahi aaya (boundary me 17 Dec ko aaya, par box alag: copy me nahi gina).",
+    "Link box 6 -> box 10: 21 Dec ke box me number nahi aaya.",
     "Indicator (laal): 33/33 har boundary me aaya (ek hi cell mark).",
-    "Ye khoj hai, pakka pattern nahi: random data me bhi aise 3 link mil jate hai (patterns/007_puzzle_steps/README.md).",
-    "Ye design aaj ki list me nahi raha aur uska koi beeta andaza nahi tha: na pass, na fail."
+    "Ye khoj hai, pakka pattern nahi: random data me bhi aise 3 link mil jate hai (patterns/007_puzzle_steps/README.md)."
    ],
    "strength": "info",
-   "target": null,
-   "dropped": true
+   "target": null
   },
   "family:2:seedha:2026-12-16": {
    "id": "family:2:seedha:2026-12-16",
@@ -8154,7 +8174,7 @@
     "key": "dana",
     "naam": "Dana-Farak"
    },
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "name": "Dana-same-18Dec",
    "title": "03 dana-farak | 18 Dec se",
    "lines": [
@@ -8210,7 +8230,7 @@
     "key": "dana",
     "naam": "Dana-Farak"
    },
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "name": "Dana-same-17Dec",
    "title": "03 dana-farak | 17 Dec se | confusion",
    "lines": [
@@ -8326,7 +8346,7 @@
     "key": "dana",
     "naam": "Dana-Farak"
    },
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "name": "Dana-gap-17Dec",
    "title": "15 dana-farak | 17 Dec se | confusion",
    "lines": [
@@ -8349,7 +8369,7 @@
     "key": "dana",
     "naam": "Dana-Farak"
    },
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "name": "Dana-same-17Dec",
    "title": "03 dana-farak | 17 Dec se",
    "lines": [
@@ -8371,7 +8391,7 @@
     "key": "copy",
     "naam": "Jodi-Copy"
    },
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "name": "Copy-Lomdi-69",
    "title": "ulta | GB me 61 aur 60 (17 Dec se)",
    "lines": [
@@ -8391,7 +8411,7 @@
     "key": "copy",
     "naam": "Jodi-Copy"
    },
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "name": "Copy-Suraj-17",
    "title": "ulta | GL me 99 aur 89 (17 Dec se)",
    "lines": [
@@ -8411,7 +8431,7 @@
     "key": "family",
     "naam": "Family"
    },
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "name": "Family-Badal-11",
    "title": "24 rashi | seedha | 17 Dec se",
    "lines": [
@@ -8434,7 +8454,7 @@
     "key": "dana",
     "naam": "Dana-Farak"
    },
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "name": "Dana-gap-19Dec",
    "title": "79 dana-farak | 19 Dec se",
    "lines": [
@@ -8456,7 +8476,7 @@
     "key": "dana",
     "naam": "Dana-Farak"
    },
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "name": "Dana-farak-18Dec",
    "title": "29 dana-farak | 18 Dec se",
    "lines": [
@@ -8479,7 +8499,7 @@
     "key": "dana",
     "naam": "Dana-Farak"
    },
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "name": "Dana-gap-18Dec",
    "title": "04 dana-farak | 18 Dec se",
    "lines": [
@@ -8501,7 +8521,7 @@
     "key": "dana",
     "naam": "Dana-Farak"
    },
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "name": "Dana-farak-17Dec",
    "title": "06 dana-farak | 17 Dec se | confusion",
    "lines": [
@@ -8525,7 +8545,7 @@
     "key": "dana",
     "naam": "Dana-Farak"
    },
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "name": "Dana-farak-17Dec",
    "title": "89 dana-farak | 17 Dec se | confusion",
    "lines": [
@@ -8549,7 +8569,7 @@
     "key": "dana",
     "naam": "Dana-Farak"
    },
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "name": "Dana-farak-17Dec",
    "title": "29 dana-farak | 17 Dec se | confusion",
    "lines": [
@@ -8573,7 +8593,7 @@
     "key": "dana",
     "naam": "Dana-Farak"
    },
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "name": "Dana-farak-18Dec",
    "title": "29 dana-farak | 18 Dec se | confusion",
    "lines": [
@@ -8597,7 +8617,7 @@
     "key": "family",
     "naam": "Family"
    },
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "name": "Family-Bakri-41",
    "title": "14 rashi | seedha | 18 Dec se",
    "lines": [
@@ -8620,7 +8640,7 @@
     "key": "family",
     "naam": "Family"
    },
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "name": "Family-Chakor-95",
    "title": "14 rashi | ulta | 18 Dec se",
    "lines": [
@@ -8636,34 +8656,24 @@
   "dana:same:2026-12-19-0:2026-12-20-1": {
    "id": "dana:same:2026-12-19-0:2026-12-20-1",
    "first_seen": "2026-12-21",
-   "resolved_on": null,
-   "status": "aaj",
+   "resolved_on": "2026-12-22",
+   "status": "pass",
    "pattern": {
     "id": "005",
     "key": "dana",
     "naam": "Dana-Farak"
    },
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "name": "Dana-same-19Dec",
    "title": "07 dana-farak | 19 Dec se",
    "lines": [
     "Pair: 19 Dec FB 96 + 20 Dec GB 96 (ek hi number do baar).",
-    "Khelo: 07 59 69 70 95 96 (22 Dec ke DS tak, 10 game baaki)."
+    "Khelo: 07 59 69 70 95 96 (22 Dec ke DS tak, 10 game baaki).",
+    "PASS: 22 Dec GB 96"
    ],
    "strength": "info",
    "ambiguous": false,
-   "target": {
-    "date": "2026-12-22",
-    "games": "baaki game, 22 Dec DS tak",
-    "numbers": [
-     7,
-     59,
-     69,
-     70,
-     95,
-     96
-    ]
-   }
+   "target": null
   },
   "dana:gap:2026-12-17-1:2026-12-20-2": {
    "id": "dana:gap:2026-12-17-1:2026-12-20-2",
@@ -8675,7 +8685,7 @@
     "key": "dana",
     "naam": "Dana-Farak"
    },
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "name": "Dana-gap-17Dec",
    "title": "17 dana-farak | 17 Dec se | confusion",
    "lines": [
@@ -8698,7 +8708,7 @@
     "key": "dana",
     "naam": "Dana-Farak"
    },
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "name": "Dana-gap-17Dec",
    "title": "35 dana-farak | 17 Dec se | confusion",
    "lines": [
@@ -8714,134 +8724,91 @@
   "copy:ulta:0:2026-12-19": {
    "id": "copy:ulta:0:2026-12-19",
    "first_seen": "2026-12-22",
-   "resolved_on": null,
-   "status": "aaj",
+   "resolved_on": "2026-12-22",
+   "status": "pass",
    "pattern": {
     "id": "001",
     "key": "copy",
     "naam": "Jodi-Copy"
    },
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "name": "Copy-Suraj-84",
    "title": "ulta | FB me 96 aur 79 (19 Dec se)",
    "lines": [
     "Set (4 jodi): 69 79 96 97 (dono number + palat)",
-    "Aaj 22 Dec (din 4): is set ka koi number kisi bhi game me aaye to PASS."
+    "Din 4 (22 Dec): GB 96 - PASS"
    ],
    "strength": "info",
-   "target": {
-    "date": "2026-12-22",
-    "games": "FB GB GL DS (chaaron)",
-    "numbers": [
-     69,
-     79,
-     96,
-     97
-    ]
-   }
+   "target": null
   },
   "family:14:seedha:2026-12-19": {
    "id": "family:14:seedha:2026-12-19",
    "first_seen": "2026-12-22",
-   "resolved_on": null,
-   "status": "aaj",
+   "resolved_on": "2026-12-22",
+   "status": "pass",
    "pattern": {
     "id": "003",
     "key": "family",
     "naam": "Family"
    },
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "name": "Family-Sarus-57",
    "title": "14 rashi | seedha | 19 Dec se",
    "lines": [
     "Step 1 (19 Dec): FB 96. Step 2 (20 Dec): GB 96.",
     "Family 14 rashi: 14 19 41 46 64 69 91 96",
     "location (zyada paise): FB, GB | baaki halka",
-    "Aaj 22 Dec (3rd step): family ka koi bhi number kisi bhi game me aaye to PASS. Paper: har number 10 Rs, location par 20 Rs."
+    "3rd step (22 Dec): FB 19, GB 96 - PASS (with location)"
    ],
    "strength": "info",
    "ambiguous": false,
-   "target": {
-    "date": "2026-12-22",
-    "games": "FB, GB zyada",
-    "numbers": [
-     14,
-     19,
-     41,
-     46,
-     64,
-     69,
-     91,
-     96
-    ]
-   }
+   "target": null
   },
   "family:34:ulta:2026-12-19": {
    "id": "family:34:ulta:2026-12-19",
    "first_seen": "2026-12-22",
-   "resolved_on": null,
-   "status": "aaj",
+   "resolved_on": "2026-12-22",
+   "status": "fail",
    "pattern": {
     "id": "003",
     "key": "family",
     "naam": "Family"
    },
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "name": "Family-Ghariyal-86",
    "title": "34 rashi | ulta | 19 Dec se",
    "lines": [
     "Step 1 (19 Dec): GL 89, DS 93. Step 2 (21 Dec): GB 34.",
     "Family 34 rashi: 34 39 43 48 84 89 93 98",
     "ek se zyada jagah ban raha hai, location aap tay karo",
-    "Aaj 22 Dec (3rd step): family ka koi bhi number kisi bhi game me aaye to PASS. Paper: har number 10 Rs, location par 20 Rs."
+    "3rd step (22 Dec): family ka koi number nahi aaya - FAIL"
    ],
    "strength": "info",
    "ambiguous": true,
-   "target": {
-    "date": "2026-12-22",
-    "games": "chaaron (aap tay karo)",
-    "numbers": [
-     34,
-     39,
-     43,
-     48,
-     84,
-     89,
-     93,
-     98
-    ]
-   }
+   "target": null
   },
   "dana:farak:2026-12-20-1:2026-12-21-0": {
    "id": "dana:farak:2026-12-20-1:2026-12-21-0",
    "first_seen": "2026-12-22",
-   "resolved_on": null,
-   "status": "aaj",
+   "resolved_on": "2026-12-22",
+   "status": "pass",
    "pattern": {
     "id": "005",
     "key": "dana",
     "naam": "Dana-Farak"
    },
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "name": "Dana-farak-20Dec",
    "title": "69 dana-farak | 20 Dec se",
    "lines": [
     "Pair: 20 Dec GB 96 + 21 Dec FB 79 (dana 10/01 ka farak).",
     "Khelo: 69 79 96 97 (23 Dec ke DS tak, 11 game baaki).",
-    "Part 2 spot (series): 59 89 95 98 (khelna aap ki marzi)"
+    "Part 2 spot (series): 59 89 95 98 (khelna aap ki marzi)",
+    "PASS: 22 Dec GB 96"
    ],
    "strength": "info",
    "ambiguous": false,
-   "target": {
-    "date": "2026-12-22",
-    "games": "baaki game, 23 Dec DS tak",
-    "numbers": [
-     69,
-     79,
-     96,
-     97
-    ]
-   }
+   "target": null
   },
   "dana:gap:2026-12-20-2:2026-12-21-0": {
    "id": "dana:gap:2026-12-20-2:2026-12-21-0",
@@ -8853,7 +8820,7 @@
     "key": "dana",
     "naam": "Dana-Farak"
    },
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "name": "Dana-gap-20Dec",
    "title": "08 dana-farak | 20 Dec se",
    "lines": [
@@ -8863,7 +8830,7 @@
    "strength": "info",
    "ambiguous": false,
    "target": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "games": "baaki game, 23 Dec DS tak",
     "numbers": [
      8,
@@ -8881,7 +8848,7 @@
     "key": "dana",
     "naam": "Dana-Farak"
    },
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "name": "Dana-gap-20Dec",
    "title": "35 dana-farak | 20 Dec se",
    "lines": [
@@ -8891,7 +8858,7 @@
    "strength": "info",
    "ambiguous": false,
    "target": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "games": "baaki game, 23 Dec DS tak",
     "numbers": [
      35,
@@ -8902,94 +8869,72 @@
   "dana:gap:2026-12-20-2:2026-12-21-3": {
    "id": "dana:gap:2026-12-20-2:2026-12-21-3",
    "first_seen": "2026-12-22",
-   "resolved_on": null,
-   "status": "aaj",
+   "resolved_on": "2026-12-22",
+   "status": "pass",
    "pattern": {
     "id": "005",
     "key": "dana",
     "naam": "Dana-Farak"
    },
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "name": "Dana-gap-20Dec",
    "title": "19 dana-farak | 20 Dec se",
    "lines": [
     "Pair: 20 Dec GL 18 + 21 Dec DS 20 (beech ka number gayab).",
-    "Khelo: 19 91 (23 Dec ke DS tak, 8 game baaki)."
+    "Khelo: 19 91 (23 Dec ke DS tak, 8 game baaki).",
+    "PASS: 22 Dec FB 19"
    ],
    "strength": "info",
    "ambiguous": false,
-   "target": {
-    "date": "2026-12-22",
-    "games": "baaki game, 23 Dec DS tak",
-    "numbers": [
-     19,
-     91
-    ]
-   }
+   "target": null
   },
   "dana:farak:2026-12-19-0:2026-12-21-0": {
    "id": "dana:farak:2026-12-19-0:2026-12-21-0",
    "first_seen": "2026-12-22",
-   "resolved_on": null,
-   "status": "aaj",
+   "resolved_on": "2026-12-22",
+   "status": "pass",
    "pattern": {
     "id": "005",
     "key": "dana",
     "naam": "Dana-Farak"
    },
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "name": "Dana-farak-19Dec",
    "title": "69 dana-farak | 19 Dec se | confusion",
    "lines": [
     "Pair: 19 Dec FB 96 + 21 Dec FB 79 (dana 10/01 ka farak).",
     "Khelo: 69 79 96 97 (22 Dec ke DS tak, 7 game baaki).",
     "Part 2 spot (series): 59 89 95 98 (khelna aap ki marzi)",
-    "Is box me ek se zyada pair ban gaye, game saaf nahi bana, confusion hai. Khelne se pehle apne anubhav se soch-vichar karo. Skip karna uchit ho sakta hai."
+    "Is box me ek se zyada pair ban gaye, game saaf nahi bana, confusion hai. Khelne se pehle apne anubhav se soch-vichar karo. Skip karna uchit ho sakta hai.",
+    "PASS: 22 Dec GB 96"
    ],
    "strength": "info",
    "ambiguous": true,
-   "target": {
-    "date": "2026-12-22",
-    "games": "baaki game, 22 Dec DS tak",
-    "numbers": [
-     69,
-     79,
-     96,
-     97
-    ]
-   }
+   "target": null
   },
   "dana:farak:2026-12-19-2:2026-12-21-0": {
    "id": "dana:farak:2026-12-19-2:2026-12-21-0",
    "first_seen": "2026-12-22",
-   "resolved_on": null,
-   "status": "aaj",
+   "resolved_on": "2026-12-22",
+   "status": "pass",
    "pattern": {
     "id": "005",
     "key": "dana",
     "naam": "Dana-Farak"
    },
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "name": "Dana-farak-19Dec",
    "title": "79 dana-farak | 19 Dec se | confusion",
    "lines": [
     "Pair: 19 Dec GL 89 + 21 Dec FB 79 (dana 10/01 ka farak).",
     "Khelo: 79 89 97 98 (22 Dec ke DS tak, 7 game baaki).",
     "Part 2 spot (series): 69 96 99 (khelna aap ki marzi)",
-    "Is box me ek se zyada pair ban gaye, game saaf nahi bana, confusion hai. Khelne se pehle apne anubhav se soch-vichar karo. Skip karna uchit ho sakta hai."
+    "Is box me ek se zyada pair ban gaye, game saaf nahi bana, confusion hai. Khelne se pehle apne anubhav se soch-vichar karo. Skip karna uchit ho sakta hai.",
+    "Series ka number aaya: 22 Dec GB 96 (part 2 pass)"
    ],
    "strength": "info",
    "ambiguous": true,
-   "target": {
-    "date": "2026-12-22",
-    "games": "baaki game, 22 Dec DS tak",
-    "numbers": [
-     79,
-     89,
-     97,
-     98
-    ]
-   }
+   "target": null
   },
   "dana:gap:2026-12-20-0:2026-12-21-1": {
    "id": "dana:gap:2026-12-20-0:2026-12-21-1",
@@ -9001,7 +8946,7 @@
     "key": "dana",
     "naam": "Dana-Farak"
    },
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "name": "Dana-gap-20Dec",
    "title": "44 dana-farak | 20 Dec se | confusion",
    "lines": [
@@ -9012,7 +8957,7 @@
    "strength": "info",
    "ambiguous": true,
    "target": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "games": "baaki game, 23 Dec DS tak",
     "numbers": [
      44
@@ -9022,34 +8967,26 @@
   "dana:farak:2026-12-19-3:2026-12-21-2": {
    "id": "dana:farak:2026-12-19-3:2026-12-21-2",
    "first_seen": "2026-12-22",
-   "resolved_on": null,
-   "status": "aaj",
+   "resolved_on": "2026-12-22",
+   "status": "pass",
    "pattern": {
     "id": "005",
     "key": "dana",
     "naam": "Dana-Farak"
    },
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "name": "Dana-farak-19Dec",
    "title": "29 dana-farak | 19 Dec se | confusion",
    "lines": [
     "Pair: 19 Dec DS 93 + 21 Dec GL 29 (dana 10/01 ka farak).",
     "Khelo: 29 39 92 93 (22 Dec ke DS tak, 5 game baaki).",
     "Part 2 spot (series): 19 49 91 94 (khelna aap ki marzi)",
-    "Is box me ek se zyada pair ban gaye, game saaf nahi bana, confusion hai. Khelne se pehle apne anubhav se soch-vichar karo. Skip karna uchit ho sakta hai."
+    "Is box me ek se zyada pair ban gaye, game saaf nahi bana, confusion hai. Khelne se pehle apne anubhav se soch-vichar karo. Skip karna uchit ho sakta hai.",
+    "Series ka number aaya: 22 Dec FB 19 (part 2 pass)"
    ],
    "strength": "info",
    "ambiguous": true,
-   "target": {
-    "date": "2026-12-22",
-    "games": "baaki game, 22 Dec DS tak",
-    "numbers": [
-     29,
-     39,
-     92,
-     93
-    ]
-   }
+   "target": null
   },
   "dana:same:2026-12-18-0:2026-12-21-2": {
    "id": "dana:same:2026-12-18-0:2026-12-21-2",
@@ -9061,7 +8998,7 @@
     "key": "dana",
     "naam": "Dana-Farak"
    },
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "name": "Dana-same-18Dec",
    "title": "03 dana-farak | 18 Dec se | confusion",
    "lines": [
@@ -9084,7 +9021,7 @@
     "key": "dana",
     "naam": "Dana-Farak"
    },
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "name": "Dana-farak-18Dec",
    "title": "33 dana-farak | 18 Dec se | confusion",
    "lines": [
@@ -9108,12 +9045,397 @@
     "key": "dana",
     "naam": "Dana-Farak"
    },
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "name": "Dana-gap-18Dec",
    "title": "24 dana-farak | 18 Dec se | confusion",
    "lines": [
     "Pair: 18 Dec DS 41 + 21 Dec GB 34 (beech ka number gayab).",
     "Khelo: 24 42 (21 Dec ke DS tak, 2 game baaki).",
+    "Is box me ek se zyada pair ban gaye, game saaf nahi bana, confusion hai. Khelne se pehle apne anubhav se soch-vichar karo. Skip karna uchit ho sakta hai.",
+    "FAIL: box poora, koi number nahi aaya"
+   ],
+   "strength": "info",
+   "ambiguous": true,
+   "target": null
+  },
+  "family:13:ulta:2026-12-20": {
+   "id": "family:13:ulta:2026-12-20",
+   "first_seen": "2026-12-23",
+   "resolved_on": null,
+   "status": "aaj",
+   "pattern": {
+    "id": "003",
+    "key": "family",
+    "naam": "Family"
+   },
+   "last_seen": "2026-12-23",
+   "name": "Family-Bijli-72",
+   "title": "13 rashi | ulta | 20 Dec se",
+   "lines": [
+    "Step 1 (20 Dec): GL 18, DS 63. Step 2 (22 Dec): GL 13.",
+    "Family 13 rashi: 13 18 31 36 63 68 81 86",
+    "ek se zyada jagah ban raha hai, location aap tay karo",
+    "Aaj 23 Dec (3rd step): family ka koi bhi number kisi bhi game me aaye to PASS. Paper: har number 10 Rs, location par 20 Rs."
+   ],
+   "strength": "info",
+   "ambiguous": true,
+   "target": {
+    "date": "2026-12-23",
+    "games": "chaaron (aap tay karo)",
+    "numbers": [
+     13,
+     18,
+     31,
+     36,
+     63,
+     68,
+     81,
+     86
+    ]
+   }
+  },
+  "family:14:ulta:2026-12-20": {
+   "id": "family:14:ulta:2026-12-20",
+   "first_seen": "2026-12-23",
+   "resolved_on": null,
+   "status": "aaj",
+   "pattern": {
+    "id": "003",
+    "key": "family",
+    "naam": "Family"
+   },
+   "last_seen": "2026-12-23",
+   "name": "Family-Cheel-96",
+   "title": "14 rashi | ulta | 20 Dec se",
+   "lines": [
+    "Step 1 (20 Dec): GB 96. Step 2 (22 Dec): FB 19, GB 96.",
+    "Family 14 rashi: 14 19 41 46 64 69 91 96",
+    "ek se zyada jagah ban raha hai, location aap tay karo",
+    "Aaj 23 Dec (3rd step): family ka koi bhi number kisi bhi game me aaye to PASS. Paper: har number 10 Rs, location par 20 Rs."
+   ],
+   "strength": "info",
+   "ambiguous": true,
+   "target": {
+    "date": "2026-12-23",
+    "games": "chaaron (aap tay karo)",
+    "numbers": [
+     14,
+     19,
+     41,
+     46,
+     64,
+     69,
+     91,
+     96
+    ]
+   }
+  },
+  "dana:farak:2026-12-21-3:2026-12-22-0": {
+   "id": "dana:farak:2026-12-21-3:2026-12-22-0",
+   "first_seen": "2026-12-23",
+   "resolved_on": null,
+   "status": "aaj",
+   "pattern": {
+    "id": "005",
+    "key": "dana",
+    "naam": "Dana-Farak"
+   },
+   "last_seen": "2026-12-23",
+   "name": "Dana-farak-21Dec",
+   "title": "02 dana-farak | 21 Dec se",
+   "lines": [
+    "Pair: 21 Dec DS 20 + 22 Dec FB 19 (dana 10/01 ka farak).",
+    "Khelo: 02 19 20 91 (24 Dec ke DS tak, 11 game baaki).",
+    "Part 2 spot (series): 12 18 21 81 (khelna aap ki marzi)"
+   ],
+   "strength": "info",
+   "ambiguous": false,
+   "target": {
+    "date": "2026-12-23",
+    "games": "baaki game, 24 Dec DS tak",
+    "numbers": [
+     2,
+     19,
+     20,
+     91
+    ]
+   }
+  },
+  "dana:farak:2026-12-20-2:2026-12-22-0": {
+   "id": "dana:farak:2026-12-20-2:2026-12-22-0",
+   "first_seen": "2026-12-23",
+   "resolved_on": null,
+   "status": "aaj",
+   "pattern": {
+    "id": "005",
+    "key": "dana",
+    "naam": "Dana-Farak"
+   },
+   "last_seen": "2026-12-23",
+   "name": "Dana-farak-20Dec",
+   "title": "18 dana-farak | 20 Dec se | confusion",
+   "lines": [
+    "Pair: 20 Dec GL 18 + 22 Dec FB 19 (dana 10/01 ka farak).",
+    "Khelo: 18 19 81 91 (23 Dec ke DS tak, 7 game baaki).",
+    "Part 2 spot (series): 02 17 20 71 (khelna aap ki marzi)",
+    "Is box me ek se zyada pair ban gaye, game saaf nahi bana, confusion hai. Khelne se pehle apne anubhav se soch-vichar karo. Skip karna uchit ho sakta hai."
+   ],
+   "strength": "info",
+   "ambiguous": true,
+   "target": {
+    "date": "2026-12-23",
+    "games": "baaki game, 23 Dec DS tak",
+    "numbers": [
+     18,
+     19,
+     81,
+     91
+    ]
+   }
+  },
+  "dana:farak:2026-12-21-2:2026-12-22-0": {
+   "id": "dana:farak:2026-12-21-2:2026-12-22-0",
+   "first_seen": "2026-12-23",
+   "resolved_on": null,
+   "status": "aaj",
+   "pattern": {
+    "id": "005",
+    "key": "dana",
+    "naam": "Dana-Farak"
+   },
+   "last_seen": "2026-12-23",
+   "name": "Dana-farak-21Dec",
+   "title": "19 dana-farak | 21 Dec se | confusion",
+   "lines": [
+    "Pair: 21 Dec GL 29 + 22 Dec FB 19 (dana 10/01 ka farak).",
+    "Khelo: 19 29 91 92 (24 Dec ke DS tak, 11 game baaki).",
+    "Part 2 spot (series): 09 39 90 93 (khelna aap ki marzi)",
+    "Is box me ek se zyada pair ban gaye, game saaf nahi bana, confusion hai. Khelne se pehle apne anubhav se soch-vichar karo. Skip karna uchit ho sakta hai."
+   ],
+   "strength": "info",
+   "ambiguous": true,
+   "target": {
+    "date": "2026-12-23",
+    "games": "baaki game, 24 Dec DS tak",
+    "numbers": [
+     19,
+     29,
+     91,
+     92
+    ]
+   }
+  },
+  "dana:same:2026-12-20-1:2026-12-22-1": {
+   "id": "dana:same:2026-12-20-1:2026-12-22-1",
+   "first_seen": "2026-12-23",
+   "resolved_on": null,
+   "status": "aaj",
+   "pattern": {
+    "id": "005",
+    "key": "dana",
+    "naam": "Dana-Farak"
+   },
+   "last_seen": "2026-12-23",
+   "name": "Dana-same-20Dec",
+   "title": "07 dana-farak | 20 Dec se | confusion",
+   "lines": [
+    "Pair: 20 Dec GB 96 + 22 Dec GB 96 (ek hi number do baar).",
+    "Khelo: 07 59 69 70 95 96 (23 Dec ke DS tak, 6 game baaki).",
+    "Is box me ek se zyada pair ban gaye, game saaf nahi bana, confusion hai. Khelne se pehle apne anubhav se soch-vichar karo. Skip karna uchit ho sakta hai."
+   ],
+   "strength": "info",
+   "ambiguous": true,
+   "target": {
+    "date": "2026-12-23",
+    "games": "baaki game, 23 Dec DS tak",
+    "numbers": [
+     7,
+     59,
+     69,
+     70,
+     95,
+     96
+    ]
+   }
+  },
+  "dana:farak:2026-12-21-0:2026-12-22-1": {
+   "id": "dana:farak:2026-12-21-0:2026-12-22-1",
+   "first_seen": "2026-12-23",
+   "resolved_on": null,
+   "status": "aaj",
+   "pattern": {
+    "id": "005",
+    "key": "dana",
+    "naam": "Dana-Farak"
+   },
+   "last_seen": "2026-12-23",
+   "name": "Dana-farak-21Dec",
+   "title": "69 dana-farak | 21 Dec se | confusion",
+   "lines": [
+    "Pair: 21 Dec FB 79 + 22 Dec GB 96 (dana 10/01 ka farak).",
+    "Khelo: 69 79 96 97 (24 Dec ke DS tak, 10 game baaki).",
+    "Part 2 spot (series): 59 89 95 98 (khelna aap ki marzi)",
+    "Is box me ek se zyada pair ban gaye, game saaf nahi bana, confusion hai. Khelne se pehle apne anubhav se soch-vichar karo. Skip karna uchit ho sakta hai."
+   ],
+   "strength": "info",
+   "ambiguous": true,
+   "target": {
+    "date": "2026-12-23",
+    "games": "baaki game, 24 Dec DS tak",
+    "numbers": [
+     69,
+     79,
+     96,
+     97
+    ]
+   }
+  },
+  "dana:gap:2026-12-21-2:2026-12-22-2": {
+   "id": "dana:gap:2026-12-21-2:2026-12-22-2",
+   "first_seen": "2026-12-23",
+   "resolved_on": null,
+   "status": "aaj",
+   "pattern": {
+    "id": "005",
+    "key": "dana",
+    "naam": "Dana-Farak"
+   },
+   "last_seen": "2026-12-23",
+   "name": "Dana-gap-21Dec",
+   "title": "03 dana-farak | 21 Dec se | confusion",
+   "lines": [
+    "Pair: 21 Dec GL 29 + 22 Dec GL 13 (beech ka number gayab).",
+    "Khelo: 03 30 (24 Dec ke DS tak, 9 game baaki).",
+    "Is box me ek se zyada pair ban gaye, game saaf nahi bana, confusion hai. Khelne se pehle apne anubhav se soch-vichar karo. Skip karna uchit ho sakta hai."
+   ],
+   "strength": "info",
+   "ambiguous": true,
+   "target": {
+    "date": "2026-12-23",
+    "games": "baaki game, 24 Dec DS tak",
+    "numbers": [
+     3,
+     30
+    ]
+   }
+  },
+  "dana:farak:2026-12-21-3:2026-12-22-3": {
+   "id": "dana:farak:2026-12-21-3:2026-12-22-3",
+   "first_seen": "2026-12-23",
+   "resolved_on": null,
+   "status": "aaj",
+   "pattern": {
+    "id": "005",
+    "key": "dana",
+    "naam": "Dana-Farak"
+   },
+   "last_seen": "2026-12-23",
+   "name": "Dana-farak-21Dec",
+   "title": "01 dana-farak | 21 Dec se | confusion",
+   "lines": [
+    "Pair: 21 Dec DS 20 + 22 Dec DS 10 (dana 10/01 ka farak).",
+    "Khelo: 01 02 10 20 (24 Dec ke DS tak, 8 game baaki).",
+    "Part 2 spot (series): 00 03 30 (khelna aap ki marzi)",
+    "Is box me ek se zyada pair ban gaye, game saaf nahi bana, confusion hai. Khelne se pehle apne anubhav se soch-vichar karo. Skip karna uchit ho sakta hai."
+   ],
+   "strength": "info",
+   "ambiguous": true,
+   "target": {
+    "date": "2026-12-23",
+    "games": "baaki game, 24 Dec DS tak",
+    "numbers": [
+     1,
+     2,
+     10,
+     20
+    ]
+   }
+  },
+  "dana:same:2026-12-19-0:2026-12-22-1": {
+   "id": "dana:same:2026-12-19-0:2026-12-22-1",
+   "first_seen": "2026-12-22",
+   "resolved_on": "2026-12-22",
+   "status": "fail",
+   "pattern": {
+    "id": "005",
+    "key": "dana",
+    "naam": "Dana-Farak"
+   },
+   "last_seen": "2026-12-23",
+   "name": "Dana-same-19Dec",
+   "title": "07 dana-farak | 19 Dec se | confusion",
+   "lines": [
+    "Pair: 19 Dec FB 96 + 22 Dec GB 96 (ek hi number do baar).",
+    "Khelo: 07 59 69 70 95 96 (22 Dec ke DS tak, 2 game baaki).",
+    "Is box me ek se zyada pair ban gaye, game saaf nahi bana, confusion hai. Khelne se pehle apne anubhav se soch-vichar karo. Skip karna uchit ho sakta hai.",
+    "FAIL: box poora, koi number nahi aaya"
+   ],
+   "strength": "info",
+   "ambiguous": true,
+   "target": null
+  },
+  "dana:gap:2026-12-19-2:2026-12-22-0": {
+   "id": "dana:gap:2026-12-19-2:2026-12-22-0",
+   "first_seen": "2026-12-22",
+   "resolved_on": "2026-12-22",
+   "status": "fail",
+   "pattern": {
+    "id": "005",
+    "key": "dana",
+    "naam": "Dana-Farak"
+   },
+   "last_seen": "2026-12-23",
+   "name": "Dana-gap-19Dec",
+   "title": "09 dana-farak | 19 Dec se | confusion",
+   "lines": [
+    "Pair: 19 Dec GL 89 + 22 Dec FB 19 (beech ka number gayab).",
+    "Khelo: 09 90 (22 Dec ke DS tak, 3 game baaki).",
+    "Is box me ek se zyada pair ban gaye, game saaf nahi bana, confusion hai. Khelne se pehle apne anubhav se soch-vichar karo. Skip karna uchit ho sakta hai.",
+    "FAIL: box poora, koi number nahi aaya"
+   ],
+   "strength": "info",
+   "ambiguous": true,
+   "target": null
+  },
+  "dana:gap:2026-12-19-2:2026-12-22-1": {
+   "id": "dana:gap:2026-12-19-2:2026-12-22-1",
+   "first_seen": "2026-12-22",
+   "resolved_on": "2026-12-22",
+   "status": "fail",
+   "pattern": {
+    "id": "005",
+    "key": "dana",
+    "naam": "Dana-Farak"
+   },
+   "last_seen": "2026-12-23",
+   "name": "Dana-gap-19Dec",
+   "title": "79 dana-farak | 19 Dec se | confusion",
+   "lines": [
+    "Pair: 19 Dec GL 89 + 22 Dec GB 96 (beech ka number gayab).",
+    "Khelo: 79 97 (22 Dec ke DS tak, 2 game baaki).",
+    "Is box me ek se zyada pair ban gaye, game saaf nahi bana, confusion hai. Khelne se pehle apne anubhav se soch-vichar karo. Skip karna uchit ho sakta hai.",
+    "FAIL: box poora, koi number nahi aaya"
+   ],
+   "strength": "info",
+   "ambiguous": true,
+   "target": null
+  },
+  "dana:gap:2026-12-19-3:2026-12-22-0": {
+   "id": "dana:gap:2026-12-19-3:2026-12-22-0",
+   "first_seen": "2026-12-22",
+   "resolved_on": "2026-12-22",
+   "status": "fail",
+   "pattern": {
+    "id": "005",
+    "key": "dana",
+    "naam": "Dana-Farak"
+   },
+   "last_seen": "2026-12-23",
+   "name": "Dana-gap-19Dec",
+   "title": "29 dana-farak | 19 Dec se | confusion",
+   "lines": [
+    "Pair: 19 Dec DS 93 + 22 Dec FB 19 (beech ka number gayab).",
+    "Khelo: 29 92 (22 Dec ke DS tak, 3 game baaki).",
     "Is box me ek se zyada pair ban gaye, game saaf nahi bana, confusion hai. Khelne se pehle apne anubhav se soch-vichar karo. Skip karna uchit ho sakta hai.",
     "FAIL: box poora, koi number nahi aaya"
    ],
@@ -9302,6 +9624,11 @@
    "time": "2026-12-22T05:28:21",
    "source": "auto",
    "asof": "2026-12-21"
+  },
+  {
+   "time": "2026-12-23T05:08:51",
+   "source": "auto",
+   "asof": "2026-12-22"
   }
  ],
  "seen": {
@@ -12401,6 +12728,108 @@
   "dana:farak:2026-12-19-3:2026-12-21-2": "2026-12-22",
   "dana:same:2026-12-18-0:2026-12-21-2": "2026-12-22",
   "dana:farak:2026-12-18-2:2026-12-21-1": "2026-12-22",
-  "dana:gap:2026-12-18-3:2026-12-21-1": "2026-12-22"
+  "dana:gap:2026-12-18-3:2026-12-21-1": "2026-12-22",
+  "naksha:10:2017-04-09": "2026-12-23",
+  "naksha:10:2014-09-20": "2026-12-23",
+  "naksha:10:2016-11-17": "2026-12-23",
+  "naksha:10:2013-05-26": "2026-12-23",
+  "naksha:10:2013-08-19": "2026-12-23",
+  "naksha:10:2015-05-07": "2026-12-23",
+  "naksha:10:2017-09-23": "2026-12-23",
+  "naksha:10:2018-02-15": "2026-12-23",
+  "naksha:10:2020-12-16": "2026-12-23",
+  "naksha:10:2022-01-01": "2026-12-23",
+  "naksha:10:2022-08-12": "2026-12-23",
+  "naksha:10:2023-01-02": "2026-12-23",
+  "naksha:12:2016-11-15": "2026-12-23",
+  "naksha:12:2017-04-07": "2026-12-23",
+  "naksha:12:2013-08-17": "2026-12-23",
+  "naksha:12:2014-09-18": "2026-12-23",
+  "naksha:12:2017-08-19": "2026-12-23",
+  "naksha:12:2017-09-21": "2026-12-23",
+  "naksha:12:2022-12-30": "2026-12-23",
+  "naksha:12:2023-01-27": "2026-12-23",
+  "naksha:12:2013-05-24": "2026-12-23",
+  "naksha:12:2015-05-05": "2026-12-23",
+  "naksha:12:2015-09-06": "2026-12-23",
+  "naksha:12:2018-02-13": "2026-12-23",
+  "naksha:15:2016-11-12": "2026-12-23",
+  "naksha:15:2017-04-04": "2026-12-23",
+  "naksha:15:2025-06-29": "2026-12-23",
+  "naksha:15:2013-07-21": "2026-12-23",
+  "naksha:15:2014-04-09": "2026-12-23",
+  "naksha:15:2014-09-15": "2026-12-23",
+  "naksha:15:2015-09-17": "2026-12-23",
+  "naksha:15:2016-09-28": "2026-12-23",
+  "naksha:15:2017-08-16": "2026-12-23",
+  "naksha:15:2017-09-18": "2026-12-23",
+  "naksha:18:2024-05-14": "2026-12-23",
+  "naksha:18:2016-11-09": "2026-12-23",
+  "naksha:18:2017-04-01": "2026-12-23",
+  "naksha:18:2018-12-21": "2026-12-23",
+  "naksha:18:2023-01-21": "2026-12-23",
+  "naksha:18:2025-06-26": "2026-12-23",
+  "naksha:18:2026-10-30": "2026-12-23",
+  "naksha:18:2013-07-18": "2026-12-23",
+  "naksha:18:2013-08-11": "2026-12-23",
+  "naksha:18:2013-11-11": "2026-12-23",
+  "naksha:18:2014-04-06": "2026-12-23",
+  "naksha2:10:2022-06-02": "2026-12-23",
+  "naksha2:10:2014-08-08": "2026-12-23",
+  "naksha2:10:2017-12-14": "2026-12-23",
+  "naksha2:10:2021-05-01": "2026-12-23",
+  "naksha2:10:2024-06-11": "2026-12-23",
+  "naksha2:10:2025-12-27": "2026-12-23",
+  "naksha2:10:2016-04-26": "2026-12-23",
+  "naksha2:10:2017-04-26": "2026-12-23",
+  "naksha2:10:2018-03-19": "2026-12-23",
+  "naksha2:10:2020-05-08": "2026-12-23",
+  "naksha2:10:2016-11-23": "2026-12-23",
+  "naksha2:12:2014-08-06": "2026-12-23",
+  "naksha2:12:2015-08-30": "2026-12-23",
+  "naksha2:12:2017-04-24": "2026-12-23",
+  "naksha2:12:2022-05-30": "2026-12-23",
+  "naksha2:12:2014-02-16": "2026-12-23",
+  "naksha2:12:2017-12-12": "2026-12-23",
+  "naksha2:12:2018-03-17": "2026-12-23",
+  "naksha2:12:2025-12-25": "2026-12-23",
+  "naksha2:12:2026-02-06": "2026-12-23",
+  "naksha2:12:2021-04-28": "2026-12-23",
+  "naksha2:12:2023-01-27": "2026-12-23",
+  "naksha2:12:2023-07-01": "2026-12-23",
+  "naksha2:15:2014-04-10": "2026-12-23",
+  "naksha2:15:2014-02-13": "2026-12-23",
+  "naksha2:15:2018-02-10": "2026-12-23",
+  "naksha2:15:2022-05-27": "2026-12-23",
+  "naksha2:15:2024-08-15": "2026-12-23",
+  "naksha2:15:2026-10-29": "2026-12-23",
+  "naksha2:15:2015-08-19": "2026-12-23",
+  "naksha2:15:2016-11-12": "2026-12-23",
+  "naksha2:15:2018-11-10": "2026-12-23",
+  "naksha2:15:2019-10-20": "2026-12-23",
+  "naksha2:18:2020-07-21": "2026-12-23",
+  "naksha2:18:2014-04-07": "2026-12-23",
+  "naksha2:18:2014-07-30": "2026-12-23",
+  "naksha2:18:2014-02-10": "2026-12-23",
+  "naksha2:18:2014-10-23": "2026-12-23",
+  "naksha2:18:2022-05-19": "2026-12-23",
+  "naksha2:18:2024-08-01": "2026-12-23",
+  "naksha2:18:2016-10-04": "2026-12-23",
+  "naksha2:18:2021-04-05": "2026-12-23",
+  "naksha2:18:2014-06-17": "2026-12-23",
+  "naksha2:18:2021-08-24": "2026-12-23",
+  "family:13:ulta:2026-12-20": "2026-12-23",
+  "family:14:ulta:2026-12-20": "2026-12-23",
+  "dana:farak:2026-12-21-3:2026-12-22-0": "2026-12-23",
+  "dana:farak:2026-12-20-2:2026-12-22-0": "2026-12-23",
+  "dana:farak:2026-12-21-2:2026-12-22-0": "2026-12-23",
+  "dana:same:2026-12-20-1:2026-12-22-1": "2026-12-23",
+  "dana:farak:2026-12-21-0:2026-12-22-1": "2026-12-23",
+  "dana:gap:2026-12-21-2:2026-12-22-2": "2026-12-23",
+  "dana:farak:2026-12-21-3:2026-12-22-3": "2026-12-23",
+  "dana:same:2026-12-19-0:2026-12-22-1": "2026-12-23",
+  "dana:gap:2026-12-19-2:2026-12-22-0": "2026-12-23",
+  "dana:gap:2026-12-19-2:2026-12-22-1": "2026-12-23",
+  "dana:gap:2026-12-19-3:2026-12-22-0": "2026-12-23"
  }
 }
