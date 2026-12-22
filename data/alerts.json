@@ -1,6 +1,91 @@
 {
  "items": [
   {
+   "id": "2026-12-23T01:24:36+05:30",
+   "time": "2026-12-23T01:24:36+05:30",
+   "label": "Result aaya: GB 96, GL 13 (maps DS ke baad badlenge)",
+   "total": 32,
+   "groups": [
+    {
+     "key": "copy",
+     "naam": "Jodi-Copy me laga",
+     "count": 1,
+     "items": [
+      {
+       "id": "copy:ulta:0:2026-12-19",
+       "name": "Copy-Suraj-84",
+       "numbers": [
+        96
+       ],
+       "games": [
+        "GB"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "dana",
+     "naam": "Dana-Farak me laga",
+     "count": 3,
+     "items": [
+      {
+       "id": "dana:same:2026-12-19-0:2026-12-20-1",
+       "name": "Dana-same-19Dec",
+       "numbers": [
+        96
+       ],
+       "games": [
+        "GB"
+       ]
+      },
+      {
+       "id": "dana:farak:2026-12-20-1:2026-12-21-0",
+       "name": "Dana-farak-20Dec",
+       "numbers": [
+        96
+       ],
+       "games": [
+        "GB"
+       ]
+      },
+      {
+       "id": "dana:farak:2026-12-19-0:2026-12-21-0",
+       "name": "Dana-farak-19Dec",
+       "numbers": [
+        96
+       ],
+       "games": [
+        "GB"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "family",
+     "naam": "Family me laga",
+     "count": 1,
+     "items": [
+      {
+       "id": "family:14:seedha:2026-12-19",
+       "name": "Family-Sarus-57",
+       "numbers": [
+        96
+       ],
+       "games": [
+        "GB"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "naksha2",
+     "naam": "Naksha-Rashi me laga",
+     "count": 27,
+     "items": []
+    }
+   ]
+  },
+  {
    "id": "2026-12-22T18:41:08+05:30",
    "time": "2026-12-22T18:41:08+05:30",
    "label": "Result aaya: FB 19 (maps DS ke baad badlenge)",
@@ -3458,37 +3543,6 @@
      "key": "naksha2",
      "naam": "Naksha-Rashi",
      "count": 46,
-     "items": []
-    }
-   ]
-  },
-  {
-   "id": "2026-12-09T18:45:45+05:30",
-   "time": "2026-12-09T18:45:45+05:30",
-   "label": "Result aaya: FB 48 (maps DS ke baad badlenge)",
-   "total": 20,
-   "groups": [
-    {
-     "key": "family",
-     "naam": "Family me laga",
-     "count": 1,
-     "items": [
-      {
-       "id": "family:34:seedha:2026-12-06",
-       "name": "Family-Chakor-85",
-       "numbers": [
-        48
-       ],
-       "games": [
-        "FB"
-       ]
-      }
-     ]
-    },
-    {
-     "key": "naksha2",
-     "naam": "Naksha-Rashi me laga",
-     "count": 19,
      "items": []
     }
    ]
