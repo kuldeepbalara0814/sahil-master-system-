@@ -1,52 +1,52 @@
-HAFTA JAANCH - 22 Dec 2026 tak (guna 1.00 = random; ladi pichle 6 mahine ki; sirf kagaz ka puzzle)
+HAFTA JAANCH - 23 Dec 2026 tak (guna 1.00 = random; ladi pichle 6 mahine ki; sirf kagaz ka puzzle)
 
 haal wali 30
-  din 544 | 8 hafte 1.16 | 6 mahine 1.09 | 1 saal 1.08 | random jaisa
-  lambi pass 10 | lambi fail 3 | abhi lagatar 6 pass
+  din 544 | 8 hafte 1.17 | 6 mahine 1.08 | 1 saal 1.08 | random jaisa
+  lambi pass 10 | lambi fail 3 | abhi lagatar 7 pass
 murda (3 din, palat)
-  din 544 | 8 hafte 1.11 | 6 mahine 1.10 | 1 saal 1.11 | random jaisa
-  lambi pass 8 | lambi fail 4 | abhi lagatar 6 pass
+  din 544 | 8 hafte 1.10 | 6 mahine 1.09 | 1 saal 1.10 | random jaisa
+  lambi pass 8 | lambi fail 4 | abhi lagatar 1 fail
 baar ki jodi
-  din 544 | 8 hafte 0.69 | 6 mahine 0.73 | 1 saal 0.77 | PEECHE
-  lambi pass 3 | lambi fail 13 | abhi lagatar 2 pass
+  din 544 | 8 hafte 0.69 | 6 mahine 0.72 | 1 saal 0.77 | PEECHE
+  lambi pass 3 | lambi fail 13 | abhi lagatar 1 fail
 lock: 30 jodi
-  din 27 | 8 hafte 1.14 | 6 mahine 1.14 | 1 saal 1.14 | data kam
-  lambi pass 8 | lambi fail 2 | abhi lagatar 4 pass
+  din 28 | 8 hafte 1.10 | 6 mahine 1.10 | 1 saal 1.10 | data kam
+  lambi pass 8 | lambi fail 2 | abhi lagatar 1 fail
 lock: dost
-  din 24 | 8 hafte 0.94 | 6 mahine 0.94 | 1 saal 0.94 | data kam
-  lambi pass 12 | lambi fail 2 | abhi lagatar 2 pass
+  din 25 | 8 hafte 0.90 | 6 mahine 0.90 | 1 saal 0.90 | data kam
+  lambi pass 12 | lambi fail 2 | abhi lagatar 1 fail
 lock: rashi
-  din 24 | 8 hafte 1.04 | 6 mahine 1.04 | 1 saal 1.04 | data kam
-  lambi pass 8 | lambi fail 2 | abhi lagatar 4 pass
+  din 25 | 8 hafte 1.00 | 6 mahine 1.00 | 1 saal 1.00 | data kam
+  lambi pass 8 | lambi fail 2 | abhi lagatar 1 fail
 lock: family
-  din 24 | 8 hafte 1.23 | 6 mahine 1.23 | 1 saal 1.23 | data kam
-  lambi pass 2 | lambi fail 4 | abhi lagatar 1 pass
+  din 25 | 8 hafte 1.17 | 6 mahine 1.17 | 1 saal 1.17 | data kam
+  lambi pass 2 | lambi fail 4 | abhi lagatar 1 fail
 lock: dana
-  din 24 | 8 hafte 1.25 | 6 mahine 1.25 | 1 saal 1.25 | data kam
-  lambi pass 6 | lambi fail 3 | abhi lagatar 2 pass
+  din 25 | 8 hafte 1.23 | 6 mahine 1.23 | 1 saal 1.23 | data kam
+  lambi pass 6 | lambi fail 3 | abhi lagatar 3 pass
 lock: baar
-  din 24 | 8 hafte 0.45 | 6 mahine 0.45 | 1 saal 0.45 | data kam
-  lambi pass 2 | lambi fail 10 | abhi lagatar 2 pass
+  din 25 | 8 hafte 0.44 | 6 mahine 0.44 | 1 saal 0.44 | data kam
+  lambi pass 2 | lambi fail 10 | abhi lagatar 1 fail
 lock: naksha
-  din 24 | 8 hafte 0.88 | 6 mahine 0.88 | 1 saal 0.88 | data kam
-  lambi pass 2 | lambi fail 8 | abhi lagatar 1 fail
+  din 25 | 8 hafte 0.87 | 6 mahine 0.87 | 1 saal 0.87 | data kam
+  lambi pass 2 | lambi fail 8 | abhi lagatar 2 fail
 lock: naksha_sab
-  din 24 | 8 hafte 0.92 | 6 mahine 0.92 | 1 saal 0.92 | data kam
-  lambi pass 5 | lambi fail 1 | abhi lagatar 1 fail
+  din 25 | 8 hafte 0.90 | 6 mahine 0.90 | 1 saal 0.90 | data kam
+  lambi pass 5 | lambi fail 2 | abhi lagatar 2 fail
 lock: card007
-  din 20 | 8 hafte 1.32 | 6 mahine 1.32 | 1 saal 1.32 | data kam
-  lambi pass 2 | lambi fail 9 | abhi lagatar 3 fail
+  din 21 | 8 hafte 1.24 | 6 mahine 1.24 | 1 saal 1.24 | data kam
+  lambi pass 2 | lambi fail 9 | abhi lagatar 4 fail
 lock: random
-  din 24 | 8 hafte 1.15 | 6 mahine 1.15 | 1 saal 1.15 | data kam
-  lambi pass 6 | lambi fail 1 | abhi lagatar 1 pass
+  din 25 | 8 hafte 1.10 | 6 mahine 1.10 | 1 saal 1.10 | data kam
+  lambi pass 6 | lambi fail 1 | abhi lagatar 1 fail
 lock: card
-  din 23 | 8 hafte 0.91 | 6 mahine 0.91 | 1 saal 0.91 | data kam
-  lambi pass 2 | lambi fail 8 | abhi lagatar 1 fail
+  din 24 | 8 hafte 0.87 | 6 mahine 0.87 | 1 saal 0.87 | data kam
+  lambi pass 2 | lambi fail 8 | abhi lagatar 2 fail
 lock: copy
   din 11 | 8 hafte 1.72 | 6 mahine 1.72 | 1 saal 1.72 | data kam
   lambi pass 1 | lambi fail 3 | abhi lagatar 1 pass
 lock: haal30
-  din 22 | 8 hafte 1.33 | 6 mahine 1.33 | 1 saal 1.33 | data kam
-  lambi pass 10 | lambi fail 3 | abhi lagatar 6 pass
+  din 23 | 8 hafte 1.30 | 6 mahine 1.30 | 1 saal 1.30 | data kam
+  lambi pass 10 | lambi fail 3 | abhi lagatar 7 pass
 
 BADLAV KA ISHARA: koi nahi

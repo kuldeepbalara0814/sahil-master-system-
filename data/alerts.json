@@ -1,6 +1,207 @@
 {
  "items": [
   {
+   "id": "2026-12-24T05:35:32+05:30",
+   "time": "2026-12-24T05:35:32+05:30",
+   "label": "Subah ka final scan (DS aaya, line poori): sab pattern naye sire se",
+   "total": 64,
+   "groups": [
+    {
+     "key": "copy",
+     "naam": "Jodi-Copy",
+     "count": 1,
+     "items": [
+      {
+       "id": "copy:seedha:3:2026-12-21",
+       "name": "Copy-Cheel-37",
+       "numbers": [
+        1,
+        2,
+        10,
+        20
+       ],
+       "games": [
+        "ALL"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "dana",
+     "naam": "Dana-Farak",
+     "count": 3,
+     "items": [
+      {
+       "id": "dana:farak:2026-12-23-1:2026-12-23-2",
+       "name": "Dana-farak-23Dec",
+       "numbers": [
+        56,
+        57,
+        65,
+        75
+       ],
+       "games": [
+        "ALL"
+       ]
+      },
+      {
+       "id": "dana:gap:2026-12-21-3:2026-12-23-0",
+       "name": "Dana-gap-21Dec",
+       "numbers": [
+        12,
+        21
+       ],
+       "games": [
+        "ALL"
+       ]
+      },
+      {
+       "id": "dana:farak:2026-12-21-1:2026-12-23-3",
+       "name": "Dana-farak-21Dec",
+       "numbers": [
+        34,
+        35,
+        43,
+        53
+       ],
+       "games": [
+        "ALL"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "family",
+     "naam": "Family",
+     "count": 1,
+     "items": [
+      {
+       "id": "family:2:ulta:2026-12-21",
+       "name": "Family-Badal-96",
+       "numbers": [
+        2,
+        7,
+        20,
+        25,
+        52,
+        57,
+        70,
+        75
+       ],
+       "games": [
+        "DS",
+        "GB"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "naksha",
+     "naam": "Naksha",
+     "count": 15,
+     "items": [
+      {
+       "id": "naksha:10:2018-12-06",
+       "name": "Naksha-Chakor-60",
+       "numbers": [
+        35,
+        53,
+        89,
+        98
+       ],
+       "games": [
+        "FB",
+        "GB"
+       ]
+      },
+      {
+       "id": "naksha:12:2017-08-20",
+       "name": "Naksha-Hathi-30",
+       "numbers": [
+        29,
+        92
+       ],
+       "games": [
+        "GL"
+       ]
+      },
+      {
+       "id": "naksha:12:2018-12-04",
+       "name": "Naksha-Kachua-73",
+       "numbers": [
+        35,
+        53,
+        89,
+        98
+       ],
+       "games": [
+        "FB",
+        "GB"
+       ]
+      },
+      {
+       "id": "naksha:12:2015-09-07",
+       "name": "Naksha-Chakor-67",
+       "numbers": [
+        18,
+        81
+       ],
+       "games": [
+        "FB"
+       ]
+      },
+      {
+       "id": "naksha:15:2013-07-22",
+       "name": "Naksha-Garud-70",
+       "numbers": [
+        39,
+        93
+       ],
+       "games": [
+        "DS"
+       ]
+      },
+      {
+       "id": "naksha:15:2016-09-29",
+       "name": "Naksha-Chanda-31",
+       "numbers": [
+        48,
+        84
+       ],
+       "games": [
+        "DS"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "steps",
+     "naam": "Puzzle-Steps",
+     "count": 2,
+     "items": [
+      {
+       "id": "steps:12:2026-10-21:2026-11-27",
+       "name": "Steps-21Oct-27Nov-12box",
+       "numbers": [],
+       "games": []
+      },
+      {
+       "id": "steps:12:2026-10-17:2026-11-23",
+       "name": "Steps-17Oct-23Nov-12box",
+       "numbers": [],
+       "games": []
+      }
+     ]
+    },
+    {
+     "key": "naksha2",
+     "naam": "Naksha-Rashi",
+     "count": 42,
+     "items": []
+    }
+   ]
+  },
+  {
    "id": "2026-12-24T01:05:16+05:30",
    "time": "2026-12-24T01:05:16+05:30",
    "label": "Result aaya: GB 57, GL 56 (maps DS ke baad badlenge)",
@@ -3352,20 +3553,6 @@
      "key": "naksha2",
      "naam": "Naksha-Rashi me laga",
      "count": 27,
-     "items": []
-    }
-   ]
-  },
-  {
-   "id": "2026-12-11T19:32:51+05:30",
-   "time": "2026-12-11T19:32:51+05:30",
-   "label": "Result aaya: FB 15 (maps DS ke baad badlenge)",
-   "total": 5,
-   "groups": [
-    {
-     "key": "naksha2",
-     "naam": "Naksha-Rashi me laga",
-     "count": 5,
      "items": []
     }
    ]
