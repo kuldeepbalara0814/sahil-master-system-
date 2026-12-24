@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-17T03:12:40+05:30",
-  "added": [],
-  "errors": [],
-  "settled": 0,
-  "new_bets": 0,
-  "last_date": "2026-12-15"
- },
- {
   "time": "2026-12-17T03:32:22+05:30",
   "added": [],
   "errors": [],
@@ -749,6 +741,14 @@
   "errors": [],
   "settled": 53,
   "new_bets": 53,
+  "last_date": "2026-12-23"
+ },
+ {
+  "time": "2026-12-24T11:27:07+05:30",
+  "added": [],
+  "errors": [],
+  "settled": 0,
+  "new_bets": 0,
   "last_date": "2026-12-23"
  }
 ]
