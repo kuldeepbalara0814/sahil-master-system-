@@ -2012,5 +2012,58 @@
     "new": 66
    }
   ]
+ },
+ {
+  "asof": "2026-12-24",
+  "changes": [
+   {
+    "number": 13,
+    "period": "month",
+    "old": 53,
+    "new": 10
+   },
+   {
+    "number": 22,
+    "period": "last3m",
+    "old": 66,
+    "new": 53
+   },
+   {
+    "number": 22,
+    "period": "month",
+    "old": 10,
+    "new": 57
+   },
+   {
+    "number": 53,
+    "period": "month",
+    "old": 10,
+    "new": 57
+   },
+   {
+    "number": 56,
+    "period": "month",
+    "old": 18,
+    "new": 81
+   },
+   {
+    "number": 57,
+    "period": "month",
+    "old": 93,
+    "new": 53
+   },
+   {
+    "number": 81,
+    "period": "last3m",
+    "old": 15,
+    "new": 57
+   },
+   {
+    "number": 81,
+    "period": "month",
+    "old": 84,
+    "new": 56
+   }
+  ]
  }
 ]
