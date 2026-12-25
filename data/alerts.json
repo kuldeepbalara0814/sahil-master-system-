@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "2026-12-25T18:59:15+05:30",
+   "time": "2026-12-25T18:59:15+05:30",
+   "label": "Result aaya: FB 71 (maps DS ke baad badlenge)",
+   "total": 1,
+   "groups": [
+    {
+     "key": "naksha2",
+     "naam": "Naksha-Rashi me laga",
+     "count": 1,
+     "items": []
+    }
+   ]
+  },
+  {
    "id": "2026-12-25T05:30:13+05:30",
    "time": "2026-12-25T05:30:13+05:30",
    "label": "Subah ka final scan (DS aaya, line poori): sab pattern naye sire se",
@@ -3469,221 +3483,6 @@
      "key": "naksha2",
      "naam": "Naksha-Rashi me laga",
      "count": 5,
-     "items": []
-    }
-   ]
-  },
-  {
-   "id": "2026-12-13T09:10:35+05:30",
-   "time": "2026-12-13T09:10:35+05:30",
-   "label": "Subah ka final scan (DS aaya, line poori): sab pattern naye sire se",
-   "total": 63,
-   "groups": [
-    {
-     "key": "dana",
-     "naam": "Dana-Farak",
-     "count": 8,
-     "items": [
-      {
-       "id": "dana:gap:2026-12-11-3:2026-12-12-0",
-       "name": "Dana-gap-11Dec",
-       "numbers": [
-        28,
-        82
-       ],
-       "games": [
-        "ALL"
-       ]
-      },
-      {
-       "id": "dana:same:2026-12-12-0:2026-12-12-1",
-       "name": "Dana-same-12Dec",
-       "numbers": [
-        8,
-        18,
-        19,
-        80,
-        81,
-        91
-       ],
-       "games": [
-        "ALL"
-       ]
-      },
-      {
-       "id": "dana:same:2026-12-10-1:2026-12-12-1",
-       "name": "Dana-same-10Dec",
-       "numbers": [
-        8,
-        18,
-        19,
-        80,
-        81,
-        91
-       ],
-       "games": [
-        "ALL"
-       ]
-      },
-      {
-       "id": "dana:farak:2026-12-10-2:2026-12-12-1",
-       "name": "Dana-farak-10Dec",
-       "numbers": [
-        18,
-        19,
-        81,
-        91
-       ],
-       "games": [
-        "ALL"
-       ]
-      },
-      {
-       "id": "dana:gap:2026-12-11-3:2026-12-12-1",
-       "name": "Dana-gap-11Dec",
-       "numbers": [
-        28,
-        82
-       ],
-       "games": [
-        "ALL"
-       ]
-      },
-      {
-       "id": "dana:same:2026-12-11-1:2026-12-12-2",
-       "name": "Dana-same-11Dec",
-       "numbers": [
-        38,
-        48,
-        49,
-        83,
-        84,
-        94
-       ],
-       "games": [
-        "ALL"
-       ]
-      }
-     ]
-    },
-    {
-     "key": "family",
-     "naam": "Family",
-     "count": 2,
-     "items": [
-      {
-       "id": "family:4:ulta:2026-12-10",
-       "name": "Family-Sarus-24",
-       "numbers": [
-        4,
-        9,
-        40,
-        45,
-        54,
-        59,
-        90,
-        95
-       ],
-       "games": [
-        "DS"
-       ]
-      },
-      {
-       "id": "family:13:ulta:2026-12-10",
-       "name": "Family-Cheel-37",
-       "numbers": [
-        13,
-        18,
-        31,
-        36,
-        63,
-        68,
-        81,
-        86
-       ],
-       "games": [
-        "ALL"
-       ]
-      }
-     ]
-    },
-    {
-     "key": "naksha",
-     "naam": "Naksha",
-     "count": 9,
-     "items": [
-      {
-       "id": "naksha:10:2022-08-16",
-       "name": "Naksha-Chakor-98",
-       "numbers": [
-        89,
-        98
-       ],
-       "games": [
-        "GB"
-       ]
-      },
-      {
-       "id": "naksha:10:2026-08-28",
-       "name": "Naksha-Nilgai-50",
-       "numbers": [
-        39,
-        93
-       ],
-       "games": [
-        "DS"
-       ]
-      },
-      {
-       "id": "naksha:12:2015-03-21",
-       "name": "Naksha-Kachua-76",
-       "numbers": [
-        89,
-        98
-       ],
-       "games": [
-        "GL"
-       ]
-      },
-      {
-       "id": "naksha:12:2018-03-28",
-       "name": "Naksha-Tota-45",
-       "numbers": [
-        19,
-        91
-       ],
-       "games": [
-        "FB"
-       ]
-      },
-      {
-       "id": "naksha:12:2019-09-01",
-       "name": "Naksha-Sher-84",
-       "numbers": [
-        46,
-        64
-       ],
-       "games": [
-        "GL"
-       ]
-      },
-      {
-       "id": "naksha:15:2022-10-11",
-       "name": "Naksha-Hiran-15",
-       "numbers": [
-        19,
-        91
-       ],
-       "games": [
-        "DS"
-       ]
-      }
-     ]
-    },
-    {
-     "key": "naksha2",
-     "naam": "Naksha-Rashi",
-     "count": 44,
      "items": []
     }
    ]
