@@ -9321,6 +9321,302 @@
      "baar": 0
     }
    ]
+  },
+  "2026-12-26": {
+   "asof": "2026-12-25",
+   "scan_time": "2026-12-26T05:19:37+05:30",
+   "naksha": [
+    {
+     "id": "naksha:10:2016-11-20",
+     "name": "Naksha-Pahad-93",
+     "title": "#4 Nov 2016 jaisa (10 line)",
+     "numbers": [
+      29,
+      92
+     ],
+     "games": [
+      "FB"
+     ]
+    },
+    {
+     "id": "naksha:10:2013-05-29",
+     "name": "Naksha-Tara-32",
+     "title": "#8 May 2013 jaisa (10 line)",
+     "numbers": [
+      29,
+      92
+     ],
+     "games": [
+      "DS"
+     ]
+    },
+    {
+     "id": "naksha:10:2015-08-25",
+     "name": "Naksha-Sarus-21",
+     "title": "#12 Aug 2015 jaisa (10 line)",
+     "numbers": [
+      35,
+      53
+     ],
+     "games": [
+      "DS"
+     ]
+    },
+    {
+     "id": "naksha:12:2016-11-18",
+     "name": "Naksha-Bakri-28",
+     "title": "#2 Nov 2016 jaisa (12 line)",
+     "numbers": [
+      29,
+      92
+     ],
+     "games": [
+      "FB"
+     ]
+    },
+    {
+     "id": "naksha:15:2016-11-15",
+     "name": "Naksha-Machhli-89",
+     "title": "#3 Nov 2016 jaisa (15 line)",
+     "numbers": [
+      29,
+      92
+     ],
+     "games": [
+      "FB"
+     ]
+    },
+    {
+     "id": "naksha:15:2014-09-18",
+     "name": "Naksha-Hans-53",
+     "title": "#6 Sep 2014 jaisa (15 line)",
+     "numbers": [
+      29,
+      92
+     ],
+     "games": [
+      "DS"
+     ]
+    },
+    {
+     "id": "naksha:15:2015-08-30",
+     "name": "Naksha-Bakri-73",
+     "title": "#8 Aug 2015 jaisa (15 line)",
+     "numbers": [
+      29,
+      92
+     ],
+     "games": [
+      "GL"
+     ]
+    },
+    {
+     "id": "naksha:18:2016-11-12",
+     "name": "Naksha-Bhalu-23",
+     "title": "#4 Nov 2016 jaisa (18 line)",
+     "numbers": [
+      29,
+      92
+     ],
+     "games": [
+      "FB"
+     ]
+    },
+    {
+     "id": "naksha:18:2024-06-14",
+     "name": "Naksha-Garud-11",
+     "title": "#6 Jun 2024 jaisa (18 line)",
+     "numbers": [
+      29,
+      92
+     ],
+     "games": [
+      "DS"
+     ]
+    }
+   ],
+   "top30": [
+    {
+     "n": 29,
+     "score": 31,
+     "votes": 31,
+     "baar": 0
+    },
+    {
+     "n": 92,
+     "score": 31,
+     "votes": 31,
+     "baar": 0
+    },
+    {
+     "n": 57,
+     "score": 28,
+     "votes": 26,
+     "baar": 1
+    },
+    {
+     "n": 89,
+     "score": 27,
+     "votes": 27,
+     "baar": 0
+    },
+    {
+     "n": 47,
+     "score": 26,
+     "votes": 26,
+     "baar": 0
+    },
+    {
+     "n": 74,
+     "score": 25,
+     "votes": 25,
+     "baar": 0
+    },
+    {
+     "n": 81,
+     "score": 25,
+     "votes": 23,
+     "baar": 1
+    },
+    {
+     "n": 42,
+     "score": 24,
+     "votes": 24,
+     "baar": 0
+    },
+    {
+     "n": 24,
+     "score": 23,
+     "votes": 23,
+     "baar": 0
+    },
+    {
+     "n": 93,
+     "score": 23,
+     "votes": 23,
+     "baar": 0
+    },
+    {
+     "n": 98,
+     "score": 23,
+     "votes": 23,
+     "baar": 0
+    },
+    {
+     "n": 75,
+     "score": 23,
+     "votes": 21,
+     "baar": 1
+    },
+    {
+     "n": 79,
+     "score": 22,
+     "votes": 22,
+     "baar": 0
+    },
+    {
+     "n": 97,
+     "score": 22,
+     "votes": 22,
+     "baar": 0
+    },
+    {
+     "n": 18,
+     "score": 22,
+     "votes": 20,
+     "baar": 1
+    },
+    {
+     "n": 36,
+     "score": 21,
+     "votes": 21,
+     "baar": 0
+    },
+    {
+     "n": 39,
+     "score": 21,
+     "votes": 21,
+     "baar": 0
+    },
+    {
+     "n": 43,
+     "score": 21,
+     "votes": 21,
+     "baar": 0
+    },
+    {
+     "n": 84,
+     "score": 21,
+     "votes": 21,
+     "baar": 0
+    },
+    {
+     "n": 34,
+     "score": 20,
+     "votes": 20,
+     "baar": 0
+    },
+    {
+     "n": 48,
+     "score": 20,
+     "votes": 20,
+     "baar": 0
+    },
+    {
+     "n": 53,
+     "score": 20,
+     "votes": 20,
+     "baar": 0
+    },
+    {
+     "n": 63,
+     "score": 20,
+     "votes": 20,
+     "baar": 0
+    },
+    {
+     "n": 13,
+     "score": 18,
+     "votes": 18,
+     "baar": 0
+    },
+    {
+     "n": 68,
+     "score": 18,
+     "votes": 18,
+     "baar": 0
+    },
+    {
+     "n": 31,
+     "score": 17,
+     "votes": 17,
+     "baar": 0
+    },
+    {
+     "n": 86,
+     "score": 17,
+     "votes": 17,
+     "baar": 0
+    },
+    {
+     "n": 52,
+     "score": 16,
+     "votes": 16,
+     "baar": 0
+    },
+    {
+     "n": 70,
+     "score": 16,
+     "votes": 16,
+     "baar": 0
+    },
+    {
+     "n": 35,
+     "score": 15,
+     "votes": 15,
+     "baar": 0
+    }
+   ]
   }
  }
 }
