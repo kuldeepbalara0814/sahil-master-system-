@@ -23518,9 +23518,15 @@
      "game": "DS",
      "n": 70,
      "src": "auto"
+    },
+    {
+     "date": "2026-12-26",
+     "game": "FB",
+     "n": 65,
+     "src": "manual"
     }
    ],
-   "last_hit": "2026-11-29"
+   "last_hit": "2026-12-26"
   },
   "naksha2:18:2019-01-25": {
    "id": "naksha2:18:2019-01-25",
@@ -40252,6 +40258,102 @@
     }
    ],
    "last_hit": "2026-12-25"
+  },
+  "copy:seedha:2:2026-12-23": {
+   "id": "copy:seedha:2:2026-12-23",
+   "name": "Copy-Bijli-90",
+   "title": "seedha | GL me 56 aur 57 (23 Dec se)",
+   "lines": [
+    "Set (4 jodi): 56 57 65 75 (dono number + palat)",
+    "Aaj 26 Dec (din 4): is set ka koi number kisi bhi game me aaye to PASS."
+   ],
+   "pattern": {
+    "id": "001",
+    "key": "copy",
+    "naam": "Jodi-Copy"
+   },
+   "hits": [
+    {
+     "date": "2026-12-26",
+     "game": "FB",
+     "n": 65,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-26"
+  },
+  "naksha2:18:2024-08-15": {
+   "id": "naksha2:18:2024-08-15",
+   "name": "Naksha-Rashi-Sambhar-67",
+   "title": "#9 Aug 2024 jaisa (18 line)",
+   "lines": [
+    "Naya 08 Dec se 25 Dec (18 line) ka naksha purane 15 Aug 2024 se 02 Sep 2024 me mila. 12 jode milte hain (step), z=3.6.",
+    "Random jagah par bhi best z ~4.5 aata hai (max 6.5). Isliye: kamzor.",
+    "Aaj 26 Dec ka andaza: FB me 12 / 17 / 21 / 26 / 62 / 67 / 71 / 76; FB me 01 / 06 / 10 / 15 / 51 / 56 / 60 / 65; GB me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98; DS me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-26",
+     "game": "FB",
+     "n": 65,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-26"
+  },
+  "naksha2:18:2026-03-11": {
+   "id": "naksha2:18:2026-03-11",
+   "name": "Naksha-Rashi-Ghoda-23",
+   "title": "#10 Mar 2026 jaisa (18 line)",
+   "lines": [
+    "Naya 08 Dec se 25 Dec (18 line) ka naksha purane 11 Mar 2026 se 28 Mar 2026 me mila. 15 jode milte hain (step), z=3.6.",
+    "Random jagah par bhi best z ~4.5 aata hai (max 6.5). Isliye: kamzor.",
+    "Aaj 26 Dec ka andaza: DS me 11 / 16 / 61 / 66; DS me 01 / 06 / 10 / 15 / 51 / 56 / 60 / 65; DS me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98; GL me 24 / 29 / 42 / 47 / 74 / 79 / 92 / 97; GL me 02 / 07 / 20 / 25 / 52 / 57 / 70 / 75; DS me 24 / 29 / 42 / 47 / 74 / 79 / 92 / 97"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-26",
+     "game": "FB",
+     "n": 65,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-26"
+  },
+  "dana:farak:2026-12-23-2:2026-12-24-2": {
+   "id": "dana:farak:2026-12-23-2:2026-12-24-2",
+   "name": "Dana-farak-23Dec",
+   "title": "56 dana-farak | 23 Dec se | confusion",
+   "lines": [
+    "Pair: 23 Dec GL 56 + 24 Dec GL 57 (dana 10/01 ka farak).",
+    "Khelo: 56 57 65 75 (26 Dec ke DS tak, 9 game baaki).",
+    "Part 2 spot (series): 55 58 85 (khelna aap ki marzi)",
+    "Is box me ek se zyada pair ban gaye, game saaf nahi bana, confusion hai. Khelne se pehle apne anubhav se soch-vichar karo. Skip karna uchit ho sakta hai."
+   ],
+   "pattern": {
+    "id": "005",
+    "key": "dana",
+    "naam": "Dana-Farak"
+   },
+   "hits": [
+    {
+     "date": "2026-12-26",
+     "game": "FB",
+     "n": 65,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-26"
   }
  },
  "done": {
@@ -40766,6 +40868,10 @@
   "2026-12-25:DS": {
    "n": 76,
    "src": "auto"
+  },
+  "2026-12-26:FB": {
+   "n": 65,
+   "src": "manual"
   }
  }
 }

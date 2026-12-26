@@ -1,6 +1,54 @@
 {
  "items": [
   {
+   "id": "2026-12-26T20:56:01+05:30",
+   "time": "2026-12-26T20:56:01+05:30",
+   "label": "Result aaya: FB 65 (maps DS ke baad badlenge)",
+   "total": 5,
+   "groups": [
+    {
+     "key": "copy",
+     "naam": "Jodi-Copy me laga",
+     "count": 1,
+     "items": [
+      {
+       "id": "copy:seedha:2:2026-12-23",
+       "name": "Copy-Bijli-90",
+       "numbers": [
+        65
+       ],
+       "games": [
+        "FB"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "dana",
+     "naam": "Dana-Farak me laga",
+     "count": 1,
+     "items": [
+      {
+       "id": "dana:farak:2026-12-23-2:2026-12-24-2",
+       "name": "Dana-farak-23Dec",
+       "numbers": [
+        65
+       ],
+       "games": [
+        "FB"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "naksha2",
+     "naam": "Naksha-Rashi me laga",
+     "count": 3,
+     "items": []
+    }
+   ]
+  },
+  {
    "id": "2026-12-26T05:19:39+05:30",
    "time": "2026-12-26T05:19:39+05:30",
    "label": "Subah ka final scan (DS aaya, line poori): sab pattern naye sire se",
@@ -3512,20 +3560,6 @@
    "label": "Result aaya: GB 50 (maps DS ke baad badlenge) - kisi map me nahi laga",
    "total": 0,
    "groups": []
-  },
-  {
-   "id": "2026-12-14T19:26:44+05:30",
-   "time": "2026-12-14T19:26:44+05:30",
-   "label": "Result aaya: FB 76 (maps DS ke baad badlenge)",
-   "total": 2,
-   "groups": [
-    {
-     "key": "naksha2",
-     "naam": "Naksha-Rashi me laga",
-     "count": 2,
-     "items": []
-    }
-   ]
   }
  ]
 }
