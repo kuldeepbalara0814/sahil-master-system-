@@ -1,6 +1,37 @@
 {
  "items": [
   {
+   "id": "2026-12-26T23:34:44+05:30",
+   "time": "2026-12-26T23:34:44+05:30",
+   "label": "Result aaya: GB 30 (maps DS ke baad badlenge)",
+   "total": 9,
+   "groups": [
+    {
+     "key": "family",
+     "naam": "Family me laga",
+     "count": 1,
+     "items": [
+      {
+       "id": "family:3:seedha:2026-12-23",
+       "name": "Family-Bhalu-15",
+       "numbers": [
+        30
+       ],
+       "games": [
+        "GB"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "naksha2",
+     "naam": "Naksha-Rashi me laga",
+     "count": 8,
+     "items": []
+    }
+   ]
+  },
+  {
    "id": "2026-12-26T20:56:01+05:30",
    "time": "2026-12-26T20:56:01+05:30",
    "label": "Result aaya: FB 65 (maps DS ke baad badlenge)",
@@ -3553,13 +3584,6 @@
      "items": []
     }
    ]
-  },
-  {
-   "id": "2026-12-14T22:51:37+05:30",
-   "time": "2026-12-14T22:51:37+05:30",
-   "label": "Result aaya: GB 50 (maps DS ke baad badlenge) - kisi map me nahi laga",
-   "total": 0,
-   "groups": []
   }
  ]
 }
