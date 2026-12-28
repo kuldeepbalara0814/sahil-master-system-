@@ -23431,9 +23431,21 @@
      "game": "GB",
      "n": 84,
      "src": "manual"
+    },
+    {
+     "date": "2026-12-28",
+     "game": "GB",
+     "n": 12,
+     "src": "manual"
+    },
+    {
+     "date": "2026-12-28",
+     "game": "GL",
+     "n": 80,
+     "src": "manual"
     }
    ],
-   "last_hit": "2026-12-11"
+   "last_hit": "2026-12-28"
   },
   "naksha2:15:2018-06-03": {
    "id": "naksha2:15:2018-06-03",
@@ -30678,9 +30690,15 @@
      "game": "GL",
      "n": 98,
      "src": "auto"
+    },
+    {
+     "date": "2026-12-28",
+     "game": "GB",
+     "n": 12,
+     "src": "manual"
     }
    ],
-   "last_hit": "2026-12-09"
+   "last_hit": "2026-12-28"
   },
   "naksha2:15:2016-06-10": {
    "id": "naksha2:15:2016-06-10",
@@ -38907,9 +38925,21 @@
      "game": "GB",
      "n": 34,
      "src": "manual"
+    },
+    {
+     "date": "2026-12-28",
+     "game": "GB",
+     "n": 12,
+     "src": "manual"
+    },
+    {
+     "date": "2026-12-28",
+     "game": "GL",
+     "n": 80,
+     "src": "manual"
     }
    ],
-   "last_hit": "2026-12-21"
+   "last_hit": "2026-12-28"
   },
   "naksha2:12:2026-10-30": {
    "id": "naksha2:12:2026-10-30",
@@ -43529,6 +43559,493 @@
     }
    ],
    "last_hit": "2026-12-27"
+  },
+  "naksha2:15:2015-09-02": {
+   "id": "naksha2:15:2015-09-02",
+   "name": "Naksha-Rashi-Koyal-71",
+   "title": "#5 Sep 2015 jaisa (15 line)",
+   "lines": [
+    "Naya 13 Dec se 27 Dec (15 line) ka naksha purane 02 Sep 2015 se 16 Sep 2015 me mila. 10 jode milte hain (step), z=3.7.",
+    "Random jagah par bhi best z ~4.9 aata hai (max 6.2). Isliye: kamzor.",
+    "Aaj 28 Dec ka andaza: GB me 24 / 29 / 42 / 47 / 74 / 79 / 92 / 97; DS me 13 / 18 / 31 / 36 / 63 / 68 / 81 / 86; FB me 44 / 49 / 94 / 99"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-28",
+     "game": "FB",
+     "n": 99,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-28"
+  },
+  "naksha2:18:2015-08-29": {
+   "id": "naksha2:18:2015-08-29",
+   "name": "Naksha-Rashi-Chakor-86",
+   "title": "#2 Aug 2015 jaisa (18 line)",
+   "lines": [
+    "Naya 10 Dec se 27 Dec (18 line) ka naksha purane 29 Aug 2015 se 16 Sep 2015 me mila. 12 jode milte hain (step), z=4.3.",
+    "Random jagah par bhi best z ~4.5 aata hai (max 6.5). Isliye: kamzor.",
+    "Aaj 28 Dec ka andaza: GB me 13 / 18 / 31 / 36 / 63 / 68 / 81 / 86; DS me 13 / 18 / 31 / 36 / 63 / 68 / 81 / 86; GB me 24 / 29 / 42 / 47 / 74 / 79 / 92 / 97; FB me 44 / 49 / 94 / 99"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-28",
+     "game": "FB",
+     "n": 99,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-28"
+  },
+  "naksha2:10:2018-01-30": {
+   "id": "naksha2:10:2018-01-30",
+   "name": "Naksha-Rashi-Koyal-83",
+   "title": "#11 Jan 2018 jaisa (10 line)",
+   "lines": [
+    "Naya 18 Dec se 27 Dec (10 line) ka naksha purane 30 Jan 2018 se 09 Feb 2018 me mila. 6 jode milte hain (step), z=3.7.",
+    "Random jagah par bhi best z ~5.0 aata hai (max 8.9). Isliye: kamzor.",
+    "Aaj 28 Dec ka andaza: DS me 24 / 29 / 42 / 47 / 74 / 79 / 92 / 97; GL me 01 / 06 / 10 / 15 / 51 / 56 / 60 / 65; FB me 12 / 17 / 21 / 26 / 62 / 67 / 71 / 76"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-28",
+     "game": "GB",
+     "n": 12,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-28"
+  },
+  "naksha2:12:2015-05-05": {
+   "id": "naksha2:12:2015-05-05",
+   "name": "Naksha-Rashi-Hathi-48",
+   "title": "#1 May 2015 jaisa (12 line)",
+   "lines": [
+    "Naya 16 Dec se 27 Dec (12 line) ka naksha purane 05 May 2015 se 16 May 2015 me mila. 10 jode milte hain (step), z=4.6.",
+    "Random jagah par bhi best z ~5.0 aata hai (max 7.3). Isliye: kamzor.",
+    "Aaj 28 Dec ka andaza: DS me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98; DS me 01 / 06 / 10 / 15 / 51 / 56 / 60 / 65; GL me 03 / 08 / 30 / 35 / 53 / 58 / 80 / 85; DS me 12 / 17 / 21 / 26 / 62 / 67 / 71 / 76"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-28",
+     "game": "GB",
+     "n": 12,
+     "src": "manual"
+    },
+    {
+     "date": "2026-12-28",
+     "game": "GL",
+     "n": 80,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-28"
+  },
+  "naksha2:12:2024-10-01": {
+   "id": "naksha2:12:2024-10-01",
+   "name": "Naksha-Rashi-Badal-65",
+   "title": "#8 Oct 2024 jaisa (12 line)",
+   "lines": [
+    "Naya 16 Dec se 27 Dec (12 line) ka naksha purane 01 Oct 2024 se 12 Oct 2024 me mila. 8 jode milte hain (step), z=3.8.",
+    "Random jagah par bhi best z ~5.0 aata hai (max 7.3). Isliye: kamzor.",
+    "Aaj 28 Dec ka andaza: DS me 03 / 08 / 30 / 35 / 53 / 58 / 80 / 85; DS me 24 / 29 / 42 / 47 / 74 / 79 / 92 / 97; GL me 14 / 19 / 41 / 46 / 64 / 69 / 91 / 96; GL me 12 / 17 / 21 / 26 / 62 / 67 / 71 / 76"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-28",
+     "game": "GB",
+     "n": 12,
+     "src": "manual"
+    },
+    {
+     "date": "2026-12-28",
+     "game": "GL",
+     "n": 80,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-28"
+  },
+  "naksha2:15:2015-05-02": {
+   "id": "naksha2:15:2015-05-02",
+   "name": "Naksha-Rashi-Koyal-14",
+   "title": "#2 May 2015 jaisa (15 line)",
+   "lines": [
+    "Naya 13 Dec se 27 Dec (15 line) ka naksha purane 02 May 2015 se 16 May 2015 me mila. 11 jode milte hain (step), z=4.0.",
+    "Random jagah par bhi best z ~4.9 aata hai (max 6.2). Isliye: kamzor.",
+    "Aaj 28 Dec ka andaza: DS me 12 / 17 / 21 / 26 / 62 / 67 / 71 / 76; DS me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98; DS me 01 / 06 / 10 / 15 / 51 / 56 / 60 / 65; GL me 03 / 08 / 30 / 35 / 53 / 58 / 80 / 85"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-28",
+     "game": "GB",
+     "n": 12,
+     "src": "manual"
+    },
+    {
+     "date": "2026-12-28",
+     "game": "GL",
+     "n": 80,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-28"
+  },
+  "naksha2:15:2025-08-09": {
+   "id": "naksha2:15:2025-08-09",
+   "name": "Naksha-Rashi-Tota-68",
+   "title": "#3 Aug 2025 jaisa (15 line)",
+   "lines": [
+    "Naya 13 Dec se 27 Dec (15 line) ka naksha purane 09 Aug 2025 se 23 Aug 2025 me mila. 5 jode milte hain (step), z=4.0.",
+    "Random jagah par bhi best z ~4.9 aata hai (max 6.2). Isliye: kamzor.",
+    "Aaj 28 Dec ka andaza: DS me 24 / 29 / 42 / 47 / 74 / 79 / 92 / 97; DS me 12 / 17 / 21 / 26 / 62 / 67 / 71 / 76"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-28",
+     "game": "GB",
+     "n": 12,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-28"
+  },
+  "naksha2:15:2018-01-25": {
+   "id": "naksha2:15:2018-01-25",
+   "name": "Naksha-Rashi-Tota-93",
+   "title": "#9 Jan 2018 jaisa (15 line)",
+   "lines": [
+    "Naya 13 Dec se 27 Dec (15 line) ka naksha purane 25 Jan 2018 se 09 Feb 2018 me mila. 11 jode milte hain (step), z=3.4.",
+    "Random jagah par bhi best z ~4.9 aata hai (max 6.2). Isliye: kamzor.",
+    "Aaj 28 Dec ka andaza: DS me 11 / 16 / 61 / 66; GB me 01 / 06 / 10 / 15 / 51 / 56 / 60 / 65; DS me 24 / 29 / 42 / 47 / 74 / 79 / 92 / 97; DS me 02 / 07 / 20 / 25 / 52 / 57 / 70 / 75; GL me 01 / 06 / 10 / 15 / 51 / 56 / 60 / 65; FB me 12 / 17 / 21 / 26 / 62 / 67 / 71 / 76"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-28",
+     "game": "GB",
+     "n": 12,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-28"
+  },
+  "naksha2:15:2019-05-28": {
+   "id": "naksha2:15:2019-05-28",
+   "name": "Naksha-Rashi-Sher-25",
+   "title": "#11 May 2019 jaisa (15 line)",
+   "lines": [
+    "Naya 13 Dec se 27 Dec (15 line) ka naksha purane 28 May 2019 se 12 Jun 2019 me mila. 11 jode milte hain (step), z=3.4.",
+    "Random jagah par bhi best z ~4.9 aata hai (max 6.2). Isliye: kamzor.",
+    "Aaj 28 Dec ka andaza: DS me 12 / 17 / 21 / 26 / 62 / 67 / 71 / 76; FB me 13 / 18 / 31 / 36 / 63 / 68 / 81 / 86; GL me 24 / 29 / 42 / 47 / 74 / 79 / 92 / 97; GB me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98; GB me 24 / 29 / 42 / 47 / 74 / 79 / 92 / 97"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-28",
+     "game": "GB",
+     "n": 12,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-28"
+  },
+  "naksha2:18:2024-09-24": {
+   "id": "naksha2:18:2024-09-24",
+   "name": "Naksha-Rashi-Chanda-97",
+   "title": "#3 Sep 2024 jaisa (18 line)",
+   "lines": [
+    "Naya 10 Dec se 27 Dec (18 line) ka naksha purane 24 Sep 2024 se 12 Oct 2024 me mila. 13 jode milte hain (step), z=4.1.",
+    "Random jagah par bhi best z ~4.5 aata hai (max 6.5). Isliye: kamzor.",
+    "Aaj 28 Dec ka andaza: DS me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98; GL me 12 / 17 / 21 / 26 / 62 / 67 / 71 / 76; DS me 24 / 29 / 42 / 47 / 74 / 79 / 92 / 97; DS me 03 / 08 / 30 / 35 / 53 / 58 / 80 / 85; GL me 14 / 19 / 41 / 46 / 64 / 69 / 91 / 96"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-28",
+     "game": "GB",
+     "n": 12,
+     "src": "manual"
+    },
+    {
+     "date": "2026-12-28",
+     "game": "GL",
+     "n": 80,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-28"
+  },
+  "naksha2:18:2015-04-28": {
+   "id": "naksha2:18:2015-04-28",
+   "name": "Naksha-Rashi-Sagar-59",
+   "title": "#4 Apr 2015 jaisa (18 line)",
+   "lines": [
+    "Naya 10 Dec se 27 Dec (18 line) ka naksha purane 28 Apr 2015 se 16 May 2015 me mila. 12 jode milte hain (step), z=3.8.",
+    "Random jagah par bhi best z ~4.5 aata hai (max 6.5). Isliye: kamzor.",
+    "Aaj 28 Dec ka andaza: DS me 01 / 06 / 10 / 15 / 51 / 56 / 60 / 65; DS me 12 / 17 / 21 / 26 / 62 / 67 / 71 / 76; DS me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98; GL me 03 / 08 / 30 / 35 / 53 / 58 / 80 / 85"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-28",
+     "game": "GB",
+     "n": 12,
+     "src": "manual"
+    },
+    {
+     "date": "2026-12-28",
+     "game": "GL",
+     "n": 80,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-28"
+  },
+  "naksha2:18:2019-05-25": {
+   "id": "naksha2:18:2019-05-25",
+   "name": "Naksha-Rashi-Chita-60",
+   "title": "#6 May 2019 jaisa (18 line)",
+   "lines": [
+    "Naya 10 Dec se 27 Dec (18 line) ka naksha purane 25 May 2019 se 12 Jun 2019 me mila. 15 jode milte hain (step), z=3.6.",
+    "Random jagah par bhi best z ~4.5 aata hai (max 6.5). Isliye: kamzor.",
+    "Aaj 28 Dec ka andaza: FB me 13 / 18 / 31 / 36 / 63 / 68 / 81 / 86; GB me 33 / 38 / 83 / 88; FB me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98; DS me 12 / 17 / 21 / 26 / 62 / 67 / 71 / 76; GL me 24 / 29 / 42 / 47 / 74 / 79 / 92 / 97; GB me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98; GB me 24 / 29 / 42 / 47 / 74 / 79 / 92 / 97"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-28",
+     "game": "GB",
+     "n": 12,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-28"
+  },
+  "naksha2:18:2025-02-07": {
+   "id": "naksha2:18:2025-02-07",
+   "name": "Naksha-Rashi-Bakri-96",
+   "title": "#8 Feb 2025 jaisa (18 line)",
+   "lines": [
+    "Naya 10 Dec se 27 Dec (18 line) ka naksha purane 07 Feb 2025 se 24 Feb 2025 me mila. 15 jode milte hain (step), z=3.6.",
+    "Random jagah par bhi best z ~4.5 aata hai (max 6.5). Isliye: kamzor.",
+    "Aaj 28 Dec ka andaza: FB me 13 / 18 / 31 / 36 / 63 / 68 / 81 / 86; GB me 14 / 19 / 41 / 46 / 64 / 69 / 91 / 96; GB me 04 / 09 / 40 / 45 / 54 / 59 / 90 / 95; GB me 11 / 16 / 61 / 66; DS me 12 / 17 / 21 / 26 / 62 / 67 / 71 / 76; GL me 02 / 07 / 20 / 25 / 52 / 57 / 70 / 75; GL me 14 / 19 / 41 / 46 / 64 / 69 / 91 / 96"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-28",
+     "game": "GB",
+     "n": 12,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-28"
+  },
+  "naksha2:18:2015-07-07": {
+   "id": "naksha2:18:2015-07-07",
+   "name": "Naksha-Rashi-Hans-35",
+   "title": "#11 Jul 2015 jaisa (18 line)",
+   "lines": [
+    "Naya 10 Dec se 27 Dec (18 line) ka naksha purane 07 Jul 2015 se 24 Jul 2015 me mila. 10 jode milte hain (step), z=3.3.",
+    "Random jagah par bhi best z ~4.5 aata hai (max 6.5). Isliye: kamzor.",
+    "Aaj 28 Dec ka andaza: FB me 14 / 19 / 41 / 46 / 64 / 69 / 91 / 96; FB me 34 / 39 / 43 / 48 / 84 / 89 / 93 / 98; GB me 12 / 17 / 21 / 26 / 62 / 67 / 71 / 76"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-28",
+     "game": "GB",
+     "n": 12,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-28"
+  },
+  "family:12:ulta:2026-12-25": {
+   "id": "family:12:ulta:2026-12-25",
+   "name": "Family-Panda-77",
+   "title": "12 rashi | ulta | 25 Dec se",
+   "lines": [
+    "Step 1 (25 Dec): FB 71, DS 76. Step 2 (27 Dec): DS 21.",
+    "Family 12 rashi: 12 17 21 26 62 67 71 76",
+    "ek se zyada jagah ban raha hai, location aap tay karo",
+    "Aaj 28 Dec (3rd step): family ka koi bhi number kisi bhi game me aaye to PASS. Paper: har number 10 Rs, location par 20 Rs."
+   ],
+   "pattern": {
+    "id": "003",
+    "key": "family",
+    "naam": "Family"
+   },
+   "hits": [
+    {
+     "date": "2026-12-28",
+     "game": "GB",
+     "n": 12,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-28"
+  },
+  "dana:farak:2026-12-26-3:2026-12-27-3": {
+   "id": "dana:farak:2026-12-26-3:2026-12-27-3",
+   "name": "Dana-farak-26Dec",
+   "title": "11 dana-farak | 26 Dec se",
+   "lines": [
+    "Pair: 26 Dec DS 11 + 27 Dec DS 21 (dana 10/01 ka farak).",
+    "Khelo: 11 12 21 (29 Dec ke DS tak, 8 game baaki).",
+    "Part 2 spot (series): 01 10 13 31 (khelna aap ki marzi)"
+   ],
+   "pattern": {
+    "id": "005",
+    "key": "dana",
+    "naam": "Dana-Farak"
+   },
+   "hits": [
+    {
+     "date": "2026-12-28",
+     "game": "GB",
+     "n": 12,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-28"
+  },
+  "naksha2:12:2025-12-30": {
+   "id": "naksha2:12:2025-12-30",
+   "name": "Naksha-Rashi-Uloo-57",
+   "title": "#2 Dec 2025 jaisa (12 line)",
+   "lines": [
+    "Naya 16 Dec se 27 Dec (12 line) ka naksha purane 30 Dec 2025 se 11 Jan 2026 me mila. 6 jode milte hain (step), z=4.6.",
+    "Random jagah par bhi best z ~5.0 aata hai (max 7.3). Isliye: kamzor.",
+    "Aaj 28 Dec ka andaza: FB me 03 / 08 / 30 / 35 / 53 / 58 / 80 / 85; GB me 02 / 07 / 20 / 25 / 52 / 57 / 70 / 75"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-28",
+     "game": "GL",
+     "n": 80,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-28"
+  },
+  "naksha2:12:2017-08-17": {
+   "id": "naksha2:12:2017-08-17",
+   "name": "Naksha-Rashi-Pahad-95",
+   "title": "#3 Aug 2017 jaisa (12 line)",
+   "lines": [
+    "Naya 16 Dec se 27 Dec (12 line) ka naksha purane 17 Aug 2017 se 28 Aug 2017 me mila. 11 jode milte hain (step), z=4.2.",
+    "Random jagah par bhi best z ~5.0 aata hai (max 7.3). Isliye: kamzor.",
+    "Aaj 28 Dec ka andaza: DS me 03 / 08 / 30 / 35 / 53 / 58 / 80 / 85; FB me 24 / 29 / 42 / 47 / 74 / 79 / 92 / 97; FB me 01 / 06 / 10 / 15 / 51 / 56 / 60 / 65; FB me 13 / 18 / 31 / 36 / 63 / 68 / 81 / 86; FB me 11 / 16 / 61 / 66"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-28",
+     "game": "GL",
+     "n": 80,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-28"
+  },
+  "naksha2:12:2021-03-23": {
+   "id": "naksha2:12:2021-03-23",
+   "name": "Naksha-Rashi-Suraj-87",
+   "title": "#6 Mar 2021 jaisa (12 line)",
+   "lines": [
+    "Naya 16 Dec se 27 Dec (12 line) ka naksha purane 23 Mar 2021 se 04 Apr 2021 me mila. 11 jode milte hain (step), z=3.8.",
+    "Random jagah par bhi best z ~5.0 aata hai (max 7.3). Isliye: kamzor.",
+    "Aaj 28 Dec ka andaza: GB me 02 / 07 / 20 / 25 / 52 / 57 / 70 / 75; DS me 03 / 08 / 30 / 35 / 53 / 58 / 80 / 85"
+   ],
+   "pattern": {
+    "id": "002b",
+    "key": "naksha2",
+    "naam": "Naksha-Rashi"
+   },
+   "hits": [
+    {
+     "date": "2026-12-28",
+     "game": "GL",
+     "n": 80,
+     "src": "manual"
+    }
+   ],
+   "last_hit": "2026-12-28"
   }
  },
  "done": {
@@ -44075,6 +44592,18 @@
   "2026-12-27:DS": {
    "n": 21,
    "src": "auto"
+  },
+  "2026-12-28:FB": {
+   "n": 99,
+   "src": "manual"
+  },
+  "2026-12-28:GB": {
+   "n": 12,
+   "src": "manual"
+  },
+  "2026-12-28:GL": {
+   "n": 80,
+   "src": "manual"
   }
  }
 }
