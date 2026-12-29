@@ -1,6 +1,64 @@
 {
  "items": [
   {
+   "id": "2026-12-29T20:08:08+05:30",
+   "time": "2026-12-29T20:08:08+05:30",
+   "label": "Result aaya: FB 21 (maps DS ke baad badlenge)",
+   "total": 12,
+   "groups": [
+    {
+     "key": "copy",
+     "naam": "Jodi-Copy me laga",
+     "count": 1,
+     "items": [
+      {
+       "id": "copy:seedha:3:2026-12-26",
+       "name": "Copy-Bijli-50",
+       "numbers": [
+        21
+       ],
+       "games": [
+        "FB"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "dana",
+     "naam": "Dana-Farak me laga",
+     "count": 2,
+     "items": [
+      {
+       "id": "dana:same:2026-12-27-3:2026-12-28-1",
+       "name": "Dana-same-27Dec",
+       "numbers": [
+        21
+       ],
+       "games": [
+        "FB"
+       ]
+      },
+      {
+       "id": "dana:farak:2026-12-26-3:2026-12-28-1",
+       "name": "Dana-farak-26Dec",
+       "numbers": [
+        21
+       ],
+       "games": [
+        "FB"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "naksha2",
+     "naam": "Naksha-Rashi me laga",
+     "count": 9,
+     "items": []
+    }
+   ]
+  },
+  {
    "id": "2026-12-29T06:33:31+05:30",
    "time": "2026-12-29T06:33:31+05:30",
    "label": "Subah ka final scan (DS aaya, line poori): sab pattern naye sire se",
@@ -3603,47 +3661,6 @@
      "key": "naksha2",
      "naam": "Naksha-Rashi me laga",
      "count": 3,
-     "items": []
-    }
-   ]
-  },
-  {
-   "id": "2026-12-17T19:37:00+05:30",
-   "time": "2026-12-17T19:37:00+05:30",
-   "label": "Result aaya: FB 92 (maps DS ke baad badlenge)",
-   "total": 12,
-   "groups": [
-    {
-     "key": "steps",
-     "naam": "Puzzle-Steps me laga",
-     "count": 2,
-     "items": [
-      {
-       "id": "steps:12:2026-10-20:2026-11-26",
-       "name": "Steps-20Oct-26Nov-12box",
-       "numbers": [
-        92
-       ],
-       "games": [
-        "FB"
-       ]
-      },
-      {
-       "id": "steps:10:2026-10-16:2026-11-22",
-       "name": "Steps-16Oct-22Nov-10box",
-       "numbers": [
-        92
-       ],
-       "games": [
-        "FB"
-       ]
-      }
-     ]
-    },
-    {
-     "key": "naksha2",
-     "naam": "Naksha-Rashi me laga",
-     "count": 10,
      "items": []
     }
    ]
