@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "2026-12-30T00:29:53+05:30",
+   "time": "2026-12-30T00:29:53+05:30",
+   "label": "Result aaya: GL 10 (maps DS ke baad badlenge)",
+   "total": 9,
+   "groups": [
+    {
+     "key": "naksha2",
+     "naam": "Naksha-Rashi me laga",
+     "count": 9,
+     "items": []
+    }
+   ]
+  },
+  {
    "id": "2026-12-29T22:47:53+05:30",
    "time": "2026-12-29T22:47:53+05:30",
    "label": "Result aaya: GB 77 (maps DS ke baad badlenge) - kisi map me nahi laga",
@@ -3596,37 +3610,6 @@
      "key": "naksha2",
      "naam": "Naksha-Rashi",
      "count": 42,
-     "items": []
-    }
-   ]
-  },
-  {
-   "id": "2026-12-18T02:29:18+05:30",
-   "time": "2026-12-18T02:29:18+05:30",
-   "label": "Result aaya: GL 99 (maps DS ke baad badlenge)",
-   "total": 3,
-   "groups": [
-    {
-     "key": "dana",
-     "naam": "Dana-Farak me laga",
-     "count": 1,
-     "items": [
-      {
-       "id": "dana:farak:2026-12-15-0:2026-12-15-3",
-       "name": "Dana-farak-15Dec",
-       "numbers": [
-        99
-       ],
-       "games": [
-        "GL"
-       ]
-      }
-     ]
-    },
-    {
-     "key": "naksha2",
-     "naam": "Naksha-Rashi me laga",
-     "count": 2,
      "items": []
     }
    ]
