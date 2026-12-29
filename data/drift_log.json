@@ -2194,5 +2194,94 @@
     "new": 14
    }
   ]
+ },
+ {
+  "asof": "2026-12-28",
+  "changes": [
+   {
+    "number": 11,
+    "period": "month",
+    "old": 14,
+    "new": 70
+   },
+   {
+    "number": 14,
+    "period": "last3m",
+    "old": 11,
+    "new": 82
+   },
+   {
+    "number": 14,
+    "period": "month",
+    "old": 11,
+    "new": 80
+   },
+   {
+    "number": 21,
+    "period": "month",
+    "old": 76,
+    "new": 99
+   },
+   {
+    "number": 30,
+    "period": "month",
+    "old": 14,
+    "new": 11
+   },
+   {
+    "number": 36,
+    "period": "last3m",
+    "old": 76,
+    "new": 80
+   },
+   {
+    "number": 36,
+    "period": "month",
+    "old": 76,
+    "new": 21
+   },
+   {
+    "number": 42,
+    "period": "last3m",
+    "old": 74,
+    "new": 81
+   },
+   {
+    "number": 65,
+    "period": "month",
+    "old": 14,
+    "new": 11
+   },
+   {
+    "number": 74,
+    "period": "last3m",
+    "old": 62,
+    "new": 99
+   },
+   {
+    "number": 74,
+    "period": "month",
+    "old": 76,
+    "new": 21
+   },
+   {
+    "number": 76,
+    "period": "month",
+    "old": 21,
+    "new": 50
+   },
+   {
+    "number": 80,
+    "period": "last3m",
+    "old": 58,
+    "new": 36
+   },
+   {
+    "number": 82,
+    "period": "last3m",
+    "old": 63,
+    "new": 74
+   }
+  ]
  }
 ]
