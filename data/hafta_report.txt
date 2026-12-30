@@ -1,52 +1,52 @@
-HAFTA JAANCH - 28 Dec 2026 tak (guna 1.00 = random; ladi pichle 6 mahine ki; sirf kagaz ka puzzle)
+HAFTA JAANCH - 29 Dec 2026 tak (guna 1.00 = random; ladi pichle 6 mahine ki; sirf kagaz ka puzzle)
 
 haal wali 30
-  din 544 | 8 hafte 1.09 | 6 mahine 1.07 | 1 saal 1.08 | random jaisa
-  lambi pass 10 | lambi fail 3 | abhi lagatar 2 fail
+  din 544 | 8 hafte 1.11 | 6 mahine 1.07 | 1 saal 1.08 | random jaisa
+  lambi pass 10 | lambi fail 3 | abhi lagatar 1 pass
 murda (3 din, palat)
-  din 544 | 8 hafte 1.10 | 6 mahine 1.10 | 1 saal 1.10 | random jaisa
-  lambi pass 8 | lambi fail 4 | abhi lagatar 1 pass
+  din 544 | 8 hafte 1.08 | 6 mahine 1.10 | 1 saal 1.10 | random jaisa
+  lambi pass 8 | lambi fail 4 | abhi lagatar 2 pass
 baar ki jodi
   din 544 | 8 hafte 0.68 | 6 mahine 0.73 | 1 saal 0.78 | PEECHE
-  lambi pass 3 | lambi fail 13 | abhi lagatar 1 fail
+  lambi pass 3 | lambi fail 13 | abhi lagatar 2 fail
 lock: 30 jodi
-  din 33 | 8 hafte 1.06 | 6 mahine 1.06 | 1 saal 1.06 | data kam
-  lambi pass 8 | lambi fail 2 | abhi lagatar 3 pass
+  din 34 | 8 hafte 1.08 | 6 mahine 1.08 | 1 saal 1.08 | data kam
+  lambi pass 8 | lambi fail 2 | abhi lagatar 4 pass
 lock: dost
-  din 30 | 8 hafte 0.94 | 6 mahine 0.94 | 1 saal 0.94 | data kam
-  lambi pass 12 | lambi fail 2 | abhi lagatar 3 pass
+  din 31 | 8 hafte 0.94 | 6 mahine 0.94 | 1 saal 0.94 | data kam
+  lambi pass 12 | lambi fail 2 | abhi lagatar 4 pass
 lock: rashi
-  din 30 | 8 hafte 1.00 | 6 mahine 1.00 | 1 saal 1.00 | data kam
-  lambi pass 8 | lambi fail 2 | abhi lagatar 3 pass
+  din 31 | 8 hafte 0.99 | 6 mahine 0.99 | 1 saal 0.99 | data kam
+  lambi pass 8 | lambi fail 2 | abhi lagatar 4 pass
 lock: family
-  din 30 | 8 hafte 1.20 | 6 mahine 1.20 | 1 saal 1.20 | data kam
-  lambi pass 3 | lambi fail 4 | abhi lagatar 3 pass
+  din 31 | 8 hafte 1.15 | 6 mahine 1.15 | 1 saal 1.15 | data kam
+  lambi pass 3 | lambi fail 4 | abhi lagatar 1 fail
 lock: dana
-  din 30 | 8 hafte 1.21 | 6 mahine 1.21 | 1 saal 1.21 | data kam
-  lambi pass 6 | lambi fail 3 | abhi lagatar 3 pass
+  din 31 | 8 hafte 1.26 | 6 mahine 1.26 | 1 saal 1.26 | data kam
+  lambi pass 6 | lambi fail 3 | abhi lagatar 4 pass
 lock: baar
-  din 30 | 8 hafte 0.51 | 6 mahine 0.51 | 1 saal 0.51 | data kam
-  lambi pass 2 | lambi fail 10 | abhi lagatar 1 fail
+  din 31 | 8 hafte 0.49 | 6 mahine 0.49 | 1 saal 0.49 | data kam
+  lambi pass 2 | lambi fail 10 | abhi lagatar 2 fail
 lock: naksha
-  din 30 | 8 hafte 0.92 | 6 mahine 0.92 | 1 saal 0.92 | data kam
-  lambi pass 2 | lambi fail 8 | abhi lagatar 4 fail
+  din 31 | 8 hafte 0.90 | 6 mahine 0.90 | 1 saal 0.90 | data kam
+  lambi pass 2 | lambi fail 8 | abhi lagatar 5 fail
 lock: naksha_sab
-  din 30 | 8 hafte 0.94 | 6 mahine 0.94 | 1 saal 0.94 | data kam
-  lambi pass 5 | lambi fail 2 | abhi lagatar 2 pass
+  din 31 | 8 hafte 0.92 | 6 mahine 0.92 | 1 saal 0.92 | data kam
+  lambi pass 5 | lambi fail 2 | abhi lagatar 1 fail
 lock: card007
   din 25 | 8 hafte 1.26 | 6 mahine 1.26 | 1 saal 1.26 | data kam
   lambi pass 2 | lambi fail 9 | abhi lagatar 3 fail
 lock: random
-  din 30 | 8 hafte 1.14 | 6 mahine 1.14 | 1 saal 1.14 | data kam
-  lambi pass 6 | lambi fail 1 | abhi lagatar 5 pass
+  din 31 | 8 hafte 1.16 | 6 mahine 1.16 | 1 saal 1.16 | data kam
+  lambi pass 6 | lambi fail 1 | abhi lagatar 6 pass
 lock: card
-  din 29 | 8 hafte 0.89 | 6 mahine 0.89 | 1 saal 0.89 | data kam
-  lambi pass 2 | lambi fail 8 | abhi lagatar 4 fail
+  din 30 | 8 hafte 0.87 | 6 mahine 0.87 | 1 saal 0.87 | data kam
+  lambi pass 2 | lambi fail 8 | abhi lagatar 5 fail
 lock: copy
-  din 13 | 8 hafte 1.89 | 6 mahine 1.89 | 1 saal 1.89 | data kam
-  lambi pass 1 | lambi fail 3 | abhi lagatar 1 pass
+  din 14 | 8 hafte 2.17 | 6 mahine 2.17 | 1 saal 2.17 | data kam
+  lambi pass 2 | lambi fail 3 | abhi lagatar 2 pass
 lock: haal30
-  din 28 | 8 hafte 1.16 | 6 mahine 1.16 | 1 saal 1.16 | data kam
-  lambi pass 10 | lambi fail 3 | abhi lagatar 2 fail
+  din 29 | 8 hafte 1.18 | 6 mahine 1.18 | 1 saal 1.18 | data kam
+  lambi pass 10 | lambi fail 3 | abhi lagatar 1 pass
 
 BADLAV KA ISHARA: koi nahi
