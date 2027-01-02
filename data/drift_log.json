@@ -2419,5 +2419,298 @@
     "new": 52
    }
   ]
+ },
+ {
+  "asof": "2027-01-01",
+  "changes": [
+   {
+    "number": 2,
+    "period": "last3m",
+    "old": 61,
+    "new": 38
+   },
+   {
+    "number": 6,
+    "period": "last3m",
+    "old": 66,
+    "new": 72
+   },
+   {
+    "number": 7,
+    "period": "last3m",
+    "old": 75,
+    "new": 38
+   },
+   {
+    "number": 11,
+    "period": "last3m",
+    "old": 42,
+    "new": 30
+   },
+   {
+    "number": 12,
+    "period": "last3m",
+    "old": 9,
+    "new": 21
+   },
+   {
+    "number": 14,
+    "period": "last3m",
+    "old": 82,
+    "new": 11
+   },
+   {
+    "number": 16,
+    "period": "last3m",
+    "old": 23,
+    "new": 93
+   },
+   {
+    "number": 17,
+    "period": "last3m",
+    "old": 34,
+    "new": 25
+   },
+   {
+    "number": 21,
+    "period": "last3m",
+    "old": 61,
+    "new": 99
+   },
+   {
+    "number": 22,
+    "period": "last3m",
+    "old": 66,
+    "new": 53
+   },
+   {
+    "number": 23,
+    "period": "last3m",
+    "old": 16,
+    "new": 48
+   },
+   {
+    "number": 26,
+    "period": "last3m",
+    "old": 32,
+    "new": 93
+   },
+   {
+    "number": 30,
+    "period": "last3m",
+    "old": 71,
+    "new": 11
+   },
+   {
+    "number": 33,
+    "period": "last3m",
+    "old": 61,
+    "new": 23
+   },
+   {
+    "number": 34,
+    "period": "last3m",
+    "old": 43,
+    "new": 96
+   },
+   {
+    "number": 35,
+    "period": "last3m",
+    "old": 61,
+    "new": 99
+   },
+   {
+    "number": 38,
+    "period": "last3m",
+    "old": 7,
+    "new": 86
+   },
+   {
+    "number": 40,
+    "period": "last3m",
+    "old": 55,
+    "new": 38
+   },
+   {
+    "number": 42,
+    "period": "last3m",
+    "old": 81,
+    "new": 71
+   },
+   {
+    "number": 46,
+    "period": "last3m",
+    "old": 40,
+    "new": 24
+   },
+   {
+    "number": 48,
+    "period": "last3m",
+    "old": 98,
+    "new": 23
+   },
+   {
+    "number": 50,
+    "period": "last3m",
+    "old": 34,
+    "new": 76
+   },
+   {
+    "number": 53,
+    "period": "last3m",
+    "old": 57,
+    "new": 81
+   },
+   {
+    "number": 54,
+    "period": "last3m",
+    "old": 93,
+    "new": 52
+   },
+   {
+    "number": 55,
+    "period": "last3m",
+    "old": 40,
+    "new": 81
+   },
+   {
+    "number": 58,
+    "period": "last3m",
+    "old": 80,
+    "new": 73
+   },
+   {
+    "number": 59,
+    "period": "last3m",
+    "old": 23,
+    "new": 32
+   },
+   {
+    "number": 60,
+    "period": "last3m",
+    "old": 33,
+    "new": 96
+   },
+   {
+    "number": 63,
+    "period": "last3m",
+    "old": 20,
+    "new": 96
+   },
+   {
+    "number": 67,
+    "period": "last3m",
+    "old": 37,
+    "new": 95
+   },
+   {
+    "number": 68,
+    "period": "last3m",
+    "old": 98,
+    "new": 64
+   },
+   {
+    "number": 70,
+    "period": "last3m",
+    "old": 80,
+    "new": 42
+   },
+   {
+    "number": 71,
+    "period": "last3m",
+    "old": 30,
+    "new": 42
+   },
+   {
+    "number": 72,
+    "period": "last3m",
+    "old": 23,
+    "new": 6
+   },
+   {
+    "number": 73,
+    "period": "last3m",
+    "old": 44,
+    "new": 58
+   },
+   {
+    "number": 75,
+    "period": "last3m",
+    "old": 7,
+    "new": 38
+   },
+   {
+    "number": 77,
+    "period": "last3m",
+    "old": 61,
+    "new": 24
+   },
+   {
+    "number": 78,
+    "period": "last3m",
+    "old": 23,
+    "new": 62
+   },
+   {
+    "number": 80,
+    "period": "last3m",
+    "old": 36,
+    "new": 21
+   },
+   {
+    "number": 82,
+    "period": "last3m",
+    "old": 64,
+    "new": 21
+   },
+   {
+    "number": 86,
+    "period": "last3m",
+    "old": 3,
+    "new": 38
+   },
+   {
+    "number": 87,
+    "period": "last3m",
+    "old": 1,
+    "new": 69
+   },
+   {
+    "number": 90,
+    "period": "last3m",
+    "old": 84,
+    "new": 15
+   },
+   {
+    "number": 91,
+    "period": "last3m",
+    "old": 7,
+    "new": 38
+   },
+   {
+    "number": 92,
+    "period": "last3m",
+    "old": 99,
+    "new": 52
+   },
+   {
+    "number": 97,
+    "period": "last3m",
+    "old": 48,
+    "new": 54
+   },
+   {
+    "number": 99,
+    "period": "last3m",
+    "old": 74,
+    "new": 21
+   },
+   {
+    "number": 84,
+    "period": "poora",
+    "old": 22,
+    "new": 48
+   }
+  ]
  }
 ]
